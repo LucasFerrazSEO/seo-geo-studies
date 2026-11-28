@@ -1,4 +1,4 @@
-> Texto publicado em https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/. Nesta cópia ficaram de fora as imagens.
+> Texto publicado em https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/. Nesta cópia ficaram de fora as imagens e o bloco do autor.
 
 # Quando o AI Mode monta tabela na resposta
 
@@ -55,6 +55,34 @@ Quem já mantém um [protocolo de medição com versão](/blog/protocolo-de-medi
 
 O número que mais me orienta no estudo é o do preço: quando a resposta trazia valor em reais, o AI Mode montou tabela em 19 de 24 casos. Por isso, em página comercial, eu deixo a faixa de preço e os critérios de escolha já em formato de tabela na própria página, para o modelo ter de onde montar a comparação. Trato isso como hipótese de formato, não como causa: a amostra é de um único site, medido em cerca de um mês. (Lucas Ferraz)
 
+## Método
+
+- **Desenho:** Estudo descritivo, sem grupo de comparação. Cada página é uma linha, com o formato da resposta do AI Mode para a busca principal da página codificado em variáveis fechadas.
+- **Amostra:** 108 páginas de um único site de agência brasileira de SEO, das quais 106 tiveram o formato descrito o bastante para codificar a variável principal. Foram lidos 197 registros de medição de páginas do site; 87 saíram por não descrever o formato da resposta e 2 por serem a mesma página de outro registro.
+- **Janela:** Última medição de cada página entre 2 de setembro e 3 de outubro de 2026, em português do Brasil.
+- **Origem dos dados:** Campo de formato da resposta do AI Mode e do AI Overview gravado em cada registro de medição, lido por script que não altera a base.
+- **Codificação:** Protocolo 1.0, codificação manual por um único codificador (o autor). Tabela conta como sim quando ao menos uma das consultas medidas para a página teve tabela. Descrição vaga ficou como nd, nunca como não.
+- **Intenção:** Rótulo registrado para a palavra-chave principal da página em 66 casos; nos outros 42, regra de reserva pelo tipo de página. A coluna fonte_intencao separa as duas origens.
+- **Anonimização:** O dataset não traz URL, palavra-chave, nome do site nem resultado de visibilidade do site. Cada página tem só um identificador sequencial.
+
+## Resultados
+
+- Tabela no AI Mode por tipo de página, em páginas codificadas. Hub de segmento, 12 de 19. Serviço por nicho, 22 de 39. Serviço por cidade, 7 de 13. Serviço geral, 4 de 4. Artigo, 7 de 19. Ferramenta, 2 de 7. Glossário, 1 de 3. Institucional, 1 de 2.
+- Tabela no AI Mode por intenção. Comercial, 42 de 72 (58,3%). Informacional, 9 de 24 (37,5%). Transacional, 4 de 9. Mista, 1 de 1. Só com o rótulo da base de palavras-chave, comercial ficou em 27 de 44 (61,4%) e informacional em 5 de 13 (38,5%).
+- Assunto da primeira tabela, nas 56 respostas com tabela. Comparativo entre opções, 17. Faixas de preço, 13. Canal por objetivo, 7. Empresas fornecedoras, 6. Etapas ou pilares, 5. Permitido e proibido por norma de conselho, 4. Benefícios, 3. Requisitos do projeto, 1.
+- Respostas com pergunta de volta ao usuário tiveram tabela em 33 de 54 casos (61,1%); sem pergunta de volta, em 23 de 52 (44,2%).
+- Bloco sobre norma de conselho profissional não mudou a frequência de tabela, com 13 de 23 (56,5%) contra 43 de 83 (51,8%).
+
+## Limitações
+
+- A amostra vem de um único site de agência brasileira de SEO, com buscas escolhidas pelo trabalho desse site. Os números descrevem esse conjunto e não representam o AI Mode em geral.
+- O tamanho por tipo de página é pequeno. Glossário, ferramenta e institucional têm menos de 10 páginas cada, e as frações deles não sustentam comparação.
+- O formato foi registrado em texto livre durante medições feitas para outro fim e codificado depois por uma única pessoa, sem segunda codificação nem cálculo de concordância.
+- Ausência de um bloco na descrição foi codificada como não nas variáveis secundárias. Um bloco que existiu e não foi anotado conta como ausente.
+- O AI Overview foi descrito em só 37 das 108 páginas, então a comparação entre as duas superfícies é indicativa.
+- Cruzamentos entre variáveis são padrões descritivos e não indicam causa. A mesma resposta pode ter tabela por um motivo que o estudo não mede.
+- O AI Mode muda de formato com o tempo e com a conta usada; cada linha vale para a data registrada.
+
 ## Dados abertos deste estudo
 
 - Arquivo (CSV, CC BY 4.0): https://lucasferraz.com/datasets/quando-o-ai-mode-monta-tabela/dados.csv
@@ -67,6 +95,3 @@ O número que mais me orienta no estudo é o do preço: quando a resposta trazia
 
 - 3 de outubro de 2026: Primeira versão, com 108 páginas e protocolo de codificação 1.0.
 - 3 de outubro de 2026: Dataset publicado no Zenodo (versão 1.0, DOI 10.5281/zenodo.23130681), com os dados, o dicionário de variáveis e o README do protocolo. - https://zenodo.org/records/23130681
-
----
-Sobre o autor: Especialista em SEO, criação de sites e Generative Engine Optimization, Lucas Ferraz é fundador da agência Lucas Ferraz SEO, sediada em Belo Horizonte, e atua desde 2007 ajudando empresas de todo o Brasil a aparecerem no Google, serem compreendidas por sistemas de inteligência artificial e transformarem buscas em oportunidades comerciais.
