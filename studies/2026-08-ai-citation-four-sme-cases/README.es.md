@@ -14,7 +14,7 @@ En los cuatro sitios, las páginas informativas tuvieron entre el 74% y el 94% d
 
 ## Archivos
 
-Este estudio figura solo como ficha. El texto y los datos están en el registro de Zenodo y no se copiaron aquí.
+Este estudio figura solo como ficha. Los archivos del registro en Zenodo tienen acceso restringido; la página del estudio es pública.
 
 ## Cómo citar
 
