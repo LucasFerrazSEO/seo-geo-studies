@@ -1,5 +1,5 @@
 caso,segmento,modelo,icp,servicos_ou_produtos,regiao_atendida
-A,Joalheria online,B2C,"Consumidor que compara e compra joias pela internet","Joias, alianças e anéis",Brasil
+A,Joalheria online,B2C,Consumidor que compara e compra joias pela internet,"Joias, alianças e anéis",Brasil
 B,Imobiliária,B2C,"Pessoa que quer comprar, vender ou alugar imóvel","Compra, venda e aluguel de imóveis",Minas Gerais
-C,Serviços de TI,B2B,"Empresa sem TI interna ou que quer reforçar a equipe","Suporte e gestão de TI, backup em nuvem e segurança da informação","Paraná (presencial) e Brasil (remoto)"
-D,Engenharia civil,B2B,"Quem vai construir, reformar ou regularizar uma obra","Projetos de engenharia residenciais, comerciais e industriais","São Paulo e Brasil"
+C,Serviços de TI,B2B,Empresa sem TI interna ou que quer reforçar a equipe,"Suporte e gestão de TI, backup em nuvem e segurança da informação",Paraná e Brasil
+D,Engenharia civil,B2B,"Quem vai construir, reformar ou regularizar uma obra","Projetos de engenharia residenciais, comerciais e industriais",São Paulo e Brasil

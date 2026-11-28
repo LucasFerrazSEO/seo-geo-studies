@@ -1,14 +1,13 @@
 arquivo,coluna,descricao
 todos,caso,"Código do site: A, B, C ou D"
-perfis-dos-casos.csv,segmento,Segmento da empresa
-perfis-dos-casos.csv,modelo,"B2C ou B2B, como no artigo"
-perfis-dos-casos.csv,icp,Público que a empresa atende
-perfis-dos-casos.csv,servicos_ou_produtos,Serviços ou produtos oferecidos
-perfis-dos-casos.csv,regiao_atendida,"Região atendida, em nível de estado ou país"
-gsc-diario.csv,data,Data (AAAA-MM-DD)
-gsc-dispositivos.csv,dispositivo,Tipo de dispositivo
-gsc-paises.csv,pais,País da impressão
+perfis-dos-casos.csv,segmento a regiao_atendida,Descrição da empresa; região em nível de estado ou país
 gsc-*.csv,impressoes_ia,Impressões no relatório de recursos de IA generativa do Google Search Console
-bing-diario.csv,data,Data (AAAA-MM-DD)
+gsc-diario.csv e bing-diario.csv,data,Data (AAAA-MM-DD); dia ausente é dia sem dado no arquivo exportado
+gsc-dispositivos.csv,dispositivo,Tipo de dispositivo
+gsc-paises.csv,pais,"Brasil, Portugal, Angola, Moçambique e a soma dos demais"
+gsc-paginas-por-tipo.csv,tipo_de_pagina,Classificação da seção 2.3 do artigo
+gsc-paginas-por-tipo.csv,paginas,Páginas do tipo com impressão; no Caso B o arquivo exportado para em 1.000 páginas
 bing-diario.csv,citacoes,Citações no dia (Bing AI Performance)
-bing-diario.csv,paginas_citadas,Páginas citadas no dia
+bing-intencao.csv,intencao,Intenção atribuída pelo Bing
+bing-intencao.csv,consultas,Consultas da amostra com essa intenção
+bing-intencao.csv,citacoes,Soma das citações dessas consultas na amostra

@@ -1,0 +1,17 @@
+caso,tipo_de_pagina,paginas,impressoes_ia
+A,informacional,67,125015
+A,comercial,234,31527
+A,home,1,6152
+A,institucional,4,21
+B,informacional,205,100724
+B,comercial,783,12128
+B,home,3,6320
+B,institucional,9,316
+C,informacional,47,8195
+C,comercial,9,204
+C,home,1,278
+C,institucional,3,23
+D,informacional,5,3324
+D,comercial,13,1126
+D,home,1,1
+D,institucional,2,22
