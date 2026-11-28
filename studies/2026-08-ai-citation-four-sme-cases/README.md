@@ -14,7 +14,7 @@ In the four sites, informational pages took 74% to 94% of Google AI impressions,
 
 ## Files
 
-This study is listed as a record only. Its text and data are in the Zenodo record and are not copied here.
+This study is listed as a record only. The files in the Zenodo record have restricted access; the study page is public.
 
 ## How to cite
 

@@ -14,7 +14,7 @@ Nos quatro sites, as páginas informacionais ficaram com 74% a 94% das impressõ
 
 ## Arquivos
 
-Este estudo entra só como ficha. O texto e os dados estão no registro do Zenodo e não foram copiados para cá.
+Este estudo entra só como ficha. Os arquivos do registro no Zenodo têm acesso restrito; a página do estudo é pública.
 
 ## Como citar
 
