@@ -1,0 +1,26 @@
+arquivo,coluna,descricao
+perfis.csv,segmento,"busca feita: dentista, advogado, escritório de contabilidade, clínica de estética, oficina mecânica ou psicólogo"
+perfis.csv,cidade,"capital da busca: Belo Horizonte, São Paulo, Curitiba ou Recife"
+perfis.csv,faixa_posicao,"posição do perfil na lista de 20 do Google Maps: 1_a_5 ou 6_a_20"
+perfis.csv,avaliacoes,número de avaliações exibido no resultado em 2026-11-28
+perfis.csv,nota,nota média exibida (vazio quando não havia nota)
+perfis.csv,na_amostra_de_avaliacoes,"sim quando o perfil entrou no nível 2 (avaliações recentes lidas)"
+avaliacoes-recentes.csv,segmento,igual a perfis.csv
+avaliacoes-recentes.csv,cidade,igual a perfis.csv
+avaliacoes-recentes.csv,faixa_posicao,igual a perfis.csv
+avaliacoes-recentes.csv,avaliacoes_no_perfil,número de avaliações exibido no resultado
+avaliacoes-recentes.csv,nota,nota média exibida
+avaliacoes-recentes.csv,avaliacoes_lidas,"avaliações lidas (primeira página em ordem mais recentes, em geral 10)"
+avaliacoes-recentes.csv,dias_desde_a_mais_recente,dias entre a avaliação mais nova lida e 2026-11-28
+avaliacoes-recentes.csv,lidas_ultimos_90_dias,avaliações lidas com até 90 dias
+avaliacoes-recentes.csv,lidas_respondidas,avaliações lidas com resposta do proprietário
+avaliacoes-recentes.csv,pct_respondidas,lidas_respondidas ÷ avaliacoes_lidas × 100
+avaliacoes-recentes.csv,respostas_com_data,respostas cuja data relativa foi lida
+avaliacoes-recentes.csv,mediana_dias_ate_resposta,"mediana, no perfil, do tempo aproximado entre a avaliação e a resposta (data da resposta arredondada pelo Google)"
+avaliacoes-recentes.csv,lidas_nota_ate_3,avaliações lidas com nota 1 a 3
+avaliacoes-recentes.csv,lidas_nota_ate_3_respondidas,"dessas, quantas tinham resposta"
+agregado.csv,nivel,"perfis (480) ou avaliacoes (120 perfis do nível 2)"
+agregado.csv,recorte,"geral, segmento, cidade ou faixa"
+agregado.csv,grupo,valor do recorte
+agregado.csv,metrica,nome da medida (mesmos nomes do README)
+agregado.csv,valor,valor da medida (percentuais de 0 a 100)

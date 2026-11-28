@@ -1,0 +1,457 @@
+recorte,valor,tipo_fonte,respostas_validas,respostas_com_fonte,pct_com_fonte,respostas_com_tipo,pct_respostas_com_tipo,citacoes_tipo,pct_citacoes,amostra_pequena
+geral,todas,site_de_empresa,10543,8261,78.4,7249,87.7,29461,79.6,nao
+geral,todas,diretorio_marketplace,10543,8261,78.4,733,8.9,922,2.5,nao
+geral,todas,lista_ranking_terceiro,10543,8261,78.4,155,1.9,155,0.4,nao
+geral,todas,imprensa,10543,8261,78.4,884,10.7,1133,3.1,nao
+geral,todas,rede_social_forum,10543,8261,78.4,372,4.5,395,1.1,nao
+geral,todas,video,10543,8261,78.4,95,1.1,95,0.3,nao
+geral,todas,wikipedia,10543,8261,78.4,171,2.1,172,0.5,nao
+geral,todas,governo,10543,8261,78.4,172,2.1,207,0.6,nao
+geral,todas,documentacao_oficial,10543,8261,78.4,2038,24.7,2930,7.9,nao
+geral,todas,entidade_conselho,10543,8261,78.4,264,3.2,290,0.8,nao
+geral,todas,academia_pesquisa,10543,8261,78.4,194,2.3,259,0.7,nao
+geral,todas,proprio_autor,10543,8261,78.4,984,11.9,992,2.7,nao
+superficie,ChatGPT,site_de_empresa,2457,2257,91.9,1765,78.2,4483,66.7,nao
+superficie,ChatGPT,diretorio_marketplace,2457,2257,91.9,39,1.7,41,0.6,nao
+superficie,ChatGPT,lista_ranking_terceiro,2457,2257,91.9,28,1.2,28,0.4,nao
+superficie,ChatGPT,imprensa,2457,2257,91.9,28,1.2,30,0.4,nao
+superficie,ChatGPT,rede_social_forum,2457,2257,91.9,51,2.3,54,0.8,nao
+superficie,ChatGPT,video,2457,2257,91.9,0,0.0,0,0.0,nao
+superficie,ChatGPT,wikipedia,2457,2257,91.9,5,0.2,5,0.1,nao
+superficie,ChatGPT,governo,2457,2257,91.9,75,3.3,84,1.2,nao
+superficie,ChatGPT,documentacao_oficial,2457,2257,91.9,1024,45.4,1466,21.8,nao
+superficie,ChatGPT,entidade_conselho,2457,2257,91.9,160,7.1,167,2.5,nao
+superficie,ChatGPT,academia_pesquisa,2457,2257,91.9,44,1.9,45,0.7,nao
+superficie,ChatGPT,proprio_autor,2457,2257,91.9,318,14.1,323,4.8,nao
+superficie,Claude,site_de_empresa,2445,2079,85.0,1980,95.2,10997,82.0,nao
+superficie,Claude,diretorio_marketplace,2445,2079,85.0,493,23.7,657,4.9,nao
+superficie,Claude,lista_ranking_terceiro,2445,2079,85.0,40,1.9,40,0.3,nao
+superficie,Claude,imprensa,2445,2079,85.0,668,32.1,881,6.6,nao
+superficie,Claude,rede_social_forum,2445,2079,85.0,132,6.3,141,1.1,nao
+superficie,Claude,video,2445,2079,85.0,3,0.1,3,0.0,nao
+superficie,Claude,wikipedia,2445,2079,85.0,145,7.0,145,1.1,nao
+superficie,Claude,governo,2445,2079,85.0,28,1.3,29,0.2,nao
+superficie,Claude,documentacao_oficial,2445,2079,85.0,199,9.6,245,1.8,nao
+superficie,Claude,entidade_conselho,2445,2079,85.0,36,1.7,40,0.3,nao
+superficie,Claude,academia_pesquisa,2445,2079,85.0,77,3.7,109,0.8,nao
+superficie,Claude,proprio_autor,2445,2079,85.0,128,6.2,128,1.0,nao
+superficie,Gemini,site_de_empresa,2360,1358,57.5,1314,96.8,6519,90.0,nao
+superficie,Gemini,diretorio_marketplace,2360,1358,57.5,45,3.3,45,0.6,nao
+superficie,Gemini,lista_ranking_terceiro,2360,1358,57.5,60,4.4,60,0.8,nao
+superficie,Gemini,imprensa,2360,1358,57.5,100,7.4,118,1.6,nao
+superficie,Gemini,rede_social_forum,2360,1358,57.5,71,5.2,79,1.1,nao
+superficie,Gemini,video,2360,1358,57.5,85,6.3,85,1.2,nao
+superficie,Gemini,wikipedia,2360,1358,57.5,6,0.4,6,0.1,nao
+superficie,Gemini,governo,2360,1358,57.5,9,0.7,13,0.2,nao
+superficie,Gemini,documentacao_oficial,2360,1358,57.5,96,7.1,106,1.5,nao
+superficie,Gemini,entidade_conselho,2360,1358,57.5,8,0.6,8,0.1,nao
+superficie,Gemini,academia_pesquisa,2360,1358,57.5,10,0.7,15,0.2,nao
+superficie,Gemini,proprio_autor,2360,1358,57.5,186,13.7,189,2.6,nao
+superficie,Gemini (app),site_de_empresa,877,207,23.6,179,86.5,363,82.1,nao
+superficie,Gemini (app),diretorio_marketplace,877,207,23.6,5,2.4,5,1.1,nao
+superficie,Gemini (app),lista_ranking_terceiro,877,207,23.6,5,2.4,5,1.1,nao
+superficie,Gemini (app),imprensa,877,207,23.6,2,1.0,2,0.5,nao
+superficie,Gemini (app),rede_social_forum,877,207,23.6,3,1.4,3,0.7,nao
+superficie,Gemini (app),video,877,207,23.6,0,0.0,0,0.0,nao
+superficie,Gemini (app),wikipedia,877,207,23.6,0,0.0,0,0.0,nao
+superficie,Gemini (app),governo,877,207,23.6,0,0.0,0,0.0,nao
+superficie,Gemini (app),documentacao_oficial,877,207,23.6,11,5.3,11,2.5,nao
+superficie,Gemini (app),entidade_conselho,877,207,23.6,0,0.0,0,0.0,nao
+superficie,Gemini (app),academia_pesquisa,877,207,23.6,0,0.0,0,0.0,nao
+superficie,Gemini (app),proprio_autor,877,207,23.6,53,25.6,53,12.0,nao
+superficie,Google IA (AI Mode e AIO),site_de_empresa,27,23,85.2,23,100.0,111,83.5,sim
+superficie,Google IA (AI Mode e AIO),diretorio_marketplace,27,23,85.2,3,13.0,3,2.3,sim
+superficie,Google IA (AI Mode e AIO),lista_ranking_terceiro,27,23,85.2,2,8.7,2,1.5,sim
+superficie,Google IA (AI Mode e AIO),imprensa,27,23,85.2,5,21.7,5,3.8,sim
+superficie,Google IA (AI Mode e AIO),rede_social_forum,27,23,85.2,2,8.7,2,1.5,sim
+superficie,Google IA (AI Mode e AIO),video,27,23,85.2,4,17.4,4,3.0,sim
+superficie,Google IA (AI Mode e AIO),wikipedia,27,23,85.2,0,0.0,0,0.0,sim
+superficie,Google IA (AI Mode e AIO),governo,27,23,85.2,0,0.0,0,0.0,sim
+superficie,Google IA (AI Mode e AIO),documentacao_oficial,27,23,85.2,0,0.0,0,0.0,sim
+superficie,Google IA (AI Mode e AIO),entidade_conselho,27,23,85.2,1,4.3,1,0.8,sim
+superficie,Google IA (AI Mode e AIO),academia_pesquisa,27,23,85.2,0,0.0,0,0.0,sim
+superficie,Google IA (AI Mode e AIO),proprio_autor,27,23,85.2,5,21.7,5,3.8,sim
+superficie,Perplexity,site_de_empresa,2377,2337,98.3,1988,85.1,6988,77.2,nao
+superficie,Perplexity,diretorio_marketplace,2377,2337,98.3,148,6.3,171,1.9,nao
+superficie,Perplexity,lista_ranking_terceiro,2377,2337,98.3,20,0.9,20,0.2,nao
+superficie,Perplexity,imprensa,2377,2337,98.3,81,3.5,97,1.1,nao
+superficie,Perplexity,rede_social_forum,2377,2337,98.3,113,4.8,116,1.3,nao
+superficie,Perplexity,video,2377,2337,98.3,3,0.1,3,0.0,nao
+superficie,Perplexity,wikipedia,2377,2337,98.3,15,0.6,16,0.2,nao
+superficie,Perplexity,governo,2377,2337,98.3,60,2.6,81,0.9,nao
+superficie,Perplexity,documentacao_oficial,2377,2337,98.3,708,30.3,1102,12.2,nao
+superficie,Perplexity,entidade_conselho,2377,2337,98.3,59,2.5,74,0.8,nao
+superficie,Perplexity,academia_pesquisa,2377,2337,98.3,63,2.7,90,1.0,nao
+superficie,Perplexity,proprio_autor,2377,2337,98.3,294,12.6,294,3.2,nao
+protocolo,api,site_de_empresa,5144,5121,99.6,4357,85.1,19254,80.8,nao
+protocolo,api,diretorio_marketplace,5144,5121,99.6,227,4.4,239,1.0,nao
+protocolo,api,lista_ranking_terceiro,5144,5121,99.6,97,1.9,97,0.4,nao
+protocolo,api,imprensa,5144,5121,99.6,276,5.4,342,1.4,nao
+protocolo,api,rede_social_forum,5144,5121,99.6,240,4.7,253,1.1,nao
+protocolo,api,video,5144,5121,99.6,80,1.6,80,0.3,nao
+protocolo,api,wikipedia,5144,5121,99.6,133,2.6,133,0.6,nao
+protocolo,api,governo,5144,5121,99.6,138,2.7,158,0.7,nao
+protocolo,api,documentacao_oficial,5144,5121,99.6,1630,31.8,2341,9.8,nao
+protocolo,api,entidade_conselho,5144,5121,99.6,211,4.1,233,1.0,nao
+protocolo,api,academia_pesquisa,5144,5121,99.6,138,2.7,174,0.7,nao
+protocolo,api,proprio_autor,5144,5121,99.6,534,10.4,539,2.3,nao
+protocolo,navegador,site_de_empresa,5399,3140,58.2,2892,92.1,10207,77.5,nao
+protocolo,navegador,diretorio_marketplace,5399,3140,58.2,506,16.1,683,5.2,nao
+protocolo,navegador,lista_ranking_terceiro,5399,3140,58.2,58,1.8,58,0.4,nao
+protocolo,navegador,imprensa,5399,3140,58.2,608,19.4,791,6.0,nao
+protocolo,navegador,rede_social_forum,5399,3140,58.2,132,4.2,142,1.1,nao
+protocolo,navegador,video,5399,3140,58.2,15,0.5,15,0.1,nao
+protocolo,navegador,wikipedia,5399,3140,58.2,38,1.2,39,0.3,nao
+protocolo,navegador,governo,5399,3140,58.2,34,1.1,49,0.4,nao
+protocolo,navegador,documentacao_oficial,5399,3140,58.2,408,13.0,589,4.5,nao
+protocolo,navegador,entidade_conselho,5399,3140,58.2,53,1.7,57,0.4,nao
+protocolo,navegador,academia_pesquisa,5399,3140,58.2,56,1.8,85,0.6,nao
+protocolo,navegador,proprio_autor,5399,3140,58.2,450,14.3,453,3.4,nao
+superficie_protocolo,ChatGPT | api,site_de_empresa,1729,1728,99.9,1288,74.5,3010,62.3,nao
+superficie_protocolo,ChatGPT | api,diretorio_marketplace,1729,1728,99.9,17,1.0,18,0.4,nao
+superficie_protocolo,ChatGPT | api,lista_ranking_terceiro,1729,1728,99.9,14,0.8,14,0.3,nao
+superficie_protocolo,ChatGPT | api,imprensa,1729,1728,99.9,14,0.8,14,0.3,nao
+superficie_protocolo,ChatGPT | api,rede_social_forum,1729,1728,99.9,38,2.2,38,0.8,nao
+superficie_protocolo,ChatGPT | api,video,1729,1728,99.9,0,0.0,0,0.0,nao
+superficie_protocolo,ChatGPT | api,wikipedia,1729,1728,99.9,0,0.0,0,0.0,nao
+superficie_protocolo,ChatGPT | api,governo,1729,1728,99.9,70,4.1,79,1.6,nao
+superficie_protocolo,ChatGPT | api,documentacao_oficial,1729,1728,99.9,930,53.8,1309,27.1,nao
+superficie_protocolo,ChatGPT | api,entidade_conselho,1729,1728,99.9,145,8.4,152,3.1,nao
+superficie_protocolo,ChatGPT | api,academia_pesquisa,1729,1728,99.9,40,2.3,41,0.8,nao
+superficie_protocolo,ChatGPT | api,proprio_autor,1729,1728,99.9,153,8.9,155,3.2,nao
+superficie_protocolo,ChatGPT | navegador,site_de_empresa,728,529,72.7,477,90.2,1473,77.7,nao
+superficie_protocolo,ChatGPT | navegador,diretorio_marketplace,728,529,72.7,22,4.2,23,1.2,nao
+superficie_protocolo,ChatGPT | navegador,lista_ranking_terceiro,728,529,72.7,14,2.6,14,0.7,nao
+superficie_protocolo,ChatGPT | navegador,imprensa,728,529,72.7,14,2.6,16,0.8,nao
+superficie_protocolo,ChatGPT | navegador,rede_social_forum,728,529,72.7,13,2.5,16,0.8,nao
+superficie_protocolo,ChatGPT | navegador,video,728,529,72.7,0,0.0,0,0.0,nao
+superficie_protocolo,ChatGPT | navegador,wikipedia,728,529,72.7,5,0.9,5,0.3,nao
+superficie_protocolo,ChatGPT | navegador,governo,728,529,72.7,5,0.9,5,0.3,nao
+superficie_protocolo,ChatGPT | navegador,documentacao_oficial,728,529,72.7,94,17.8,157,8.3,nao
+superficie_protocolo,ChatGPT | navegador,entidade_conselho,728,529,72.7,15,2.8,15,0.8,nao
+superficie_protocolo,ChatGPT | navegador,academia_pesquisa,728,529,72.7,4,0.8,4,0.2,nao
+superficie_protocolo,ChatGPT | navegador,proprio_autor,728,529,72.7,165,31.2,168,8.9,nao
+superficie_protocolo,Claude | api,site_de_empresa,833,815,97.8,815,100.0,7122,90.1,nao
+superficie_protocolo,Claude | api,diretorio_marketplace,833,815,97.8,88,10.8,92,1.2,nao
+superficie_protocolo,Claude | api,lista_ranking_terceiro,833,815,97.8,21,2.6,21,0.3,nao
+superficie_protocolo,Claude | api,imprensa,833,815,97.8,143,17.5,187,2.4,nao
+superficie_protocolo,Claude | api,rede_social_forum,833,815,97.8,70,8.6,73,0.9,nao
+superficie_protocolo,Claude | api,video,833,815,97.8,3,0.4,3,0.0,nao
+superficie_protocolo,Claude | api,wikipedia,833,815,97.8,127,15.6,127,1.6,nao
+superficie_protocolo,Claude | api,governo,833,815,97.8,16,2.0,16,0.2,nao
+superficie_protocolo,Claude | api,documentacao_oficial,833,815,97.8,49,6.0,67,0.8,nao
+superficie_protocolo,Claude | api,entidade_conselho,833,815,97.8,14,1.7,16,0.2,nao
+superficie_protocolo,Claude | api,academia_pesquisa,833,815,97.8,48,5.9,69,0.9,nao
+superficie_protocolo,Claude | api,proprio_autor,833,815,97.8,113,13.9,113,1.4,nao
+superficie_protocolo,Claude | navegador,site_de_empresa,1612,1264,78.4,1165,92.2,3875,70.3,nao
+superficie_protocolo,Claude | navegador,diretorio_marketplace,1612,1264,78.4,405,32.0,565,10.3,nao
+superficie_protocolo,Claude | navegador,lista_ranking_terceiro,1612,1264,78.4,19,1.5,19,0.3,nao
+superficie_protocolo,Claude | navegador,imprensa,1612,1264,78.4,525,41.5,694,12.6,nao
+superficie_protocolo,Claude | navegador,rede_social_forum,1612,1264,78.4,62,4.9,68,1.2,nao
+superficie_protocolo,Claude | navegador,video,1612,1264,78.4,0,0.0,0,0.0,nao
+superficie_protocolo,Claude | navegador,wikipedia,1612,1264,78.4,18,1.4,18,0.3,nao
+superficie_protocolo,Claude | navegador,governo,1612,1264,78.4,12,0.9,13,0.2,nao
+superficie_protocolo,Claude | navegador,documentacao_oficial,1612,1264,78.4,150,11.9,178,3.2,nao
+superficie_protocolo,Claude | navegador,entidade_conselho,1612,1264,78.4,22,1.7,24,0.4,nao
+superficie_protocolo,Claude | navegador,academia_pesquisa,1612,1264,78.4,29,2.3,40,0.7,nao
+superficie_protocolo,Claude | navegador,proprio_autor,1612,1264,78.4,15,1.2,15,0.3,nao
+superficie_protocolo,Gemini (app) | navegador,site_de_empresa,877,207,23.6,179,86.5,363,82.1,nao
+superficie_protocolo,Gemini (app) | navegador,diretorio_marketplace,877,207,23.6,5,2.4,5,1.1,nao
+superficie_protocolo,Gemini (app) | navegador,lista_ranking_terceiro,877,207,23.6,5,2.4,5,1.1,nao
+superficie_protocolo,Gemini (app) | navegador,imprensa,877,207,23.6,2,1.0,2,0.5,nao
+superficie_protocolo,Gemini (app) | navegador,rede_social_forum,877,207,23.6,3,1.4,3,0.7,nao
+superficie_protocolo,Gemini (app) | navegador,video,877,207,23.6,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini (app) | navegador,wikipedia,877,207,23.6,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini (app) | navegador,governo,877,207,23.6,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini (app) | navegador,documentacao_oficial,877,207,23.6,11,5.3,11,2.5,nao
+superficie_protocolo,Gemini (app) | navegador,entidade_conselho,877,207,23.6,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini (app) | navegador,academia_pesquisa,877,207,23.6,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini (app) | navegador,proprio_autor,877,207,23.6,53,25.6,53,12.0,nao
+superficie_protocolo,Gemini | api,site_de_empresa,804,801,99.6,801,100.0,5274,90.7,nao
+superficie_protocolo,Gemini | api,diretorio_marketplace,804,801,99.6,32,4.0,32,0.6,nao
+superficie_protocolo,Gemini | api,lista_ranking_terceiro,804,801,99.6,50,6.2,50,0.9,nao
+superficie_protocolo,Gemini | api,imprensa,804,801,99.6,91,11.4,108,1.9,nao
+superficie_protocolo,Gemini | api,rede_social_forum,804,801,99.6,65,8.1,73,1.3,nao
+superficie_protocolo,Gemini | api,video,804,801,99.6,77,9.6,77,1.3,nao
+superficie_protocolo,Gemini | api,wikipedia,804,801,99.6,6,0.7,6,0.1,nao
+superficie_protocolo,Gemini | api,governo,804,801,99.6,6,0.7,6,0.1,nao
+superficie_protocolo,Gemini | api,documentacao_oficial,804,801,99.6,67,8.4,71,1.2,nao
+superficie_protocolo,Gemini | api,entidade_conselho,804,801,99.6,5,0.6,5,0.1,nao
+superficie_protocolo,Gemini | api,academia_pesquisa,804,801,99.6,9,1.1,14,0.2,nao
+superficie_protocolo,Gemini | api,proprio_autor,804,801,99.6,95,11.9,98,1.7,nao
+superficie_protocolo,Gemini | navegador,site_de_empresa,1556,557,35.8,513,92.1,1245,87.1,nao
+superficie_protocolo,Gemini | navegador,diretorio_marketplace,1556,557,35.8,13,2.3,13,0.9,nao
+superficie_protocolo,Gemini | navegador,lista_ranking_terceiro,1556,557,35.8,10,1.8,10,0.7,nao
+superficie_protocolo,Gemini | navegador,imprensa,1556,557,35.8,9,1.6,10,0.7,nao
+superficie_protocolo,Gemini | navegador,rede_social_forum,1556,557,35.8,6,1.1,6,0.4,nao
+superficie_protocolo,Gemini | navegador,video,1556,557,35.8,8,1.4,8,0.6,nao
+superficie_protocolo,Gemini | navegador,wikipedia,1556,557,35.8,0,0.0,0,0.0,nao
+superficie_protocolo,Gemini | navegador,governo,1556,557,35.8,3,0.5,7,0.5,nao
+superficie_protocolo,Gemini | navegador,documentacao_oficial,1556,557,35.8,29,5.2,35,2.4,nao
+superficie_protocolo,Gemini | navegador,entidade_conselho,1556,557,35.8,3,0.5,3,0.2,nao
+superficie_protocolo,Gemini | navegador,academia_pesquisa,1556,557,35.8,1,0.2,1,0.1,nao
+superficie_protocolo,Gemini | navegador,proprio_autor,1556,557,35.8,91,16.3,91,6.4,nao
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,site_de_empresa,27,23,85.2,23,100.0,111,83.5,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,diretorio_marketplace,27,23,85.2,3,13.0,3,2.3,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,lista_ranking_terceiro,27,23,85.2,2,8.7,2,1.5,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,imprensa,27,23,85.2,5,21.7,5,3.8,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,rede_social_forum,27,23,85.2,2,8.7,2,1.5,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,video,27,23,85.2,4,17.4,4,3.0,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,wikipedia,27,23,85.2,0,0.0,0,0.0,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,governo,27,23,85.2,0,0.0,0,0.0,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,documentacao_oficial,27,23,85.2,0,0.0,0,0.0,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,entidade_conselho,27,23,85.2,1,4.3,1,0.8,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,academia_pesquisa,27,23,85.2,0,0.0,0,0.0,sim
+superficie_protocolo,Google IA (AI Mode e AIO) | navegador,proprio_autor,27,23,85.2,5,21.7,5,3.8,sim
+superficie_protocolo,Perplexity | api,site_de_empresa,1778,1777,99.9,1453,81.8,3848,72.7,nao
+superficie_protocolo,Perplexity | api,diretorio_marketplace,1778,1777,99.9,90,5.1,97,1.8,nao
+superficie_protocolo,Perplexity | api,lista_ranking_terceiro,1778,1777,99.9,12,0.7,12,0.2,nao
+superficie_protocolo,Perplexity | api,imprensa,1778,1777,99.9,28,1.6,33,0.6,nao
+superficie_protocolo,Perplexity | api,rede_social_forum,1778,1777,99.9,67,3.8,69,1.3,nao
+superficie_protocolo,Perplexity | api,video,1778,1777,99.9,0,0.0,0,0.0,nao
+superficie_protocolo,Perplexity | api,wikipedia,1778,1777,99.9,0,0.0,0,0.0,nao
+superficie_protocolo,Perplexity | api,governo,1778,1777,99.9,46,2.6,57,1.1,nao
+superficie_protocolo,Perplexity | api,documentacao_oficial,1778,1777,99.9,584,32.9,894,16.9,nao
+superficie_protocolo,Perplexity | api,entidade_conselho,1778,1777,99.9,47,2.6,60,1.1,nao
+superficie_protocolo,Perplexity | api,academia_pesquisa,1778,1777,99.9,41,2.3,50,0.9,nao
+superficie_protocolo,Perplexity | api,proprio_autor,1778,1777,99.9,173,9.7,173,3.3,nao
+superficie_protocolo,Perplexity | navegador,site_de_empresa,599,560,93.5,535,95.5,3140,83.5,nao
+superficie_protocolo,Perplexity | navegador,diretorio_marketplace,599,560,93.5,58,10.4,74,2.0,nao
+superficie_protocolo,Perplexity | navegador,lista_ranking_terceiro,599,560,93.5,8,1.4,8,0.2,nao
+superficie_protocolo,Perplexity | navegador,imprensa,599,560,93.5,53,9.5,64,1.7,nao
+superficie_protocolo,Perplexity | navegador,rede_social_forum,599,560,93.5,46,8.2,47,1.3,nao
+superficie_protocolo,Perplexity | navegador,video,599,560,93.5,3,0.5,3,0.1,nao
+superficie_protocolo,Perplexity | navegador,wikipedia,599,560,93.5,15,2.7,16,0.4,nao
+superficie_protocolo,Perplexity | navegador,governo,599,560,93.5,14,2.5,24,0.6,nao
+superficie_protocolo,Perplexity | navegador,documentacao_oficial,599,560,93.5,124,22.1,208,5.5,nao
+superficie_protocolo,Perplexity | navegador,entidade_conselho,599,560,93.5,12,2.1,14,0.4,nao
+superficie_protocolo,Perplexity | navegador,academia_pesquisa,599,560,93.5,22,3.9,40,1.1,nao
+superficie_protocolo,Perplexity | navegador,proprio_autor,599,560,93.5,121,21.6,121,3.2,nao
+mes,2026-09,site_de_empresa,466,240,51.5,220,91.7,593,82.0,nao
+mes,2026-09,diretorio_marketplace,466,240,51.5,16,6.7,16,2.2,nao
+mes,2026-09,lista_ranking_terceiro,466,240,51.5,10,4.2,10,1.4,nao
+mes,2026-09,imprensa,466,240,51.5,8,3.3,8,1.1,nao
+mes,2026-09,rede_social_forum,466,240,51.5,5,2.1,5,0.7,nao
+mes,2026-09,video,466,240,51.5,0,0.0,0,0.0,nao
+mes,2026-09,wikipedia,466,240,51.5,9,3.8,9,1.2,nao
+mes,2026-09,governo,466,240,51.5,2,0.8,2,0.3,nao
+mes,2026-09,documentacao_oficial,466,240,51.5,28,11.7,28,3.9,nao
+mes,2026-09,entidade_conselho,466,240,51.5,5,2.1,5,0.7,nao
+mes,2026-09,academia_pesquisa,466,240,51.5,0,0.0,0,0.0,nao
+mes,2026-09,proprio_autor,466,240,51.5,47,19.6,47,6.5,nao
+mes,2026-10,site_de_empresa,4512,3589,79.5,3115,86.8,13169,78.7,nao
+mes,2026-10,diretorio_marketplace,4512,3589,79.5,305,8.5,379,2.3,nao
+mes,2026-10,lista_ranking_terceiro,4512,3589,79.5,39,1.1,39,0.2,nao
+mes,2026-10,imprensa,4512,3589,79.5,383,10.7,491,2.9,nao
+mes,2026-10,rede_social_forum,4512,3589,79.5,169,4.7,179,1.1,nao
+mes,2026-10,video,4512,3589,79.5,14,0.4,14,0.1,nao
+mes,2026-10,wikipedia,4512,3589,79.5,85,2.4,86,0.5,nao
+mes,2026-10,governo,4512,3589,79.5,101,2.8,129,0.8,nao
+mes,2026-10,documentacao_oficial,4512,3589,79.5,902,25.1,1377,8.2,nao
+mes,2026-10,entidade_conselho,4512,3589,79.5,129,3.6,148,0.9,nao
+mes,2026-10,academia_pesquisa,4512,3589,79.5,150,4.2,200,1.2,nao
+mes,2026-10,proprio_autor,4512,3589,79.5,513,14.3,518,3.1,nao
+mes,2026-11,site_de_empresa,5565,4432,79.6,3914,88.3,15699,80.3,nao
+mes,2026-11,diretorio_marketplace,5565,4432,79.6,412,9.3,527,2.7,nao
+mes,2026-11,lista_ranking_terceiro,5565,4432,79.6,106,2.4,106,0.5,nao
+mes,2026-11,imprensa,5565,4432,79.6,493,11.1,634,3.2,nao
+mes,2026-11,rede_social_forum,5565,4432,79.6,198,4.5,211,1.1,nao
+mes,2026-11,video,5565,4432,79.6,81,1.8,81,0.4,nao
+mes,2026-11,wikipedia,5565,4432,79.6,77,1.7,77,0.4,nao
+mes,2026-11,governo,5565,4432,79.6,69,1.6,76,0.4,nao
+mes,2026-11,documentacao_oficial,5565,4432,79.6,1108,25.0,1525,7.8,nao
+mes,2026-11,entidade_conselho,5565,4432,79.6,130,2.9,137,0.7,nao
+mes,2026-11,academia_pesquisa,5565,4432,79.6,44,1.0,59,0.3,nao
+mes,2026-11,proprio_autor,5565,4432,79.6,424,9.6,427,2.2,nao
+grupo_pergunta,ferramenta,site_de_empresa,761,627,82.4,607,96.8,2083,87.2,nao
+grupo_pergunta,ferramenta,diretorio_marketplace,761,627,82.4,27,4.3,27,1.1,nao
+grupo_pergunta,ferramenta,lista_ranking_terceiro,761,627,82.4,11,1.8,11,0.5,nao
+grupo_pergunta,ferramenta,imprensa,761,627,82.4,27,4.3,31,1.3,nao
+grupo_pergunta,ferramenta,rede_social_forum,761,627,82.4,55,8.8,61,2.6,nao
+grupo_pergunta,ferramenta,video,761,627,82.4,8,1.3,8,0.3,nao
+grupo_pergunta,ferramenta,wikipedia,761,627,82.4,11,1.8,11,0.5,nao
+grupo_pergunta,ferramenta,governo,761,627,82.4,3,0.5,3,0.1,nao
+grupo_pergunta,ferramenta,documentacao_oficial,761,627,82.4,105,16.7,117,4.9,nao
+grupo_pergunta,ferramenta,entidade_conselho,761,627,82.4,0,0.0,0,0.0,nao
+grupo_pergunta,ferramenta,academia_pesquisa,761,627,82.4,2,0.3,2,0.1,nao
+grupo_pergunta,ferramenta,proprio_autor,761,627,82.4,36,5.7,36,1.5,nao
+grupo_pergunta,informacional,site_de_empresa,3706,2697,72.8,1916,71.0,8927,72.1,nao
+grupo_pergunta,informacional,diretorio_marketplace,3706,2697,72.8,83,3.1,95,0.8,nao
+grupo_pergunta,informacional,lista_ranking_terceiro,3706,2697,72.8,28,1.0,28,0.2,nao
+grupo_pergunta,informacional,imprensa,3706,2697,72.8,317,11.8,382,3.1,nao
+grupo_pergunta,informacional,rede_social_forum,3706,2697,72.8,144,5.3,160,1.3,nao
+grupo_pergunta,informacional,video,3706,2697,72.8,64,2.4,64,0.5,nao
+grupo_pergunta,informacional,wikipedia,3706,2697,72.8,68,2.5,69,0.6,nao
+grupo_pergunta,informacional,governo,3706,2697,72.8,131,4.9,166,1.3,nao
+grupo_pergunta,informacional,documentacao_oficial,3706,2697,72.8,1298,48.1,1938,15.7,nao
+grupo_pergunta,informacional,entidade_conselho,3706,2697,72.8,92,3.4,112,0.9,nao
+grupo_pergunta,informacional,academia_pesquisa,3706,2697,72.8,182,6.7,247,2.0,nao
+grupo_pergunta,informacional,proprio_autor,3706,2697,72.8,188,7.0,193,1.6,nao
+grupo_pergunta,regiao,site_de_empresa,2200,1830,83.2,1726,94.3,6469,86.6,nao
+grupo_pergunta,regiao,diretorio_marketplace,2200,1830,83.2,298,16.3,428,5.7,nao
+grupo_pergunta,regiao,lista_ranking_terceiro,2200,1830,83.2,72,3.9,72,1.0,nao
+grupo_pergunta,regiao,imprensa,2200,1830,83.2,67,3.7,70,0.9,nao
+grupo_pergunta,regiao,rede_social_forum,2200,1830,83.2,127,6.9,127,1.7,nao
+grupo_pergunta,regiao,video,2200,1830,83.2,0,0.0,0,0.0,nao
+grupo_pergunta,regiao,wikipedia,2200,1830,83.2,34,1.9,34,0.5,nao
+grupo_pergunta,regiao,governo,2200,1830,83.2,7,0.4,7,0.1,nao
+grupo_pergunta,regiao,documentacao_oficial,2200,1830,83.2,3,0.2,3,0.0,nao
+grupo_pergunta,regiao,entidade_conselho,2200,1830,83.2,3,0.2,3,0.0,nao
+grupo_pergunta,regiao,academia_pesquisa,2200,1830,83.2,2,0.1,2,0.0,nao
+grupo_pergunta,regiao,proprio_autor,2200,1830,83.2,254,13.9,254,3.4,nao
+grupo_pergunta,segmento_profissional,site_de_empresa,3119,2578,82.7,2496,96.8,10297,81.6,nao
+grupo_pergunta,segmento_profissional,diretorio_marketplace,3119,2578,82.7,251,9.7,283,2.2,nao
+grupo_pergunta,segmento_profissional,lista_ranking_terceiro,3119,2578,82.7,23,0.9,23,0.2,nao
+grupo_pergunta,segmento_profissional,imprensa,3119,2578,82.7,385,14.9,531,4.2,nao
+grupo_pergunta,segmento_profissional,rede_social_forum,3119,2578,82.7,31,1.2,32,0.3,nao
+grupo_pergunta,segmento_profissional,video,3119,2578,82.7,17,0.7,17,0.1,nao
+grupo_pergunta,segmento_profissional,wikipedia,3119,2578,82.7,44,1.7,44,0.3,nao
+grupo_pergunta,segmento_profissional,governo,3119,2578,82.7,23,0.9,23,0.2,nao
+grupo_pergunta,segmento_profissional,documentacao_oficial,3119,2578,82.7,534,20.7,737,5.8,nao
+grupo_pergunta,segmento_profissional,entidade_conselho,3119,2578,82.7,169,6.6,175,1.4,nao
+grupo_pergunta,segmento_profissional,academia_pesquisa,3119,2578,82.7,8,0.3,8,0.1,nao
+grupo_pergunta,segmento_profissional,proprio_autor,3119,2578,82.7,448,17.4,451,3.6,nao
+grupo_pergunta,servico_e_contratacao,site_de_empresa,757,529,69.9,504,95.3,1685,78.4,nao
+grupo_pergunta,servico_e_contratacao,diretorio_marketplace,757,529,69.9,74,14.0,89,4.1,nao
+grupo_pergunta,servico_e_contratacao,lista_ranking_terceiro,757,529,69.9,21,4.0,21,1.0,nao
+grupo_pergunta,servico_e_contratacao,imprensa,757,529,69.9,88,16.6,119,5.5,nao
+grupo_pergunta,servico_e_contratacao,rede_social_forum,757,529,69.9,15,2.8,15,0.7,nao
+grupo_pergunta,servico_e_contratacao,video,757,529,69.9,6,1.1,6,0.3,nao
+grupo_pergunta,servico_e_contratacao,wikipedia,757,529,69.9,14,2.6,14,0.7,nao
+grupo_pergunta,servico_e_contratacao,governo,757,529,69.9,8,1.5,8,0.4,nao
+grupo_pergunta,servico_e_contratacao,documentacao_oficial,757,529,69.9,98,18.5,135,6.3,nao
+grupo_pergunta,servico_e_contratacao,entidade_conselho,757,529,69.9,0,0.0,0,0.0,nao
+grupo_pergunta,servico_e_contratacao,academia_pesquisa,757,529,69.9,0,0.0,0,0.0,nao
+grupo_pergunta,servico_e_contratacao,proprio_autor,757,529,69.9,58,11.0,58,2.7,nao
+segmento_profissional,advogados,site_de_empresa,180,153,85.0,151,98.7,676,80.6,nao
+segmento_profissional,advogados,diretorio_marketplace,180,153,85.0,11,7.2,11,1.3,nao
+segmento_profissional,advogados,lista_ranking_terceiro,180,153,85.0,0,0.0,0,0.0,nao
+segmento_profissional,advogados,imprensa,180,153,85.0,34,22.2,55,6.6,nao
+segmento_profissional,advogados,rede_social_forum,180,153,85.0,3,2.0,3,0.4,nao
+segmento_profissional,advogados,video,180,153,85.0,1,0.7,1,0.1,nao
+segmento_profissional,advogados,wikipedia,180,153,85.0,0,0.0,0,0.0,nao
+segmento_profissional,advogados,governo,180,153,85.0,0,0.0,0,0.0,nao
+segmento_profissional,advogados,documentacao_oficial,180,153,85.0,16,10.5,22,2.6,nao
+segmento_profissional,advogados,entidade_conselho,180,153,85.0,42,27.5,43,5.1,nao
+segmento_profissional,advogados,academia_pesquisa,180,153,85.0,0,0.0,0,0.0,nao
+segmento_profissional,advogados,proprio_autor,180,153,85.0,25,16.3,28,3.3,nao
+segmento_profissional,clinicas-de-estetica,site_de_empresa,108,85,78.7,83,97.6,366,86.1,sim
+segmento_profissional,clinicas-de-estetica,diretorio_marketplace,108,85,78.7,6,7.1,6,1.4,sim
+segmento_profissional,clinicas-de-estetica,lista_ranking_terceiro,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,imprensa,108,85,78.7,9,10.6,12,2.8,sim
+segmento_profissional,clinicas-de-estetica,rede_social_forum,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,video,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,wikipedia,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,governo,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,documentacao_oficial,108,85,78.7,11,12.9,14,3.3,sim
+segmento_profissional,clinicas-de-estetica,entidade_conselho,108,85,78.7,2,2.4,2,0.5,sim
+segmento_profissional,clinicas-de-estetica,academia_pesquisa,108,85,78.7,0,0.0,0,0.0,sim
+segmento_profissional,clinicas-de-estetica,proprio_autor,108,85,78.7,25,29.4,25,5.9,sim
+segmento_profissional,contadores,site_de_empresa,154,127,82.5,125,98.4,590,83.9,nao
+segmento_profissional,contadores,diretorio_marketplace,154,127,82.5,10,7.9,11,1.6,nao
+segmento_profissional,contadores,lista_ranking_terceiro,154,127,82.5,0,0.0,0,0.0,nao
+segmento_profissional,contadores,imprensa,154,127,82.5,24,18.9,39,5.5,nao
+segmento_profissional,contadores,rede_social_forum,154,127,82.5,1,0.8,1,0.1,nao
+segmento_profissional,contadores,video,154,127,82.5,1,0.8,1,0.1,nao
+segmento_profissional,contadores,wikipedia,154,127,82.5,1,0.8,1,0.1,nao
+segmento_profissional,contadores,governo,154,127,82.5,0,0.0,0,0.0,nao
+segmento_profissional,contadores,documentacao_oficial,154,127,82.5,26,20.5,35,5.0,nao
+segmento_profissional,contadores,entidade_conselho,154,127,82.5,5,3.9,5,0.7,nao
+segmento_profissional,contadores,academia_pesquisa,154,127,82.5,0,0.0,0,0.0,nao
+segmento_profissional,contadores,proprio_autor,154,127,82.5,20,15.7,20,2.8,nao
+segmento_profissional,corretores-de-seguros,site_de_empresa,146,116,79.5,112,96.6,416,77.8,nao
+segmento_profissional,corretores-de-seguros,diretorio_marketplace,146,116,79.5,13,11.2,16,3.0,nao
+segmento_profissional,corretores-de-seguros,lista_ranking_terceiro,146,116,79.5,0,0.0,0,0.0,nao
+segmento_profissional,corretores-de-seguros,imprensa,146,116,79.5,20,17.2,41,7.7,nao
+segmento_profissional,corretores-de-seguros,rede_social_forum,146,116,79.5,1,0.9,1,0.2,nao
+segmento_profissional,corretores-de-seguros,video,146,116,79.5,0,0.0,0,0.0,nao
+segmento_profissional,corretores-de-seguros,wikipedia,146,116,79.5,1,0.9,1,0.2,nao
+segmento_profissional,corretores-de-seguros,governo,146,116,79.5,0,0.0,0,0.0,nao
+segmento_profissional,corretores-de-seguros,documentacao_oficial,146,116,79.5,21,18.1,30,5.6,nao
+segmento_profissional,corretores-de-seguros,entidade_conselho,146,116,79.5,0,0.0,0,0.0,nao
+segmento_profissional,corretores-de-seguros,academia_pesquisa,146,116,79.5,1,0.9,1,0.2,nao
+segmento_profissional,corretores-de-seguros,proprio_autor,146,116,79.5,29,25.0,29,5.4,nao
+segmento_profissional,empresas-de-eventos,site_de_empresa,117,93,79.5,90,96.8,369,79.5,sim
+segmento_profissional,empresas-de-eventos,diretorio_marketplace,117,93,79.5,13,14.0,15,3.2,sim
+segmento_profissional,empresas-de-eventos,lista_ranking_terceiro,117,93,79.5,4,4.3,4,0.9,sim
+segmento_profissional,empresas-de-eventos,imprensa,117,93,79.5,20,21.5,32,6.9,sim
+segmento_profissional,empresas-de-eventos,rede_social_forum,117,93,79.5,2,2.2,2,0.4,sim
+segmento_profissional,empresas-de-eventos,video,117,93,79.5,0,0.0,0,0.0,sim
+segmento_profissional,empresas-de-eventos,wikipedia,117,93,79.5,4,4.3,4,0.9,sim
+segmento_profissional,empresas-de-eventos,governo,117,93,79.5,0,0.0,0,0.0,sim
+segmento_profissional,empresas-de-eventos,documentacao_oficial,117,93,79.5,20,21.5,26,5.6,sim
+segmento_profissional,empresas-de-eventos,entidade_conselho,117,93,79.5,0,0.0,0,0.0,sim
+segmento_profissional,empresas-de-eventos,academia_pesquisa,117,93,79.5,0,0.0,0,0.0,sim
+segmento_profissional,empresas-de-eventos,proprio_autor,117,93,79.5,12,12.9,12,2.6,sim
+segmento_profissional,engenheiros,site_de_empresa,123,99,80.5,99,100.0,393,80.7,sim
+segmento_profissional,engenheiros,diretorio_marketplace,123,99,80.5,12,12.1,12,2.5,sim
+segmento_profissional,engenheiros,lista_ranking_terceiro,123,99,80.5,0,0.0,0,0.0,sim
+segmento_profissional,engenheiros,imprensa,123,99,80.5,19,19.2,34,7.0,sim
+segmento_profissional,engenheiros,rede_social_forum,123,99,80.5,0,0.0,0,0.0,sim
+segmento_profissional,engenheiros,video,123,99,80.5,1,1.0,1,0.2,sim
+segmento_profissional,engenheiros,wikipedia,123,99,80.5,6,6.1,6,1.2,sim
+segmento_profissional,engenheiros,governo,123,99,80.5,0,0.0,0,0.0,sim
+segmento_profissional,engenheiros,documentacao_oficial,123,99,80.5,21,21.2,28,5.7,sim
+segmento_profissional,engenheiros,entidade_conselho,123,99,80.5,0,0.0,0,0.0,sim
+segmento_profissional,engenheiros,academia_pesquisa,123,99,80.5,0,0.0,0,0.0,sim
+segmento_profissional,engenheiros,proprio_autor,123,99,80.5,13,13.1,13,2.7,sim
+segmento_profissional,industrias,site_de_empresa,117,91,77.8,85,93.4,388,84.3,sim
+segmento_profissional,industrias,diretorio_marketplace,117,91,77.8,10,11.0,11,2.4,sim
+segmento_profissional,industrias,lista_ranking_terceiro,117,91,77.8,1,1.1,1,0.2,sim
+segmento_profissional,industrias,imprensa,117,91,77.8,5,5.5,7,1.5,sim
+segmento_profissional,industrias,rede_social_forum,117,91,77.8,0,0.0,0,0.0,sim
+segmento_profissional,industrias,video,117,91,77.8,0,0.0,0,0.0,sim
+segmento_profissional,industrias,wikipedia,117,91,77.8,1,1.1,1,0.2,sim
+segmento_profissional,industrias,governo,117,91,77.8,0,0.0,0,0.0,sim
+segmento_profissional,industrias,documentacao_oficial,117,91,77.8,23,25.3,36,7.8,sim
+segmento_profissional,industrias,entidade_conselho,117,91,77.8,0,0.0,0,0.0,sim
+segmento_profissional,industrias,academia_pesquisa,117,91,77.8,1,1.1,1,0.2,sim
+segmento_profissional,industrias,proprio_autor,117,91,77.8,15,16.5,15,3.3,sim
+segmento_profissional,medicos,site_de_empresa,121,106,87.6,106,100.0,421,80.0,nao
+segmento_profissional,medicos,diretorio_marketplace,121,106,87.6,15,14.2,22,4.2,nao
+segmento_profissional,medicos,lista_ranking_terceiro,121,106,87.6,0,0.0,0,0.0,nao
+segmento_profissional,medicos,imprensa,121,106,87.6,10,9.4,12,2.3,nao
+segmento_profissional,medicos,rede_social_forum,121,106,87.6,0,0.0,0,0.0,nao
+segmento_profissional,medicos,video,121,106,87.6,1,0.9,1,0.2,nao
+segmento_profissional,medicos,wikipedia,121,106,87.6,0,0.0,0,0.0,nao
+segmento_profissional,medicos,governo,121,106,87.6,1,0.9,1,0.2,nao
+segmento_profissional,medicos,documentacao_oficial,121,106,87.6,16,15.1,23,4.4,nao
+segmento_profissional,medicos,entidade_conselho,121,106,87.6,30,28.3,32,6.1,nao
+segmento_profissional,medicos,academia_pesquisa,121,106,87.6,0,0.0,0,0.0,nao
+segmento_profissional,medicos,proprio_autor,121,106,87.6,14,13.2,14,2.7,nao
+segmento_profissional,nutricionistas,site_de_empresa,145,123,84.8,122,99.2,465,77.8,nao
+segmento_profissional,nutricionistas,diretorio_marketplace,145,123,84.8,16,13.0,16,2.7,nao
+segmento_profissional,nutricionistas,lista_ranking_terceiro,145,123,84.8,0,0.0,0,0.0,nao
+segmento_profissional,nutricionistas,imprensa,145,123,84.8,18,14.6,21,3.5,nao
+segmento_profissional,nutricionistas,rede_social_forum,145,123,84.8,0,0.0,0,0.0,nao
+segmento_profissional,nutricionistas,video,145,123,84.8,0,0.0,0,0.0,nao
+segmento_profissional,nutricionistas,wikipedia,145,123,84.8,4,3.3,4,0.7,nao
+segmento_profissional,nutricionistas,governo,145,123,84.8,0,0.0,0,0.0,nao
+segmento_profissional,nutricionistas,documentacao_oficial,145,123,84.8,22,17.9,28,4.7,nao
+segmento_profissional,nutricionistas,entidade_conselho,145,123,84.8,22,17.9,22,3.7,nao
+segmento_profissional,nutricionistas,academia_pesquisa,145,123,84.8,1,0.8,1,0.2,nao
+segmento_profissional,nutricionistas,proprio_autor,145,123,84.8,41,33.3,41,6.9,nao
+segmento_profissional,pequenas,site_de_empresa,140,113,80.7,113,100.0,432,80.6,nao
+segmento_profissional,pequenas,diretorio_marketplace,140,113,80.7,20,17.7,21,3.9,nao
+segmento_profissional,pequenas,lista_ranking_terceiro,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,imprensa,140,113,80.7,19,16.8,22,4.1,nao
+segmento_profissional,pequenas,rede_social_forum,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,video,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,wikipedia,140,113,80.7,6,5.3,6,1.1,nao
+segmento_profissional,pequenas,governo,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,documentacao_oficial,140,113,80.7,23,20.4,33,6.2,nao
+segmento_profissional,pequenas,entidade_conselho,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,academia_pesquisa,140,113,80.7,0,0.0,0,0.0,nao
+segmento_profissional,pequenas,proprio_autor,140,113,80.7,22,19.5,22,4.1,nao
+segmento_profissional,psicologos,site_de_empresa,105,93,88.6,93,100.0,419,81.0,sim
+segmento_profissional,psicologos,diretorio_marketplace,105,93,88.6,9,9.7,10,1.9,sim
+segmento_profissional,psicologos,lista_ranking_terceiro,105,93,88.6,0,0.0,0,0.0,sim
+segmento_profissional,psicologos,imprensa,105,93,88.6,12,12.9,13,2.5,sim
+segmento_profissional,psicologos,rede_social_forum,105,93,88.6,2,2.2,2,0.4,sim
+segmento_profissional,psicologos,video,105,93,88.6,0,0.0,0,0.0,sim
+segmento_profissional,psicologos,wikipedia,105,93,88.6,3,3.2,3,0.6,sim
+segmento_profissional,psicologos,governo,105,93,88.6,1,1.1,1,0.2,sim
+segmento_profissional,psicologos,documentacao_oficial,105,93,88.6,13,14.0,15,2.9,sim
+segmento_profissional,psicologos,entidade_conselho,105,93,88.6,30,32.3,33,6.4,sim
+segmento_profissional,psicologos,academia_pesquisa,105,93,88.6,4,4.3,4,0.8,sim
+segmento_profissional,psicologos,proprio_autor,105,93,88.6,17,18.3,17,3.3,sim

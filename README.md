@@ -1,0 +1,82 @@
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
+
+# seo-geo-studies
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
+SEO and GEO studies published by Lucas Ferraz: full text, CSV data, variable dictionaries, protocols and a link to the Zenodo DOI when there is one.
+
+## Contents
+
+- [Studies](#studies)
+- [How to cite](#how-to-cite)
+- [Data format](#data-format)
+- [FAQ](#faq)
+- [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
+- [Contributing](#contributing)
+- [Author](#author)
+- [License](#license)
+
+## Studies
+
+| Study | Date | DOI | Page | Data |
+|---|---|---|---|---|
+| [How AI systems cite small business websites in Brazil: a four-case study](studies/2026-08-ai-citation-four-sme-cases/README.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/22928424) | [page](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | - |
+| [AI readiness of GEO agencies in Brazil](studies/2026-09-geo-agencies-ai-readiness/README.md) | 2026-09 | pending | [page](https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/) | [data](studies/2026-09-geo-agencies-ai-readiness/data) |
+| [Law firms recommended by AI in Brazil](studies/2026-09-law-firms-recommended-by-ai/README.md) | 2026-09 | pending | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [data](studies/2026-09-law-firms-recommended-by-ai/data) |
+| [When Google AI Mode builds a table in the answer](studies/2026-10-ai-mode-tables/README.md) | 2026-10 | [10.5281/zenodo.23130680](https://zenodo.org/records/23130681) | [page](https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/) | [data](studies/2026-10-ai-mode-tables/data) |
+| [What blocks service business websites](studies/2026-11-what-blocks-service-business-websites/README.md) | 2026-11 | pending | [page](https://lucasferrazseo.com/blog/benchmark/erros-em-sites-de-empresas/) | [data](studies/2026-11-what-blocks-service-business-websites/data) |
+| [AI visibility benchmark for local services](studies/2026-11-ai-visibility-local-services/README.md) | 2026-11 | pending | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/) | [data](studies/2026-11-ai-visibility-local-services/data) |
+| [Sources AI assistants cite](studies/2026-11-sources-ai-cites/README.md) | 2026-11 | [10.5281/zenodo.24620181](https://zenodo.org/records/24620182) | [page](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/) | [data](studies/2026-11-sources-ai-cites/data) |
+| [Google reputation of local businesses](studies/2026-11-local-business-google-reputation/README.md) | 2026-11 | pending | [page](https://lucasferrazseo.com/blog/benchmark/reputacao-no-google-de-negocios-locais/) | [data](studies/2026-11-local-business-google-reputation/data) |
+
+## How to cite
+
+Cite the individual study. Use the DOI when it exists; otherwise cite the study page. Each folder has a `CITATION.cff`.
+
+## Data format
+
+CSV files are UTF-8. Each folder with data has a variable dictionary and `checksums.sha256`. `python scripts/verify_zenodo.py` compares the files that have a Zenodo record with the MD5 published there.
+
+## FAQ
+
+**Why is one study listed without data?** The four-case study is kept as a record with its DOI only.
+
+**Why do some studies have no DOI?** They have no Zenodo record yet. The table shows it as pending.
+
+## Limitations
+
+Each study states its own limits. Samples are not a census, AI answers change over time, and no study claims cause.
+
+## Learn more
+
+These pages are written in Brazilian Portuguese.
+
+- [Estudos](https://lucasferraz.com/estudos/)
+- [Benchmarks](https://lucasferrazseo.com/blog/benchmark/)
+- [Método Rodada de Citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/)
+- [Protocolo de medição com versão](https://lucasferraz.com/blog/protocolo-de-medicao-com-versao/)
+- [Schema Dataset e dados abertos](https://lucasferraz.com/blog/schema-dataset-e-dados-abertos/)
+
+## Related repositories
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol)
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger)
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report)
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type)
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists)
+- [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization)
+
+## Contributing
+
+Report errors through [GitHub Issues](https://github.com/LucasFerrazSEO/seo-geo-studies/issues).
+
+## Author
+
+[Lucas Ferraz](https://lucasferraz.com) is an SEO, website development and Generative Engine Optimization specialist and the founder of [Lucas Ferraz SEO](https://lucasferrazseo.com).
+
+## License
+
+Text and data: CC BY 4.0 ([LICENSE](LICENSE)). Scripts: MIT ([LICENSE-CODE](LICENSE-CODE)).

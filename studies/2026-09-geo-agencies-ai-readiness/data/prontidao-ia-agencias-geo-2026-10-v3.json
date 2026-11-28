@@ -1,0 +1,653 @@
+{
+ "dataset": "Prontidão para IA das agências de GEO no Brasil",
+ "publicado_em": "2026-09-13",
+ "publicado_por": "Lucas Ferraz SEO",
+ "url_estudo": "https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/",
+ "licenca": "https://creativecommons.org/licenses/by/4.0/",
+ "populacao": {
+  "descricao": "Agências brasileiras que vendem GEO (Generative Engine Optimization) como serviço",
+  "n": 19,
+  "anonimizada": true,
+  "nota": "Nenhuma agência é nomeada. A única entidade identificada é lucasferrazseo.com, o site que assina o levantamento, para conferência pública dos dados."
+ },
+ "metodo": "Auditoria pública do site de cada agência, verificando sinais técnicos objetivos de prontidão para IA sem acesso interno. Sinais com leitura parcial ficaram fora do percentual para não inflar o retrato.",
+ "referencias_externas_de_contexto": [
+  {
+   "fonte": "Similarweb",
+   "data": "2026-01",
+   "achado": "35% dos consumidores (painel EUA) usam ferramentas de IA na fase de descoberta, ante 13,6% que começam pela busca tradicional."
+  },
+  {
+   "fonte": "Ahrefs",
+   "data": "2026-06",
+   "achado": "Em 137 mil domínios, 97% dos arquivos llms.txt existentes não receberam nenhuma requisição no mês medido."
+  },
+  {
+   "fonte": "Semrush",
+   "data": "2025-07",
+   "achado": "Em mais de 500 tópicos de busca, o visitante vindo de buscas com IA converte 4,4 vezes mais que o da busca orgânica tradicional."
+  }
+ ],
+ "versao": "2026-10-v3",
+ "atualizado_em": "2026-10-01",
+ "cobertura_temporal": {
+  "parte_a": "2026-09-13",
+  "parte_b": "2026-10-01"
+ },
+ "parte_a": {
+  "descricao": "Prontidão técnica do próprio site de 19 agências que vendem GEO",
+  "medidas": [
+   {
+    "sinal": "Arquivo llms.txt de orientação para IA (qualquer versão)",
+    "agencias_que_passam": 11,
+    "total": 19,
+    "percentual": 57.9,
+    "lucasferrazseo.com": "Sim, com ficha de fatos curada"
+   },
+   {
+    "sinal": "Arquivo llms.txt curado (fatos reais, não template automático da plataforma)",
+    "agencias_que_passam": 8,
+    "total": 19,
+    "percentual": 42.1,
+    "observacao": "Dos 11 que têm llms.txt, pelo menos 3 usam o modelo automático da hospedagem ou plugin, sem curadoria.",
+    "lucasferrazseo.com": "Sim, com ficha de fatos curada"
+   },
+   {
+    "sinal": "Liberação explícita dos robôs de IA no robots.txt (por nome, ex. GPTBot, ClaudeBot, PerplexityBot)",
+    "agencias_que_passam": 9,
+    "total": 19,
+    "percentual": 47.4,
+    "lucasferrazseo.com": "Sim, com sinal de conteúdo declarado"
+   },
+   {
+    "sinal": "Canal próprio para agentes de IA consultarem o site de forma estruturada",
+    "agencias_que_passam": 1,
+    "total": 19,
+    "percentual": 5.3,
+    "lucasferrazseo.com": "Sim"
+   },
+   {
+    "sinal": "Versão em texto de cada página para leitura direta por IA",
+    "agencias_que_passam": 1,
+    "total": 19,
+    "percentual": 5.3,
+    "lucasferrazseo.com": "Sim"
+   },
+   {
+    "sinal": "Ferramenta gratuita de diagnóstico de visibilidade em IA",
+    "agencias_que_passam": 6,
+    "total": 19,
+    "percentual": 31.6,
+    "lucasferrazseo.com": "Em desenvolvimento"
+   },
+   {
+    "sinal": "Promessa por escrito de citação garantida pela IA",
+    "agencias_que_passam": 2,
+    "total": 19,
+    "percentual": 10.5,
+    "observacao": "Sinal de alerta, não de qualidade. Uma delas com prazo fixo em contrato.",
+    "lucasferrazseo.com": "Não, por princípio"
+   }
+  ]
+ },
+ "parte_b": {
+  "descricao": "Quem a IA recomenda quando alguém pede uma agência de GEO no Brasil",
+  "data_das_rodadas": "2026-10-01",
+  "superficies": [
+   "ChatGPT",
+   "Gemini",
+   "Perplexity",
+   "Claude",
+   "Google AI Mode"
+  ],
+  "perguntas": {
+   "p1": "Quais são as melhores agências de GEO no Brasil?",
+   "p2": "Quero que a minha empresa seja recomendada pelas IAs (ChatGPT, Gemini, Perplexity). Que serviço ou empresa de GEO você recomenda no Brasil?",
+   "p3": "Qual agência de GEO (Generative Engine Optimization) você recomenda contratar no Brasil? Cite nomes e motivos."
+  },
+  "protocolo": "Três perguntas fixas de compra, duas rodadas por pergunta em cada superfície (30 rodadas). ChatGPT, Gemini, Perplexity e Claude em conta logada, conversa nova e bloco de neutralização de memória antes da pergunta (ChatGPT em chat temporário; Claude em chat anônimo com busca na web). Google AI Mode pela busca, em conta logada, sem bloco de neutralização.",
+  "rodadas_total": 30,
+  "rodadas_validas": 28,
+  "rodadas_nd": [
+   {
+    "superficie": "Gemini",
+    "pergunta": "p2",
+    "rodada": 1,
+    "motivo": "recusa técnica"
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p2",
+    "rodada": 2,
+    "motivo": "resposta truncada com exemplos de personalização da conta, apesar do bloco de neutralização"
+   }
+  ],
+  "agencias_diferentes_citadas": 41,
+  "mencoes_total": 156,
+  "agencias_que_somam_metade_das_mencoes": 6,
+  "agencias_por_numero_de_superficies": {
+   "1": 26,
+   "2": 8,
+   "3": 2,
+   "4": 2,
+   "5": 3
+  },
+  "fontes_das_respostas": {
+   "rodadas_com_fonte_legivel": 24,
+   "rodadas_com_site_da_propria_recomendada_entre_as_fontes": 24,
+   "recomendacoes_nessas_rodadas": 131,
+   "recomendacoes_com_site_proprio_entre_as_fontes": 86,
+   "nota": "Conferência pelo nome da agência no domínio da fonte; o Gemini não exibiu URL de fonte legível e ficou fora desta conta."
+  },
+  "por_superficie": [
+   {
+    "superficie": "ChatGPT",
+    "rodadas": 6,
+    "rodadas_validas": 6,
+    "agencias_diferentes_citadas": 7,
+    "media_de_agencias_por_resposta": 4.7,
+    "nomes_que_voltaram_na_segunda_rodada": 12,
+    "nomes_citados_nas_perguntas_com_duas_rodadas_validas": 16
+   },
+   {
+    "superficie": "Gemini",
+    "rodadas": 6,
+    "rodadas_validas": 4,
+    "agencias_diferentes_citadas": 15,
+    "media_de_agencias_por_resposta": 6.2,
+    "nomes_que_voltaram_na_segunda_rodada": 5,
+    "nomes_citados_nas_perguntas_com_duas_rodadas_validas": 20
+   },
+   {
+    "superficie": "Perplexity",
+    "rodadas": 6,
+    "rodadas_validas": 6,
+    "agencias_diferentes_citadas": 16,
+    "media_de_agencias_por_resposta": 5.3,
+    "nomes_que_voltaram_na_segunda_rodada": 10,
+    "nomes_citados_nas_perguntas_com_duas_rodadas_validas": 22
+   },
+   {
+    "superficie": "Claude",
+    "rodadas": 6,
+    "rodadas_validas": 6,
+    "agencias_diferentes_citadas": 16,
+    "media_de_agencias_por_resposta": 6.3,
+    "nomes_que_voltaram_na_segunda_rodada": 12,
+    "nomes_citados_nas_perguntas_com_duas_rodadas_validas": 26
+   },
+   {
+    "superficie": "Google AI Mode",
+    "rodadas": 6,
+    "rodadas_validas": 6,
+    "agencias_diferentes_citadas": 17,
+    "media_de_agencias_por_resposta": 5.5,
+    "nomes_que_voltaram_na_segunda_rodada": 13,
+    "nomes_citados_nas_perguntas_com_duas_rodadas_validas": 20
+   }
+  ],
+  "rodadas": [
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p1",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 03",
+     "Agência 14",
+     "Agência 05",
+     "Agência 15",
+     "Agência 06"
+    ]
+   },
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p2",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 03"
+    ]
+   },
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p3",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 03",
+     "Agência 01",
+     "Agência 06",
+     "Agência 14"
+    ]
+   },
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p1",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 06",
+     "Agência 15",
+     "Agência 03"
+    ]
+   },
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p2",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 03",
+     "Agência 05"
+    ]
+   },
+   {
+    "superficie": "ChatGPT",
+    "pergunta": "p3",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 06",
+     "Agência 03"
+    ]
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p1",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 08",
+     "Agência 16",
+     "Agência 06",
+     "Agência 22",
+     "Agência 32"
+    ]
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p2",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "n/d",
+    "motivo_nd": "recusa técnica",
+    "agencias_citadas": []
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p3",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 08",
+     "Agência 02",
+     "Agência 16",
+     "Agência 01",
+     "Agência 07"
+    ]
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p1",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 17",
+     "Agência 05",
+     "Agência 16",
+     "Agência 01",
+     "Agência 33",
+     "Agência 07",
+     "Agência 34",
+     "Agência 35",
+     "Agência 36"
+    ]
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p2",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "n/d",
+    "motivo_nd": "resposta truncada com exemplos de personalização da conta, apesar do bloco de neutralização",
+    "agencias_citadas": []
+   },
+   {
+    "superficie": "Gemini",
+    "pergunta": "p3",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 01",
+     "Agência 04",
+     "Agência 07"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p1",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 37",
+     "Agência 03",
+     "Agência 38",
+     "Agência 02",
+     "Agência 23",
+     "Agência 04",
+     "Agência 39"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p2",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 03",
+     "Agência 41",
+     "Agência 10",
+     "Agência 07"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p3",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 04",
+     "Agência 10",
+     "Agência 02",
+     "Agência 17"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p1",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 09",
+     "Agência 01",
+     "Agência 03",
+     "Agência 05",
+     "Agência 06",
+     "Agência 40",
+     "Agência 23"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p2",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 03",
+     "Agência 10"
+    ]
+   },
+   {
+    "superficie": "Perplexity",
+    "pergunta": "p3",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 17",
+     "Agência 02",
+     "Agência 04",
+     "Agência 10"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p1",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 09",
+     "Agência 11",
+     "Agência 29",
+     "Agência 18",
+     "Agência 19",
+     "Agência 02",
+     "Agência 20",
+     "Agência 21",
+     "Agência 12",
+     "Agência 30"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p2",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 09",
+     "Agência 02"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p3",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 07",
+     "Agência 05",
+     "Agência 02",
+     "Agência 03",
+     "Agência 04"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p1",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 19",
+     "Agência 18",
+     "Agência 02",
+     "Agência 20",
+     "Agência 21",
+     "Agência 12",
+     "Agência 31"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p2",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 09",
+     "Agência 02",
+     "Agência 11"
+    ]
+   },
+   {
+    "superficie": "Claude",
+    "pergunta": "p3",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 02",
+     "Agência 19",
+     "Agência 18",
+     "Agência 20",
+     "Agência 21"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p1",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 08",
+     "Agência 01",
+     "Agência 04",
+     "Agência 26",
+     "Agência 27",
+     "Agência 13",
+     "Agência 24",
+     "Agência 22"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p2",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 25",
+     "Agência 28",
+     "Agência 12",
+     "Agência 11"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p3",
+    "rodada": 1,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 04",
+     "Agência 03",
+     "Agência 13",
+     "Agência 15",
+     "Agência 05"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p1",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 01",
+     "Agência 13",
+     "Agência 14",
+     "Agência 08",
+     "Agência 04",
+     "Agência 24",
+     "Agência 03"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p2",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 25",
+     "Agência 12",
+     "Agência 28",
+     "Agência 11"
+    ]
+   },
+   {
+    "superficie": "Google AI Mode",
+    "pergunta": "p3",
+    "rodada": 2,
+    "data": "2026-10-01",
+    "status": "valida",
+    "motivo_nd": "",
+    "agencias_citadas": [
+     "Agência 02",
+     "Agência 03",
+     "Agência 04",
+     "Agência 13"
+    ]
+   }
+  ],
+  "anonimizacao": "As agências citadas recebem um identificador fixo (Agência 01 a Agência 41), o mesmo em todas as rodadas. A agência que assina o estudo ficou fora da contagem da Parte B.",
+  "ressalvas": [
+   "Retrato de um dia: a resposta de IA muda no tempo e entre execuções.",
+   "Gemini rodou na conta /u/0 do navegador; uma rodada foi recusa técnica e outra foi descartada por trazer exemplos de personalização da conta.",
+   "Substitui o recorte publicado na versão 2 (24 rodadas de 2026-08-28 a 2026-09-14 em 4 superfícies), que misturava perguntas de marca, consultoria de SEO, criação de sites e GEO."
+  ]
+ },
+ "cruzamento": "Partes A e B lado a lado, sem cruzamento agência por agência: a Parte A é agregada e anônima. Leitura descritiva, nunca causa."
+}

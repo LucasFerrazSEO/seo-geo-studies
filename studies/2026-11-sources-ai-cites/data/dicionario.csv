@@ -1,0 +1,26 @@
+arquivo,coluna,descricao
+respostas.csv,data,data da resposta (AAAA-MM-DD)
+respostas.csv,mes,mês da resposta (AAAA-MM)
+respostas.csv,superficie,"IA medida: ChatGPT, Claude, Gemini, Gemini (app), Perplexity, Google IA (AI Mode e AIO)"
+respostas.csv,protocolo,"navegador (resposta lida na interface) ou api (resposta pela API com busca na web); números só se comparam dentro do mesmo protocolo"
+respostas.csv,canal,"canal registrado: embutido, embutido-chat-temporario, chrome-extensao ou api-{modelo}"
+respostas.csv,rodada,repetição da mesma pergunta no mesmo dia (1 a 3 no protocolo padrão; n/d quando não registrada)
+respostas.csv,grupo_pergunta,"regiao (contratação em uma cidade), segmento_profissional, informacional (conceito e como fazer), ferramenta, servico_e_contratacao"
+respostas.csv,segmento_profissional,segmento do negócio quando a pergunta é de um segmento (ex.: advogados); vazio nos demais
+respostas.csv,n_dominios,número de domínios distintos citados como fonte na resposta
+respostas.csv,n_{tipo},"número de domínios do tipo na resposta; tipos: site_de_empresa, diretorio_marketplace, lista_ranking_terceiro, imprensa, rede_social_forum, video, wikipedia, governo, documentacao_oficial, entidade_conselho, academia_pesquisa, proprio_autor"
+agregado.csv,recorte,"dimensão do recorte: geral, superficie, protocolo, superficie_protocolo, mes, grupo_pergunta, segmento_profissional"
+agregado.csv,valor,valor da dimensão
+agregado.csv,tipo_fonte,tipo de fonte
+agregado.csv,respostas_validas,respostas válidas no recorte
+agregado.csv,respostas_com_fonte,respostas do recorte com ao menos um domínio citado
+agregado.csv,pct_com_fonte,respostas_com_fonte / respostas_validas × 100
+agregado.csv,respostas_com_tipo,respostas com fonte que citaram ao menos um domínio do tipo
+agregado.csv,pct_respostas_com_tipo,respostas_com_tipo / respostas_com_fonte × 100
+agregado.csv,citacoes_tipo,domínios do tipo somados nas respostas do recorte
+agregado.csv,pct_citacoes,citacoes_tipo / total de domínios citados no recorte × 100
+agregado.csv,amostra_pequena,sim quando o recorte tem menos de 100 respostas com fonte
+classificacao.csv,criterio,"lista (domínio revisado à mão), regra (padrão de domínio), padrao_revisado ou padrao_nao_revisado (site_de_empresa por exclusão)"
+classificacao.csv,valor,domínio ou expressão regular da regra
+classificacao.csv,tipo_fonte,tipo atribuído
+classificacao.csv,citacoes_no_periodo,citações de domínio cobertas pelo critério no período

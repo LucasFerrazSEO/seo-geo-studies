@@ -1,0 +1,481 @@
+segmento,cidade,faixa_posicao,avaliacoes,nota,na_amostra_de_avaliacoes
+dentista,Belo Horizonte,1_a_5,833,4.7,sim
+dentista,Belo Horizonte,1_a_5,771,4.9,nao
+dentista,Belo Horizonte,1_a_5,991,4.7,nao
+dentista,Belo Horizonte,1_a_5,1222,4.6,nao
+dentista,Belo Horizonte,1_a_5,1017,5,sim
+dentista,Belo Horizonte,6_a_20,177,5,nao
+dentista,Belo Horizonte,6_a_20,795,4.9,nao
+dentista,Belo Horizonte,6_a_20,108,4.9,nao
+dentista,Belo Horizonte,6_a_20,302,5,nao
+dentista,Belo Horizonte,6_a_20,443,4.3,sim
+dentista,Belo Horizonte,6_a_20,652,4.1,nao
+dentista,Belo Horizonte,6_a_20,145,4.7,nao
+dentista,Belo Horizonte,6_a_20,947,5,nao
+dentista,Belo Horizonte,6_a_20,193,4.5,nao
+dentista,Belo Horizonte,6_a_20,16,5,sim
+dentista,Belo Horizonte,6_a_20,241,4.9,nao
+dentista,Belo Horizonte,6_a_20,520,4.8,nao
+dentista,Belo Horizonte,6_a_20,133,5,nao
+dentista,Belo Horizonte,6_a_20,152,4.9,nao
+dentista,Belo Horizonte,6_a_20,671,4.9,sim
+dentista,São Paulo,1_a_5,525,5,sim
+dentista,São Paulo,1_a_5,246,4.9,nao
+dentista,São Paulo,1_a_5,724,4.3,nao
+dentista,São Paulo,1_a_5,247,4.6,nao
+dentista,São Paulo,1_a_5,155,4.8,sim
+dentista,São Paulo,6_a_20,239,5,nao
+dentista,São Paulo,6_a_20,458,4.8,nao
+dentista,São Paulo,6_a_20,95,5,nao
+dentista,São Paulo,6_a_20,369,4.7,nao
+dentista,São Paulo,6_a_20,212,5,sim
+dentista,São Paulo,6_a_20,64,5,nao
+dentista,São Paulo,6_a_20,67,4.8,nao
+dentista,São Paulo,6_a_20,425,4.9,nao
+dentista,São Paulo,6_a_20,123,4.9,nao
+dentista,São Paulo,6_a_20,112,4.9,sim
+dentista,São Paulo,6_a_20,233,4.9,nao
+dentista,São Paulo,6_a_20,1036,5,nao
+dentista,São Paulo,6_a_20,981,5,nao
+dentista,São Paulo,6_a_20,166,5,nao
+dentista,São Paulo,6_a_20,131,4.9,sim
+dentista,Curitiba,1_a_5,165,4.9,sim
+dentista,Curitiba,1_a_5,1922,4.6,nao
+dentista,Curitiba,1_a_5,698,4.7,nao
+dentista,Curitiba,1_a_5,187,4.2,nao
+dentista,Curitiba,1_a_5,71,5,sim
+dentista,Curitiba,6_a_20,408,5,nao
+dentista,Curitiba,6_a_20,164,4.9,nao
+dentista,Curitiba,6_a_20,687,4.9,nao
+dentista,Curitiba,6_a_20,93,4.8,nao
+dentista,Curitiba,6_a_20,123,4.5,sim
+dentista,Curitiba,6_a_20,434,4.9,nao
+dentista,Curitiba,6_a_20,436,5,nao
+dentista,Curitiba,6_a_20,12,5,nao
+dentista,Curitiba,6_a_20,503,4.7,nao
+dentista,Curitiba,6_a_20,438,5,sim
+dentista,Curitiba,6_a_20,76,4.9,nao
+dentista,Curitiba,6_a_20,444,5,nao
+dentista,Curitiba,6_a_20,654,4.9,nao
+dentista,Curitiba,6_a_20,48,4.9,nao
+dentista,Curitiba,6_a_20,1104,5,sim
+dentista,Recife,1_a_5,484,4.9,sim
+dentista,Recife,1_a_5,764,4.4,nao
+dentista,Recife,1_a_5,1730,4.9,nao
+dentista,Recife,1_a_5,1860,4.7,nao
+dentista,Recife,1_a_5,197,5,sim
+dentista,Recife,6_a_20,118,5,nao
+dentista,Recife,6_a_20,463,5,nao
+dentista,Recife,6_a_20,55,4.4,nao
+dentista,Recife,6_a_20,91,5,nao
+dentista,Recife,6_a_20,159,4.9,sim
+dentista,Recife,6_a_20,109,5,nao
+dentista,Recife,6_a_20,70,5,nao
+dentista,Recife,6_a_20,532,5,nao
+dentista,Recife,6_a_20,51,4.2,nao
+dentista,Recife,6_a_20,117,4.9,sim
+dentista,Recife,6_a_20,631,4.9,nao
+dentista,Recife,6_a_20,239,4.9,nao
+dentista,Recife,6_a_20,456,5,nao
+dentista,Recife,6_a_20,173,5,nao
+dentista,Recife,6_a_20,250,4.8,sim
+advogado,Belo Horizonte,1_a_5,675,4.9,sim
+advogado,Belo Horizonte,1_a_5,68,5,nao
+advogado,Belo Horizonte,1_a_5,924,4.8,nao
+advogado,Belo Horizonte,1_a_5,267,5,nao
+advogado,Belo Horizonte,1_a_5,2869,4.9,sim
+advogado,Belo Horizonte,6_a_20,521,4.9,nao
+advogado,Belo Horizonte,6_a_20,109,4.9,nao
+advogado,Belo Horizonte,6_a_20,50,5,nao
+advogado,Belo Horizonte,6_a_20,335,5,nao
+advogado,Belo Horizonte,6_a_20,282,5,sim
+advogado,Belo Horizonte,6_a_20,167,5,nao
+advogado,Belo Horizonte,6_a_20,225,4.9,nao
+advogado,Belo Horizonte,6_a_20,128,4.9,nao
+advogado,Belo Horizonte,6_a_20,406,5,nao
+advogado,Belo Horizonte,6_a_20,803,5,sim
+advogado,Belo Horizonte,6_a_20,1321,5,nao
+advogado,Belo Horizonte,6_a_20,99,5,nao
+advogado,Belo Horizonte,6_a_20,926,4.9,nao
+advogado,Belo Horizonte,6_a_20,29,5,nao
+advogado,Belo Horizonte,6_a_20,140,4.9,sim
+advogado,São Paulo,1_a_5,842,5,sim
+advogado,São Paulo,1_a_5,355,4.9,nao
+advogado,São Paulo,1_a_5,63,5,nao
+advogado,São Paulo,1_a_5,964,5,nao
+advogado,São Paulo,1_a_5,860,5,sim
+advogado,São Paulo,6_a_20,244,5,nao
+advogado,São Paulo,6_a_20,392,5,nao
+advogado,São Paulo,6_a_20,212,4.8,nao
+advogado,São Paulo,6_a_20,850,4.8,nao
+advogado,São Paulo,6_a_20,865,4.9,sim
+advogado,São Paulo,6_a_20,210,5,nao
+advogado,São Paulo,6_a_20,62,5,nao
+advogado,São Paulo,6_a_20,480,4.9,nao
+advogado,São Paulo,6_a_20,910,5,nao
+advogado,São Paulo,6_a_20,103,5,sim
+advogado,São Paulo,6_a_20,116,4.7,nao
+advogado,São Paulo,6_a_20,128,5,nao
+advogado,São Paulo,6_a_20,166,5,nao
+advogado,São Paulo,6_a_20,123,5,nao
+advogado,São Paulo,6_a_20,129,5,sim
+advogado,Curitiba,1_a_5,282,4.9,sim
+advogado,Curitiba,1_a_5,101,4.8,nao
+advogado,Curitiba,1_a_5,504,4.9,nao
+advogado,Curitiba,1_a_5,361,5,nao
+advogado,Curitiba,1_a_5,467,4.9,sim
+advogado,Curitiba,6_a_20,213,5,nao
+advogado,Curitiba,6_a_20,427,4.9,nao
+advogado,Curitiba,6_a_20,230,4.9,nao
+advogado,Curitiba,6_a_20,257,5,nao
+advogado,Curitiba,6_a_20,544,4.9,sim
+advogado,Curitiba,6_a_20,510,5,nao
+advogado,Curitiba,6_a_20,263,5,nao
+advogado,Curitiba,6_a_20,333,5,nao
+advogado,Curitiba,6_a_20,38,5,nao
+advogado,Curitiba,6_a_20,30,5,sim
+advogado,Curitiba,6_a_20,182,4.9,nao
+advogado,Curitiba,6_a_20,164,5,nao
+advogado,Curitiba,6_a_20,275,5,nao
+advogado,Curitiba,6_a_20,85,5,nao
+advogado,Curitiba,6_a_20,321,5,sim
+advogado,Recife,1_a_5,180,5,sim
+advogado,Recife,1_a_5,457,5,nao
+advogado,Recife,1_a_5,17,5,nao
+advogado,Recife,1_a_5,384,5,nao
+advogado,Recife,1_a_5,121,4.8,sim
+advogado,Recife,6_a_20,155,5,nao
+advogado,Recife,6_a_20,561,4.9,nao
+advogado,Recife,6_a_20,42,5,nao
+advogado,Recife,6_a_20,1395,5,nao
+advogado,Recife,6_a_20,1049,5,sim
+advogado,Recife,6_a_20,100,4.9,nao
+advogado,Recife,6_a_20,158,5,nao
+advogado,Recife,6_a_20,37,5,nao
+advogado,Recife,6_a_20,70,4.2,nao
+advogado,Recife,6_a_20,130,4.9,sim
+advogado,Recife,6_a_20,442,4.9,nao
+advogado,Recife,6_a_20,341,5,nao
+advogado,Recife,6_a_20,22,5,nao
+advogado,Recife,6_a_20,43,4.9,nao
+advogado,Recife,6_a_20,64,4.5,sim
+escritório de contabilidade,Belo Horizonte,1_a_5,43,4.8,sim
+escritório de contabilidade,Belo Horizonte,1_a_5,133,4.8,nao
+escritório de contabilidade,Belo Horizonte,1_a_5,63,5,nao
+escritório de contabilidade,Belo Horizonte,1_a_5,84,5,nao
+escritório de contabilidade,Belo Horizonte,1_a_5,43,4.8,sim
+escritório de contabilidade,Belo Horizonte,6_a_20,2,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,334,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,40,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,48,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,41,5,sim
+escritório de contabilidade,Belo Horizonte,6_a_20,25,4.8,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,187,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,27,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,57,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,240,5,sim
+escritório de contabilidade,Belo Horizonte,6_a_20,43,4.1,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,19,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,12,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,24,5,nao
+escritório de contabilidade,Belo Horizonte,6_a_20,44,5,sim
+escritório de contabilidade,São Paulo,1_a_5,6730,4.7,sim
+escritório de contabilidade,São Paulo,1_a_5,65,4.9,nao
+escritório de contabilidade,São Paulo,1_a_5,29,5,nao
+escritório de contabilidade,São Paulo,1_a_5,77,4.9,nao
+escritório de contabilidade,São Paulo,1_a_5,670,4.9,sim
+escritório de contabilidade,São Paulo,6_a_20,170,4.6,nao
+escritório de contabilidade,São Paulo,6_a_20,17,5,nao
+escritório de contabilidade,São Paulo,6_a_20,150,5,nao
+escritório de contabilidade,São Paulo,6_a_20,102,5,nao
+escritório de contabilidade,São Paulo,6_a_20,180,4.9,sim
+escritório de contabilidade,São Paulo,6_a_20,166,4.9,nao
+escritório de contabilidade,São Paulo,6_a_20,76,5,nao
+escritório de contabilidade,São Paulo,6_a_20,53,5,nao
+escritório de contabilidade,São Paulo,6_a_20,277,4.9,nao
+escritório de contabilidade,São Paulo,6_a_20,133,4.5,sim
+escritório de contabilidade,São Paulo,6_a_20,39,4.7,nao
+escritório de contabilidade,São Paulo,6_a_20,23,5,nao
+escritório de contabilidade,São Paulo,6_a_20,83,4.4,nao
+escritório de contabilidade,São Paulo,6_a_20,325,5,nao
+escritório de contabilidade,São Paulo,6_a_20,134,5,sim
+escritório de contabilidade,Curitiba,1_a_5,101,5,sim
+escritório de contabilidade,Curitiba,1_a_5,122,5,nao
+escritório de contabilidade,Curitiba,1_a_5,62,5,nao
+escritório de contabilidade,Curitiba,1_a_5,530,5,nao
+escritório de contabilidade,Curitiba,1_a_5,555,5,sim
+escritório de contabilidade,Curitiba,6_a_20,139,5,nao
+escritório de contabilidade,Curitiba,6_a_20,54,5,nao
+escritório de contabilidade,Curitiba,6_a_20,141,5,nao
+escritório de contabilidade,Curitiba,6_a_20,30,4.9,nao
+escritório de contabilidade,Curitiba,6_a_20,10,4.9,sim
+escritório de contabilidade,Curitiba,6_a_20,60,5,nao
+escritório de contabilidade,Curitiba,6_a_20,36,5,nao
+escritório de contabilidade,Curitiba,6_a_20,30,4.9,nao
+escritório de contabilidade,Curitiba,6_a_20,265,5,nao
+escritório de contabilidade,Curitiba,6_a_20,38,4.8,sim
+escritório de contabilidade,Curitiba,6_a_20,117,5,nao
+escritório de contabilidade,Curitiba,6_a_20,60,5,nao
+escritório de contabilidade,Curitiba,6_a_20,29,5,nao
+escritório de contabilidade,Curitiba,6_a_20,128,5,nao
+escritório de contabilidade,Curitiba,6_a_20,50,4.9,sim
+escritório de contabilidade,Recife,1_a_5,12,5,sim
+escritório de contabilidade,Recife,1_a_5,16,5,nao
+escritório de contabilidade,Recife,1_a_5,162,5,nao
+escritório de contabilidade,Recife,1_a_5,86,4.2,nao
+escritório de contabilidade,Recife,1_a_5,5,5,sim
+escritório de contabilidade,Recife,6_a_20,23,4.8,nao
+escritório de contabilidade,Recife,6_a_20,19,4.8,nao
+escritório de contabilidade,Recife,6_a_20,66,5,nao
+escritório de contabilidade,Recife,6_a_20,20,5,nao
+escritório de contabilidade,Recife,6_a_20,29,5,sim
+escritório de contabilidade,Recife,6_a_20,26,4.7,nao
+escritório de contabilidade,Recife,6_a_20,148,4.9,nao
+escritório de contabilidade,Recife,6_a_20,186,5,nao
+escritório de contabilidade,Recife,6_a_20,74,4.9,nao
+escritório de contabilidade,Recife,6_a_20,33,5,sim
+escritório de contabilidade,Recife,6_a_20,72,4.5,nao
+escritório de contabilidade,Recife,6_a_20,27,4.9,nao
+escritório de contabilidade,Recife,6_a_20,11,5,nao
+escritório de contabilidade,Recife,6_a_20,34,4.9,nao
+escritório de contabilidade,Recife,6_a_20,13,5,sim
+clínica de estética,Belo Horizonte,1_a_5,342,5,sim
+clínica de estética,Belo Horizonte,1_a_5,188,5,nao
+clínica de estética,Belo Horizonte,1_a_5,72,5,nao
+clínica de estética,Belo Horizonte,1_a_5,158,4.8,nao
+clínica de estética,Belo Horizonte,1_a_5,190,5,sim
+clínica de estética,Belo Horizonte,6_a_20,744,4.9,nao
+clínica de estética,Belo Horizonte,6_a_20,109,4.9,nao
+clínica de estética,Belo Horizonte,6_a_20,95,4.9,nao
+clínica de estética,Belo Horizonte,6_a_20,57,4.7,nao
+clínica de estética,Belo Horizonte,6_a_20,1984,5,sim
+clínica de estética,Belo Horizonte,6_a_20,22,5,nao
+clínica de estética,Belo Horizonte,6_a_20,161,4.8,nao
+clínica de estética,Belo Horizonte,6_a_20,57,5,nao
+clínica de estética,Belo Horizonte,6_a_20,91,4.9,nao
+clínica de estética,Belo Horizonte,6_a_20,104,5,sim
+clínica de estética,Belo Horizonte,6_a_20,596,5,nao
+clínica de estética,Belo Horizonte,6_a_20,44,4.9,nao
+clínica de estética,Belo Horizonte,6_a_20,31,4.8,nao
+clínica de estética,Belo Horizonte,6_a_20,28,5,nao
+clínica de estética,Belo Horizonte,6_a_20,100,4.9,sim
+clínica de estética,São Paulo,1_a_5,163,5,sim
+clínica de estética,São Paulo,1_a_5,178,4.9,nao
+clínica de estética,São Paulo,1_a_5,66,5,nao
+clínica de estética,São Paulo,1_a_5,192,5,nao
+clínica de estética,São Paulo,1_a_5,258,5,sim
+clínica de estética,São Paulo,6_a_20,982,4.9,nao
+clínica de estética,São Paulo,6_a_20,137,5,nao
+clínica de estética,São Paulo,6_a_20,736,5,nao
+clínica de estética,São Paulo,6_a_20,3343,4.8,nao
+clínica de estética,São Paulo,6_a_20,2360,4.8,sim
+clínica de estética,São Paulo,6_a_20,139,5,nao
+clínica de estética,São Paulo,6_a_20,1256,4.8,nao
+clínica de estética,São Paulo,6_a_20,355,5,nao
+clínica de estética,São Paulo,6_a_20,305,5,nao
+clínica de estética,São Paulo,6_a_20,51,4.6,sim
+clínica de estética,São Paulo,6_a_20,348,4.8,nao
+clínica de estética,São Paulo,6_a_20,2593,4.8,nao
+clínica de estética,São Paulo,6_a_20,528,4.9,nao
+clínica de estética,São Paulo,6_a_20,607,4.6,nao
+clínica de estética,São Paulo,6_a_20,113,4.7,sim
+clínica de estética,Curitiba,1_a_5,2341,4.9,sim
+clínica de estética,Curitiba,1_a_5,95,4.7,nao
+clínica de estética,Curitiba,1_a_5,50,4.8,nao
+clínica de estética,Curitiba,1_a_5,771,5,nao
+clínica de estética,Curitiba,1_a_5,596,4.8,sim
+clínica de estética,Curitiba,6_a_20,316,5,nao
+clínica de estética,Curitiba,6_a_20,236,4.9,nao
+clínica de estética,Curitiba,6_a_20,71,5,nao
+clínica de estética,Curitiba,6_a_20,125,5,nao
+clínica de estética,Curitiba,6_a_20,88,4.9,sim
+clínica de estética,Curitiba,6_a_20,769,4.8,nao
+clínica de estética,Curitiba,6_a_20,15,4.7,nao
+clínica de estética,Curitiba,6_a_20,169,5,nao
+clínica de estética,Curitiba,6_a_20,204,4.9,nao
+clínica de estética,Curitiba,6_a_20,153,4.7,sim
+clínica de estética,Curitiba,6_a_20,525,5,nao
+clínica de estética,Curitiba,6_a_20,41,4.8,nao
+clínica de estética,Curitiba,6_a_20,78,5,nao
+clínica de estética,Curitiba,6_a_20,357,5,nao
+clínica de estética,Curitiba,6_a_20,78,4.9,sim
+clínica de estética,Recife,1_a_5,91,4.8,sim
+clínica de estética,Recife,1_a_5,176,4.9,nao
+clínica de estética,Recife,1_a_5,58,4.9,nao
+clínica de estética,Recife,1_a_5,180,5,nao
+clínica de estética,Recife,1_a_5,31,4.7,sim
+clínica de estética,Recife,6_a_20,31,4.9,nao
+clínica de estética,Recife,6_a_20,21,5,nao
+clínica de estética,Recife,6_a_20,119,4.9,nao
+clínica de estética,Recife,6_a_20,221,4.9,nao
+clínica de estética,Recife,6_a_20,300,4.9,sim
+clínica de estética,Recife,6_a_20,62,4.9,nao
+clínica de estética,Recife,6_a_20,160,5,nao
+clínica de estética,Recife,6_a_20,54,5,nao
+clínica de estética,Recife,6_a_20,110,5,nao
+clínica de estética,Recife,6_a_20,37,5,sim
+clínica de estética,Recife,6_a_20,112,4.8,nao
+clínica de estética,Recife,6_a_20,299,4.8,nao
+clínica de estética,Recife,6_a_20,39,5,nao
+clínica de estética,Recife,6_a_20,21,5,nao
+clínica de estética,Recife,6_a_20,66,4.2,sim
+oficina mecânica,Belo Horizonte,1_a_5,77,4.4,sim
+oficina mecânica,Belo Horizonte,1_a_5,360,4.8,nao
+oficina mecânica,Belo Horizonte,1_a_5,570,4.4,nao
+oficina mecânica,Belo Horizonte,1_a_5,416,4.9,nao
+oficina mecânica,Belo Horizonte,1_a_5,162,4.8,sim
+oficina mecânica,Belo Horizonte,6_a_20,430,4.9,nao
+oficina mecânica,Belo Horizonte,6_a_20,85,4.8,nao
+oficina mecânica,Belo Horizonte,6_a_20,261,4.9,nao
+oficina mecânica,Belo Horizonte,6_a_20,101,4.6,nao
+oficina mecânica,Belo Horizonte,6_a_20,6,4.3,sim
+oficina mecânica,Belo Horizonte,6_a_20,124,4.9,nao
+oficina mecânica,Belo Horizonte,6_a_20,88,4.1,nao
+oficina mecânica,Belo Horizonte,6_a_20,152,4,nao
+oficina mecânica,Belo Horizonte,6_a_20,214,4.4,nao
+oficina mecânica,Belo Horizonte,6_a_20,182,4.9,sim
+oficina mecânica,Belo Horizonte,6_a_20,18,5,nao
+oficina mecânica,Belo Horizonte,6_a_20,0,,nao
+oficina mecânica,Belo Horizonte,6_a_20,55,4.7,nao
+oficina mecânica,Belo Horizonte,6_a_20,597,4.6,nao
+oficina mecânica,Belo Horizonte,6_a_20,224,4.8,sim
+oficina mecânica,São Paulo,1_a_5,2,5,sim
+oficina mecânica,São Paulo,1_a_5,575,4.7,nao
+oficina mecânica,São Paulo,1_a_5,365,3.8,nao
+oficina mecânica,São Paulo,1_a_5,802,5,nao
+oficina mecânica,São Paulo,1_a_5,171,3.6,sim
+oficina mecânica,São Paulo,6_a_20,682,4,nao
+oficina mecânica,São Paulo,6_a_20,43,3.8,nao
+oficina mecânica,São Paulo,6_a_20,54,4.8,nao
+oficina mecânica,São Paulo,6_a_20,59,4.4,nao
+oficina mecânica,São Paulo,6_a_20,81,4.4,sim
+oficina mecânica,São Paulo,6_a_20,735,5,nao
+oficina mecânica,São Paulo,6_a_20,112,4.6,nao
+oficina mecânica,São Paulo,6_a_20,150,4.9,nao
+oficina mecânica,São Paulo,6_a_20,2,4.5,nao
+oficina mecânica,São Paulo,6_a_20,91,4.9,sim
+oficina mecânica,São Paulo,6_a_20,44,4.8,nao
+oficina mecânica,São Paulo,6_a_20,36,4.7,nao
+oficina mecânica,São Paulo,6_a_20,77,4.9,nao
+oficina mecânica,São Paulo,6_a_20,1099,4.8,nao
+oficina mecânica,São Paulo,6_a_20,607,4.6,sim
+oficina mecânica,Curitiba,1_a_5,129,4.5,sim
+oficina mecânica,Curitiba,1_a_5,397,4.9,nao
+oficina mecânica,Curitiba,1_a_5,116,4.8,nao
+oficina mecânica,Curitiba,1_a_5,508,4.6,nao
+oficina mecânica,Curitiba,1_a_5,287,4.7,sim
+oficina mecânica,Curitiba,6_a_20,118,4.8,nao
+oficina mecânica,Curitiba,6_a_20,364,4.8,nao
+oficina mecânica,Curitiba,6_a_20,128,4.4,nao
+oficina mecânica,Curitiba,6_a_20,230,4.7,nao
+oficina mecânica,Curitiba,6_a_20,20,4.8,sim
+oficina mecânica,Curitiba,6_a_20,14,4.4,nao
+oficina mecânica,Curitiba,6_a_20,24,4.9,nao
+oficina mecânica,Curitiba,6_a_20,120,4.8,nao
+oficina mecânica,Curitiba,6_a_20,90,4.7,nao
+oficina mecânica,Curitiba,6_a_20,170,4.7,sim
+oficina mecânica,Curitiba,6_a_20,377,4.8,nao
+oficina mecânica,Curitiba,6_a_20,136,4.8,nao
+oficina mecânica,Curitiba,6_a_20,15,4.9,nao
+oficina mecânica,Curitiba,6_a_20,289,4.9,nao
+oficina mecânica,Curitiba,6_a_20,17,4.7,sim
+oficina mecânica,Recife,1_a_5,77,4,sim
+oficina mecânica,Recife,1_a_5,117,4.7,nao
+oficina mecânica,Recife,1_a_5,167,4.8,nao
+oficina mecânica,Recife,1_a_5,122,4.9,nao
+oficina mecânica,Recife,1_a_5,16,4.4,sim
+oficina mecânica,Recife,6_a_20,645,4.8,nao
+oficina mecânica,Recife,6_a_20,113,4.6,nao
+oficina mecânica,Recife,6_a_20,126,4.8,nao
+oficina mecânica,Recife,6_a_20,71,4.8,nao
+oficina mecânica,Recife,6_a_20,126,5,sim
+oficina mecânica,Recife,6_a_20,90,4.3,nao
+oficina mecânica,Recife,6_a_20,888,4.7,nao
+oficina mecânica,Recife,6_a_20,47,4.9,nao
+oficina mecânica,Recife,6_a_20,230,4.6,nao
+oficina mecânica,Recife,6_a_20,370,4.4,sim
+oficina mecânica,Recife,6_a_20,121,4.8,nao
+oficina mecânica,Recife,6_a_20,96,4.7,nao
+oficina mecânica,Recife,6_a_20,385,4.7,nao
+oficina mecânica,Recife,6_a_20,85,4.6,nao
+oficina mecânica,Recife,6_a_20,65,4.8,sim
+psicólogo,Belo Horizonte,1_a_5,182,4.9,sim
+psicólogo,Belo Horizonte,1_a_5,34,5,nao
+psicólogo,Belo Horizonte,1_a_5,45,5,nao
+psicólogo,Belo Horizonte,1_a_5,85,5,nao
+psicólogo,Belo Horizonte,1_a_5,403,5,sim
+psicólogo,Belo Horizonte,6_a_20,31,5,nao
+psicólogo,Belo Horizonte,6_a_20,302,4.8,nao
+psicólogo,Belo Horizonte,6_a_20,350,5,nao
+psicólogo,Belo Horizonte,6_a_20,39,4.5,nao
+psicólogo,Belo Horizonte,6_a_20,25,4.7,sim
+psicólogo,Belo Horizonte,6_a_20,51,4.9,nao
+psicólogo,Belo Horizonte,6_a_20,105,5,nao
+psicólogo,Belo Horizonte,6_a_20,99,5,nao
+psicólogo,Belo Horizonte,6_a_20,18,5,nao
+psicólogo,Belo Horizonte,6_a_20,99,4.6,sim
+psicólogo,Belo Horizonte,6_a_20,38,5,nao
+psicólogo,Belo Horizonte,6_a_20,23,4.7,nao
+psicólogo,Belo Horizonte,6_a_20,19,5,nao
+psicólogo,Belo Horizonte,6_a_20,125,5,nao
+psicólogo,Belo Horizonte,6_a_20,27,5,sim
+psicólogo,São Paulo,1_a_5,33,4.2,sim
+psicólogo,São Paulo,1_a_5,61,4.9,nao
+psicólogo,São Paulo,1_a_5,800,4.8,nao
+psicólogo,São Paulo,1_a_5,270,4.9,nao
+psicólogo,São Paulo,1_a_5,30,5,sim
+psicólogo,São Paulo,6_a_20,63,4.9,nao
+psicólogo,São Paulo,6_a_20,442,4.9,nao
+psicólogo,São Paulo,6_a_20,254,4.9,nao
+psicólogo,São Paulo,6_a_20,6,5,nao
+psicólogo,São Paulo,6_a_20,84,4.9,sim
+psicólogo,São Paulo,6_a_20,1,5,nao
+psicólogo,São Paulo,6_a_20,11,4.5,nao
+psicólogo,São Paulo,6_a_20,40,4.9,nao
+psicólogo,São Paulo,6_a_20,26,5,nao
+psicólogo,São Paulo,6_a_20,46,5,sim
+psicólogo,São Paulo,6_a_20,16,4.9,nao
+psicólogo,São Paulo,6_a_20,21,5,nao
+psicólogo,São Paulo,6_a_20,13,5,nao
+psicólogo,São Paulo,6_a_20,259,4.8,nao
+psicólogo,São Paulo,6_a_20,73,5,sim
+psicólogo,Curitiba,1_a_5,19,5,sim
+psicólogo,Curitiba,1_a_5,56,5,nao
+psicólogo,Curitiba,1_a_5,177,5,nao
+psicólogo,Curitiba,1_a_5,132,5,nao
+psicólogo,Curitiba,1_a_5,79,5,sim
+psicólogo,Curitiba,6_a_20,144,5,nao
+psicólogo,Curitiba,6_a_20,145,5,nao
+psicólogo,Curitiba,6_a_20,75,5,nao
+psicólogo,Curitiba,6_a_20,78,4.9,nao
+psicólogo,Curitiba,6_a_20,127,5,sim
+psicólogo,Curitiba,6_a_20,89,5,nao
+psicólogo,Curitiba,6_a_20,37,5,nao
+psicólogo,Curitiba,6_a_20,38,5,nao
+psicólogo,Curitiba,6_a_20,23,5,nao
+psicólogo,Curitiba,6_a_20,21,5,sim
+psicólogo,Curitiba,6_a_20,31,5,nao
+psicólogo,Curitiba,6_a_20,89,5,nao
+psicólogo,Curitiba,6_a_20,95,5,nao
+psicólogo,Curitiba,6_a_20,51,5,nao
+psicólogo,Curitiba,6_a_20,80,4.9,sim
+psicólogo,Recife,1_a_5,30,5,sim
+psicólogo,Recife,1_a_5,87,5,nao
+psicólogo,Recife,1_a_5,132,5,nao
+psicólogo,Recife,1_a_5,38,4.9,nao
+psicólogo,Recife,1_a_5,114,5,sim
+psicólogo,Recife,6_a_20,24,5,nao
+psicólogo,Recife,6_a_20,14,5,nao
+psicólogo,Recife,6_a_20,293,5,nao
+psicólogo,Recife,6_a_20,13,5,nao
+psicólogo,Recife,6_a_20,25,4.8,sim
+psicólogo,Recife,6_a_20,26,5,nao
+psicólogo,Recife,6_a_20,241,5,nao
+psicólogo,Recife,6_a_20,46,5,nao
+psicólogo,Recife,6_a_20,24,5,nao
+psicólogo,Recife,6_a_20,203,4.5,sim
+psicólogo,Recife,6_a_20,15,5,nao
+psicólogo,Recife,6_a_20,95,5,nao
+psicólogo,Recife,6_a_20,35,5,nao
+psicólogo,Recife,6_a_20,25,4.2,nao
+psicólogo,Recife,6_a_20,33,5,sim

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the individual study. If it has a DOI, use the DOI."
+title: "Fontes que as IAs citam"
+type: dataset
+abstract: "Company websites appeared in 87.7% of the 8,261 AI answers that showed sources (September to November 2026, Brazil)."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+version: "1.0"
+doi: 10.5281/zenodo.24620181
+license: CC-BY-4.0
+url: "https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/"
+repository-code: "https://github.com/LucasFerrazSEO/seo-geo-studies"

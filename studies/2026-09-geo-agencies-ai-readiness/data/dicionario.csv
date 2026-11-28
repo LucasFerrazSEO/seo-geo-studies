@@ -1,0 +1,7 @@
+variavel,descricao
+"parte","A = sinal técnico no site; B = resumo das rodadas; B-rodada = uma rodada"
+"item","sinal, métrica ou rodada (superfície, pergunta e execução)"
+"valor","contagem observada"
+"base","total usado como denominador; vazio quando não se aplica"
+"percentual","valor dividido pela base, em %"
+"observacao","detalhe da linha; em B-rodada, as agências citadas, por código"

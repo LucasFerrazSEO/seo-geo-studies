@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the individual study. If it has a DOI, use the DOI."
+title: "Como sistemas de IA citam sites de pequenas empresas brasileiras: um estudo de quatro casos"
+type: dataset
+abstract: "In the four sites, informational pages took 74% to 94% of Google AI impressions, depending on the site (May 18 to August 17, 2026). Four cases with no control group; the author optimized all four sites."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+version: "2.0"
+doi: 10.5281/zenodo.22004745
+license: CC-BY-4.0
+url: "https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/"
+repository-code: "https://github.com/LucasFerrazSEO/seo-geo-studies"
