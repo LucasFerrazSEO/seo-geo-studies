@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-11-28)
+
+Zenodo DOIs for two studies: what blocks service business websites (10.5281/zenodo.24638358) and Google reputation of local businesses (10.5281/zenodo.24638360). The data files match the Zenodo records.
+
 ## 1.2.0 (2026-11-28)
 
 Four-case study: full text and data of version 3.1 (Zenodo record 24636977), with recalculated figures and revised company profiles. Query-level and page-level files were replaced by totals by intent and by page type.

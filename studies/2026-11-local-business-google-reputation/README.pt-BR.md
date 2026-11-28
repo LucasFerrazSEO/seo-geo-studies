@@ -2,7 +2,7 @@
 
 # Reputação no Google de negócios locais
 
-**DOI:** Pendente: ainda sem registro no Zenodo
+**DOI:** [10.5281/zenodo.24638360](https://zenodo.org/records/24638361)
 
 Mediana de 125 avaliações em 480 Perfis da Empresa de serviços em quatro capitais do Brasil (novembro de 2026). Nenhum perfil é nomeado.
 
@@ -20,6 +20,7 @@ Mediana de 125 avaliações em 480 Perfis da Empresa de serviços em quatro capi
 - [data/avaliacoes-recentes.csv](data/avaliacoes-recentes.csv)
 - [data/agregado.csv](data/agregado.csv)
 - [data/dicionario.csv](data/dicionario.csv): dicionário de variáveis
+- [data/README.md](data/README.md): README depositado
 
 ## Como citar
 

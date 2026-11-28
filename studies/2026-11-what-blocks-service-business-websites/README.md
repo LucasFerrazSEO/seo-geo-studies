@@ -2,7 +2,7 @@
 
 # What blocks service business websites
 
-**DOI:** Pending: no Zenodo record yet
+**DOI:** [10.5281/zenodo.24638358](https://zenodo.org/records/24638359)
 
 89 of 142 audited websites (62.7%) had service pages with no scope, differentials or hiring criteria. Aggregated counts from one agency's audits; no site is identified.
 
@@ -18,6 +18,7 @@
 - [protocol.pt-BR.md](protocol.pt-BR.md): method and protocol
 - [data/dados.csv](data/dados.csv)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
+- [data/README.md](data/README.md): deposited README, in Brazilian Portuguese
 
 ## How to cite
 
