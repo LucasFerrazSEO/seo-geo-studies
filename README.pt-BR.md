@@ -77,4 +77,4 @@ Aponte erros pelas [Issues do GitHub](https://github.com/LucasFerrazSEO/seo-geo-
 
 ## Licença
 
-Texto e dados: CC BY 4.0 ([LICENSE](LICENSE)). Scripts: MIT ([LICENSE-CODE](LICENSE-CODE)).
+Texto e dados: CC BY 4.0 ([LICENSE](LICENSE)). Scripts: MIT ([scripts/LICENSE](scripts/LICENSE)).
