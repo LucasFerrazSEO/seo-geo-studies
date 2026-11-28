@@ -23,7 +23,7 @@ Estudios de SEO y GEO publicados por Lucas Ferraz: texto completo, datos en CSV,
 
 | Estudio | Fecha | DOI | Página | Datos |
 |---|---|---|---|---|
-| [Cómo los sistemas de IA citan sitios de pequeñas empresas brasileñas: un estudio de cuatro casos](studies/2026-08-ai-citation-four-sme-cases/README.es.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/22928424) | [página](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | - |
+| [Cómo los sistemas de IA citan sitios de pequeñas empresas brasileñas: un estudio de cuatro casos](studies/2026-08-ai-citation-four-sme-cases/README.es.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/24635408) | [página](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | [datos](studies/2026-08-ai-citation-four-sme-cases/data) |
 | [Preparación para IA de las agencias de GEO en Brasil](studies/2026-09-geo-agencies-ai-readiness/README.es.md) | 2026-09 | pendiente | [página](https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/) | [datos](studies/2026-09-geo-agencies-ai-readiness/data) |
 | [Despachos de abogados recomendados por la IA en Brasil](studies/2026-09-law-firms-recommended-by-ai/README.es.md) | 2026-09 | pendiente | [página](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [datos](studies/2026-09-law-firms-recommended-by-ai/data) |
 | [Cuándo el AI Mode de Google arma una tabla en la respuesta](studies/2026-10-ai-mode-tables/README.es.md) | 2026-10 | [10.5281/zenodo.23130680](https://zenodo.org/records/23130681) | [página](https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/) | [datos](studies/2026-10-ai-mode-tables/data) |
@@ -41,8 +41,6 @@ Cite el estudio individual. Use el DOI cuando exista; sin DOI, cite la página d
 Los CSV están en UTF-8. Cada carpeta con datos tiene diccionario de variables y `checksums.sha256`. `python scripts/verify_zenodo.py` compara los archivos que tienen registro en Zenodo con el MD5 publicado allí.
 
 ## Preguntas frecuentes
-
-**¿Por qué un estudio aparece sin datos?** El estudio de cuatro casos figura solo como ficha, con el DOI.
 
 **¿Por qué algunos estudios no tienen DOI?** Todavía no tienen registro en Zenodo. La tabla lo muestra como pendiente.
 

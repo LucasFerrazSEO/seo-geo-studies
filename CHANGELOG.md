@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-11-28)
+
+Four-case study: full text of version 3.0 and data without brands (segment, ICP, services or products and region served).
+
 ## 1.0.1 (2026-11-28)
 
 AI Mode study: added the method, results and limitations sections of the published page.

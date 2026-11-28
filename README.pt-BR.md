@@ -23,7 +23,7 @@ Estudos de SEO e GEO publicados por Lucas Ferraz: texto completo, dados em CSV, 
 
 | Estudo | Data | DOI | Página | Dados |
 |---|---|---|---|---|
-| [Como sistemas de IA citam sites de pequenas empresas brasileiras: um estudo de quatro casos](studies/2026-08-ai-citation-four-sme-cases/README.pt-BR.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/22928424) | [página](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | - |
+| [Como sistemas de IA citam sites de pequenas empresas brasileiras: um estudo de quatro casos](studies/2026-08-ai-citation-four-sme-cases/README.pt-BR.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/24635408) | [página](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | [dados](studies/2026-08-ai-citation-four-sme-cases/data) |
 | [Prontidão para IA das agências de GEO no Brasil](studies/2026-09-geo-agencies-ai-readiness/README.pt-BR.md) | 2026-09 | pendente | [página](https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/) | [dados](studies/2026-09-geo-agencies-ai-readiness/data) |
 | [Escritórios de advocacia recomendados pela IA no Brasil](studies/2026-09-law-firms-recommended-by-ai/README.pt-BR.md) | 2026-09 | pendente | [página](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [dados](studies/2026-09-law-firms-recommended-by-ai/data) |
 | [Quando o AI Mode monta tabela na resposta](studies/2026-10-ai-mode-tables/README.pt-BR.md) | 2026-10 | [10.5281/zenodo.23130680](https://zenodo.org/records/23130681) | [página](https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/) | [dados](studies/2026-10-ai-mode-tables/data) |
@@ -41,8 +41,6 @@ Cite o estudo individual. Use o DOI quando existir; sem DOI, cite a página do e
 Os CSV estão em UTF-8. Cada pasta com dados tem dicionário de variáveis e `checksums.sha256`. `python scripts/verify_zenodo.py` compara os arquivos que têm registro no Zenodo com o MD5 publicado lá.
 
 ## Perguntas frequentes
-
-**Por que um estudo aparece sem dados?** O estudo de quatro casos entra só como ficha, com o DOI.
 
 **Por que alguns estudos não têm DOI?** Ainda não têm registro no Zenodo. A tabela mostra como pendente.
 

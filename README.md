@@ -23,7 +23,7 @@ SEO and GEO studies published by Lucas Ferraz: full text, CSV data, variable dic
 
 | Study | Date | DOI | Page | Data |
 |---|---|---|---|---|
-| [How AI systems cite small business websites in Brazil: a four-case study](studies/2026-08-ai-citation-four-sme-cases/README.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/22928424) | [page](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | - |
+| [How AI systems cite small business websites in Brazil: a four-case study](studies/2026-08-ai-citation-four-sme-cases/README.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/24635408) | [page](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | [data](studies/2026-08-ai-citation-four-sme-cases/data) |
 | [AI readiness of GEO agencies in Brazil](studies/2026-09-geo-agencies-ai-readiness/README.md) | 2026-09 | pending | [page](https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/) | [data](studies/2026-09-geo-agencies-ai-readiness/data) |
 | [Law firms recommended by AI in Brazil](studies/2026-09-law-firms-recommended-by-ai/README.md) | 2026-09 | pending | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [data](studies/2026-09-law-firms-recommended-by-ai/data) |
 | [When Google AI Mode builds a table in the answer](studies/2026-10-ai-mode-tables/README.md) | 2026-10 | [10.5281/zenodo.23130680](https://zenodo.org/records/23130681) | [page](https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/) | [data](studies/2026-10-ai-mode-tables/data) |
@@ -41,8 +41,6 @@ Cite the individual study. Use the DOI when it exists; otherwise cite the study 
 CSV files are UTF-8. Each folder with data has a variable dictionary and `checksums.sha256`. `python scripts/verify_zenodo.py` compares the files that have a Zenodo record with the MD5 published there.
 
 ## FAQ
-
-**Why is one study listed without data?** The four-case study is kept as a record with its DOI only.
 
 **Why do some studies have no DOI?** They have no Zenodo record yet. The table shows it as pending.
 
