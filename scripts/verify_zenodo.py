@@ -5,7 +5,7 @@ import pathlib
 import sys
 import urllib.request
 
-RECORDS = {"2026-10-ai-mode-tables": "23130681", "2026-11-sources-ai-cites": "24620182"}
+RECORDS = {"2026-10-ai-mode-tables": "23130681", "2026-11-sources-ai-cites": "24620182", "2026-11-what-blocks-service-business-websites": "24638359", "2026-11-local-business-google-reputation": "24638361"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "studies"
 bad = 0
 for folder, record in RECORDS.items():

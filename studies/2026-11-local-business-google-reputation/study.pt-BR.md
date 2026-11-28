@@ -90,7 +90,9 @@ Em cada busca, os perfis das posições 1, 5, 10, 15 e 20 tiveram as avaliaçõe
 
 ### Onde baixar os dados abertos do estudo?
 
-Os dados abertos estão em planilhas de valores separados por vírgula (CSV), os [dados agregados por segmento e cidade](https://lucasferrazseo.com/wp-content/uploads/2026/11/reputacao-no-google-de-negocios-locais-agregado-2026-11.csv) e os [480 perfis, um por linha](https://lucasferrazseo.com/wp-content/uploads/2026/11/reputacao-no-google-de-negocios-locais-perfis-2026-11.csv), sob a licença [Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). O mesmo protocolo aberto vale para os estudos sobre [o que trava sites de empresas](https://lucasferrazseo.com/blog/benchmark/erros-em-sites-de-empresas/) e sobre as [fontes que as IAs citam](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/).
+Os dados abertos estão em planilhas de valores separados por vírgula (CSV), os [dados agregados por segmento e cidade](https://lucasferrazseo.com/wp-content/uploads/2026/11/reputacao-no-google-de-negocios-locais-agregado-2026-11.csv) e os [480 perfis, um por linha](https://lucasferrazseo.com/wp-content/uploads/2026/11/reputacao-no-google-de-negocios-locais-perfis-2026-11.csv), sob a licença [Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+O estudo de reputação no Google tem [registro próprio no Zenodo](https://zenodo.org/records/24638361), com o Digital Object Identifier (DOI) 10.5281/zenodo.24638361, o identificador estável para citá-lo. O mesmo protocolo aberto vale para os estudos sobre [o que trava sites de empresas](https://lucasferrazseo.com/blog/benchmark/erros-em-sites-de-empresas/) e sobre as [fontes que as IAs citam](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/).
 
 ## O que o estudo de reputação não prova?
 
@@ -133,7 +135,7 @@ Sim, e a contagem de novembro de 2026 em seis segmentos de serviço e quatro cap
 
 ### Posso usar os dados do estudo em pesquisa ou reportagem?
 
-Sim, os dados do estudo podem ser usados em pesquisa, aula ou reportagem com crédito ao autor, como pede a licença CC BY 4.0. A forma sugerida é Ferraz, L. (2026), Reputação no Google de negócios locais, avaliações, nota, recência e respostas em 480 Perfis da Empresa de serviços em quatro capitais do Brasil, protocolo 1.0.
+Sim, os dados podem ser usados em pesquisa ou reportagem com crédito ao autor, como pede a licença CC BY 4.0. A forma sugerida é Ferraz, L. (2026), Reputação no Google de negócios locais, avaliações, nota, recência e respostas em 480 Perfis da Empresa de serviços em quatro capitais do Brasil, protocolo 1.0, DOI 10.5281/zenodo.24638361.
 
 ## A resposta e a avaliação recente decidem a revisão do perfil
 

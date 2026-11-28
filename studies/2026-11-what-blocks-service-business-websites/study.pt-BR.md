@@ -50,7 +50,7 @@ Cada site conta uma vez por categoria, e a contagem saiu dos relatórios finais 
 
 ### Baixar os dados abertos do estudo
 
-A planilha de [dados agregados do estudo](https://lucasferrazseo.com/wp-content/uploads/2026/11/o-que-trava-sites-de-empresas-de-servico-agregado-2026-09.csv), em formato de valores separados por vírgula (CSV), traz uma linha por categoria, sob a licença [Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). O depósito com Digital Object Identifier (DOI) está previsto; até lá, cite a URL do estudo, como no [estudo sobre advogados citados pela IA](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/).
+A planilha de [dados agregados do estudo](https://lucasferrazseo.com/wp-content/uploads/2026/11/o-que-trava-sites-de-empresas-de-servico-agregado-2026-09.csv), em formato de valores separados por vírgula (CSV), traz uma linha por categoria, sob a licença [Creative Commons Atribuição 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Este estudo tem [registro próprio no Zenodo](https://zenodo.org/records/24638359), com o Digital Object Identifier (DOI) 10.5281/zenodo.24638359, o identificador estável para citá-lo. Também são abertos os dados do [estudo sobre advogados citados pela IA](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/).
 
 ## O que cada categoria de erro significa para quem vende serviço?
 
@@ -144,7 +144,7 @@ Não, os números do estudo valem para a amostra de 142 sites que chegaram a uma
 
 ### Posso usar esses dados em pesquisa ou reportagem?
 
-Sim, os dados do estudo estão sob a licença CC BY 4.0, que permite copiar, adaptar e publicar com crédito. A citação sugerida é Lucas Ferraz, O que trava sites de empresas de serviço: cinco categorias de problema em 142 sites auditados, 2024 a 2026. Versão 1.0, 2026, com a URL do estudo.
+Sim, os dados do estudo estão sob a licença CC BY 4.0, que permite copiar, adaptar e publicar com crédito. A citação sugerida é Lucas Ferraz, O que trava sites de empresas de serviço: cinco categorias de problema em 142 sites auditados, 2024 a 2026. Versão 1.0, 2026, DOI 10.5281/zenodo.24638359.
 
 ## A primeira correção no site de uma empresa de serviço
 

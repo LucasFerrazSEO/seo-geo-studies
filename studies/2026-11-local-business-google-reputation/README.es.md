@@ -2,7 +2,7 @@
 
 # Reputación en Google de negocios locales
 
-**DOI:** Pendiente: todavía sin registro en Zenodo
+**DOI:** [10.5281/zenodo.24638360](https://zenodo.org/records/24638361)
 
 Mediana de 125 reseñas en 480 Perfiles de Empresa de servicios en cuatro capitales de Brasil (noviembre de 2026). Ningún perfil es nombrado.
 
@@ -20,6 +20,7 @@ Mediana de 125 reseñas en 480 Perfiles de Empresa de servicios en cuatro capita
 - [data/avaliacoes-recentes.csv](data/avaliacoes-recentes.csv)
 - [data/agregado.csv](data/agregado.csv)
 - [data/dicionario.csv](data/dicionario.csv): diccionario de variables
+- [data/README.md](data/README.md): README depositado, en portugués de Brasil
 
 ## Cómo citar
 

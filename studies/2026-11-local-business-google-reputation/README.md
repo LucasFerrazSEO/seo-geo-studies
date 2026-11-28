@@ -2,7 +2,7 @@
 
 # Google reputation of local businesses
 
-**DOI:** Pending: no Zenodo record yet
+**DOI:** [10.5281/zenodo.24638360](https://zenodo.org/records/24638361)
 
 Median of 125 reviews across 480 Google Business Profiles of services in four Brazilian capitals (November 2026). No profile is named.
 
@@ -20,6 +20,7 @@ Median of 125 reviews across 480 Google Business Profiles of services in four Br
 - [data/avaliacoes-recentes.csv](data/avaliacoes-recentes.csv)
 - [data/agregado.csv](data/agregado.csv)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
+- [data/README.md](data/README.md): deposited README, in Brazilian Portuguese
 
 ## How to cite
 
