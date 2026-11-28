@@ -1,0 +1,261 @@
+nivel,recorte,grupo,metrica,valor
+perfis,geral,todos,perfis,480
+perfis,geral,todos,mediana_avaliacoes,125.0
+perfis,geral,todos,pct_menos_de_10,1.7
+perfis,geral,todos,pct_100_ou_mais,57.9
+perfis,geral,todos,pct_sem_avaliacao,0.2
+perfis,geral,todos,mediana_nota,4.9
+perfis,geral,todos,pct_nota_4_5_ou_mais,93.3
+perfis,geral,todos,pct_nota_abaixo_de_4,0.6
+perfis,segmento,dentista,perfis,80
+perfis,segmento,dentista,mediana_avaliacoes,246.5
+perfis,segmento,dentista,pct_menos_de_10,0.0
+perfis,segmento,dentista,pct_100_ou_mais,83.8
+perfis,segmento,dentista,pct_sem_avaliacao,0.0
+perfis,segmento,dentista,mediana_nota,4.9
+perfis,segmento,dentista,pct_nota_4_5_ou_mais,91.2
+perfis,segmento,dentista,pct_nota_abaixo_de_4,0.0
+perfis,segmento,advogado,perfis,80
+perfis,segmento,advogado,mediana_avaliacoes,237.0
+perfis,segmento,advogado,pct_menos_de_10,0.0
+perfis,segmento,advogado,pct_100_ou_mais,80.0
+perfis,segmento,advogado,pct_sem_avaliacao,0.0
+perfis,segmento,advogado,mediana_nota,5.0
+perfis,segmento,advogado,pct_nota_4_5_ou_mais,98.8
+perfis,segmento,advogado,pct_nota_abaixo_de_4,0.0
+perfis,segmento,escritório de contabilidade,perfis,80
+perfis,segmento,escritório de contabilidade,mediana_avaliacoes,58.5
+perfis,segmento,escritório de contabilidade,pct_menos_de_10,2.5
+perfis,segmento,escritório de contabilidade,pct_100_ou_mais,33.8
+perfis,segmento,escritório de contabilidade,pct_sem_avaliacao,0.0
+perfis,segmento,escritório de contabilidade,mediana_nota,5.0
+perfis,segmento,escritório de contabilidade,pct_nota_4_5_ou_mais,96.2
+perfis,segmento,escritório de contabilidade,pct_nota_abaixo_de_4,0.0
+perfis,segmento,clínica de estética,perfis,80
+perfis,segmento,clínica de estética,mediana_avaliacoes,146.0
+perfis,segmento,clínica de estética,pct_menos_de_10,0.0
+perfis,segmento,clínica de estética,pct_100_ou_mais,62.5
+perfis,segmento,clínica de estética,pct_sem_avaliacao,0.0
+perfis,segmento,clínica de estética,mediana_nota,4.9
+perfis,segmento,clínica de estética,pct_nota_4_5_ou_mais,98.8
+perfis,segmento,clínica de estética,pct_nota_abaixo_de_4,0.0
+perfis,segmento,oficina mecânica,perfis,80
+perfis,segmento,oficina mecânica,mediana_avaliacoes,123.0
+perfis,segmento,oficina mecânica,pct_menos_de_10,5.0
+perfis,segmento,oficina mecânica,pct_100_ou_mais,61.2
+perfis,segmento,oficina mecânica,pct_sem_avaliacao,1.2
+perfis,segmento,oficina mecânica,mediana_nota,4.7
+perfis,segmento,oficina mecânica,pct_nota_4_5_ou_mais,77.2
+perfis,segmento,oficina mecânica,pct_nota_abaixo_de_4,3.8
+perfis,segmento,psicólogo,perfis,80
+perfis,segmento,psicólogo,mediana_avaliacoes,48.5
+perfis,segmento,psicólogo,pct_menos_de_10,2.5
+perfis,segmento,psicólogo,pct_100_ou_mais,26.2
+perfis,segmento,psicólogo,pct_sem_avaliacao,0.0
+perfis,segmento,psicólogo,mediana_nota,5.0
+perfis,segmento,psicólogo,pct_nota_4_5_ou_mais,97.5
+perfis,segmento,psicólogo,pct_nota_abaixo_de_4,0.0
+perfis,cidade,Belo Horizonte,perfis,120
+perfis,cidade,Belo Horizonte,mediana_avaliacoes,126.5
+perfis,cidade,Belo Horizonte,pct_menos_de_10,2.5
+perfis,cidade,Belo Horizonte,pct_100_ou_mais,57.5
+perfis,cidade,Belo Horizonte,pct_sem_avaliacao,0.8
+perfis,cidade,Belo Horizonte,mediana_nota,4.9
+perfis,cidade,Belo Horizonte,pct_nota_4_5_ou_mais,92.4
+perfis,cidade,Belo Horizonte,pct_nota_abaixo_de_4,0.0
+perfis,cidade,São Paulo,perfis,120
+perfis,cidade,São Paulo,mediana_avaliacoes,164.5
+perfis,cidade,São Paulo,pct_menos_de_10,3.3
+perfis,cidade,São Paulo,pct_100_ou_mais,65.8
+perfis,cidade,São Paulo,pct_sem_avaliacao,0.0
+perfis,cidade,São Paulo,mediana_nota,4.9
+perfis,cidade,São Paulo,pct_nota_4_5_ou_mais,92.5
+perfis,cidade,São Paulo,pct_nota_abaixo_de_4,2.5
+perfis,cidade,Curitiba,perfis,120
+perfis,cidade,Curitiba,mediana_avaliacoes,128.5
+perfis,cidade,Curitiba,pct_menos_de_10,0.0
+perfis,cidade,Curitiba,pct_100_ou_mais,60.0
+perfis,cidade,Curitiba,pct_sem_avaliacao,0.0
+perfis,cidade,Curitiba,mediana_nota,5.0
+perfis,cidade,Curitiba,pct_nota_4_5_ou_mais,97.5
+perfis,cidade,Curitiba,pct_nota_abaixo_de_4,0.0
+perfis,cidade,Recife,perfis,120
+perfis,cidade,Recife,mediana_avaliacoes,93.0
+perfis,cidade,Recife,pct_menos_de_10,0.8
+perfis,cidade,Recife,pct_100_ou_mais,48.3
+perfis,cidade,Recife,pct_sem_avaliacao,0.0
+perfis,cidade,Recife,mediana_nota,4.9
+perfis,cidade,Recife,pct_nota_4_5_ou_mais,90.8
+perfis,cidade,Recife,pct_nota_abaixo_de_4,0.0
+perfis,faixa,posicao_1_a_5,perfis,120
+perfis,faixa,posicao_1_a_5,mediana_avaliacoes,176.5
+perfis,faixa,posicao_1_a_5,pct_menos_de_10,1.7
+perfis,faixa,posicao_1_a_5,pct_100_ou_mais,67.5
+perfis,faixa,posicao_1_a_5,pct_sem_avaliacao,0.0
+perfis,faixa,posicao_1_a_5,mediana_nota,4.9
+perfis,faixa,posicao_1_a_5,pct_nota_4_5_ou_mais,90.8
+perfis,faixa,posicao_1_a_5,pct_nota_abaixo_de_4,1.7
+perfis,faixa,posicao_6_a_20,perfis,360
+perfis,faixa,posicao_6_a_20,mediana_avaliacoes,114.5
+perfis,faixa,posicao_6_a_20,pct_menos_de_10,1.7
+perfis,faixa,posicao_6_a_20,pct_100_ou_mais,54.7
+perfis,faixa,posicao_6_a_20,pct_sem_avaliacao,0.3
+perfis,faixa,posicao_6_a_20,mediana_nota,4.9
+perfis,faixa,posicao_6_a_20,pct_nota_4_5_ou_mais,94.2
+perfis,faixa,posicao_6_a_20,pct_nota_abaixo_de_4,0.3
+avaliacoes,geral,todos,perfis,120
+avaliacoes,geral,todos,avaliacoes_lidas,1183
+avaliacoes,geral,todos,pct_respondidas,39.1
+avaliacoes,geral,todos,pct_perfis_sem_nenhuma_resposta,41.7
+avaliacoes,geral,todos,pct_perfis_que_respondem_todas,20.8
+avaliacoes,geral,todos,mediana_dias_desde_a_mais_recente,18.0
+avaliacoes,geral,todos,pct_perfis_com_avaliacao_ultimos_30_dias,60.8
+avaliacoes,geral,todos,pct_perfis_sem_avaliacao_ultimos_90_dias,25.8
+avaliacoes,geral,todos,mediana_dias_ate_resposta,17.1
+avaliacoes,geral,todos,perfis_com_atraso_medido,70
+avaliacoes,geral,todos,avaliacoes_nota_ate_3,55
+avaliacoes,geral,todos,pct_nota_ate_3_respondidas,43.6
+avaliacoes,segmento,dentista,perfis,20
+avaliacoes,segmento,dentista,avaliacoes_lidas,200
+avaliacoes,segmento,dentista,pct_respondidas,49.0
+avaliacoes,segmento,dentista,pct_perfis_sem_nenhuma_resposta,20.0
+avaliacoes,segmento,dentista,pct_perfis_que_respondem_todas,30.0
+avaliacoes,segmento,dentista,mediana_dias_desde_a_mais_recente,9.0
+avaliacoes,segmento,dentista,pct_perfis_com_avaliacao_ultimos_30_dias,80.0
+avaliacoes,segmento,dentista,pct_perfis_sem_avaliacao_ultimos_90_dias,0.0
+avaliacoes,segmento,dentista,mediana_dias_ate_resposta,14.6
+avaliacoes,segmento,dentista,perfis_com_atraso_medido,16
+avaliacoes,segmento,dentista,avaliacoes_nota_ate_3,9
+avaliacoes,segmento,dentista,pct_nota_ate_3_respondidas,55.6
+avaliacoes,segmento,advogado,perfis,20
+avaliacoes,segmento,advogado,avaliacoes_lidas,200
+avaliacoes,segmento,advogado,pct_respondidas,39.5
+avaliacoes,segmento,advogado,pct_perfis_sem_nenhuma_resposta,40.0
+avaliacoes,segmento,advogado,pct_perfis_que_respondem_todas,20.0
+avaliacoes,segmento,advogado,mediana_dias_desde_a_mais_recente,4.5
+avaliacoes,segmento,advogado,pct_perfis_com_avaliacao_ultimos_30_dias,85.0
+avaliacoes,segmento,advogado,pct_perfis_sem_avaliacao_ultimos_90_dias,10.0
+avaliacoes,segmento,advogado,mediana_dias_ate_resposta,8.4
+avaliacoes,segmento,advogado,perfis_com_atraso_medido,12
+avaliacoes,segmento,advogado,avaliacoes_nota_ate_3,9
+avaliacoes,segmento,advogado,pct_nota_ate_3_respondidas,44.4
+avaliacoes,segmento,escritório de contabilidade,perfis,20
+avaliacoes,segmento,escritório de contabilidade,avaliacoes_lidas,195
+avaliacoes,segmento,escritório de contabilidade,pct_respondidas,34.9
+avaliacoes,segmento,escritório de contabilidade,pct_perfis_sem_nenhuma_resposta,45.0
+avaliacoes,segmento,escritório de contabilidade,pct_perfis_que_respondem_todas,10.0
+avaliacoes,segmento,escritório de contabilidade,mediana_dias_desde_a_mais_recente,70.0
+avaliacoes,segmento,escritório de contabilidade,pct_perfis_com_avaliacao_ultimos_30_dias,40.0
+avaliacoes,segmento,escritório de contabilidade,pct_perfis_sem_avaliacao_ultimos_90_dias,45.0
+avaliacoes,segmento,escritório de contabilidade,mediana_dias_ate_resposta,20.0
+avaliacoes,segmento,escritório de contabilidade,perfis_com_atraso_medido,11
+avaliacoes,segmento,escritório de contabilidade,avaliacoes_nota_ate_3,2
+avaliacoes,segmento,escritório de contabilidade,pct_nota_ate_3_respondidas,100.0
+avaliacoes,segmento,clínica de estética,perfis,20
+avaliacoes,segmento,clínica de estética,avaliacoes_lidas,200
+avaliacoes,segmento,clínica de estética,pct_respondidas,38.5
+avaliacoes,segmento,clínica de estética,pct_perfis_sem_nenhuma_resposta,35.0
+avaliacoes,segmento,clínica de estética,pct_perfis_que_respondem_todas,20.0
+avaliacoes,segmento,clínica de estética,mediana_dias_desde_a_mais_recente,15.0
+avaliacoes,segmento,clínica de estética,pct_perfis_com_avaliacao_ultimos_30_dias,65.0
+avaliacoes,segmento,clínica de estética,pct_perfis_sem_avaliacao_ultimos_90_dias,25.0
+avaliacoes,segmento,clínica de estética,mediana_dias_ate_resposta,10.4
+avaliacoes,segmento,clínica de estética,perfis_com_atraso_medido,13
+avaliacoes,segmento,clínica de estética,avaliacoes_nota_ate_3,6
+avaliacoes,segmento,clínica de estética,pct_nota_ate_3_respondidas,33.3
+avaliacoes,segmento,oficina mecânica,perfis,20
+avaliacoes,segmento,oficina mecânica,avaliacoes_lidas,188
+avaliacoes,segmento,oficina mecânica,pct_respondidas,20.7
+avaliacoes,segmento,oficina mecânica,pct_perfis_sem_nenhuma_resposta,65.0
+avaliacoes,segmento,oficina mecânica,pct_perfis_que_respondem_todas,10.0
+avaliacoes,segmento,oficina mecânica,mediana_dias_desde_a_mais_recente,21.5
+avaliacoes,segmento,oficina mecânica,pct_perfis_com_avaliacao_ultimos_30_dias,55.0
+avaliacoes,segmento,oficina mecânica,pct_perfis_sem_avaliacao_ultimos_90_dias,20.0
+avaliacoes,segmento,oficina mecânica,mediana_dias_ate_resposta,31.9
+avaliacoes,segmento,oficina mecânica,perfis_com_atraso_medido,7
+avaliacoes,segmento,oficina mecânica,avaliacoes_nota_ate_3,25
+avaliacoes,segmento,oficina mecânica,pct_nota_ate_3_respondidas,40.0
+avaliacoes,segmento,psicólogo,perfis,20
+avaliacoes,segmento,psicólogo,avaliacoes_lidas,200
+avaliacoes,segmento,psicólogo,pct_respondidas,51.0
+avaliacoes,segmento,psicólogo,pct_perfis_sem_nenhuma_resposta,45.0
+avaliacoes,segmento,psicólogo,pct_perfis_que_respondem_todas,35.0
+avaliacoes,segmento,psicólogo,mediana_dias_desde_a_mais_recente,109.5
+avaliacoes,segmento,psicólogo,pct_perfis_com_avaliacao_ultimos_30_dias,40.0
+avaliacoes,segmento,psicólogo,pct_perfis_sem_avaliacao_ultimos_90_dias,55.0
+avaliacoes,segmento,psicólogo,mediana_dias_ate_resposta,39.3
+avaliacoes,segmento,psicólogo,perfis_com_atraso_medido,11
+avaliacoes,segmento,psicólogo,avaliacoes_nota_ate_3,4
+avaliacoes,segmento,psicólogo,pct_nota_ate_3_respondidas,25.0
+avaliacoes,cidade,Belo Horizonte,perfis,30
+avaliacoes,cidade,Belo Horizonte,avaliacoes_lidas,296
+avaliacoes,cidade,Belo Horizonte,pct_respondidas,42.9
+avaliacoes,cidade,Belo Horizonte,pct_perfis_sem_nenhuma_resposta,40.0
+avaliacoes,cidade,Belo Horizonte,pct_perfis_que_respondem_todas,20.0
+avaliacoes,cidade,Belo Horizonte,mediana_dias_desde_a_mais_recente,14.0
+avaliacoes,cidade,Belo Horizonte,pct_perfis_com_avaliacao_ultimos_30_dias,70.0
+avaliacoes,cidade,Belo Horizonte,pct_perfis_sem_avaliacao_ultimos_90_dias,23.3
+avaliacoes,cidade,Belo Horizonte,mediana_dias_ate_resposta,6.6
+avaliacoes,cidade,Belo Horizonte,perfis_com_atraso_medido,18
+avaliacoes,cidade,Belo Horizonte,avaliacoes_nota_ate_3,12
+avaliacoes,cidade,Belo Horizonte,pct_nota_ate_3_respondidas,41.7
+avaliacoes,cidade,São Paulo,perfis,30
+avaliacoes,cidade,São Paulo,avaliacoes_lidas,292
+avaliacoes,cidade,São Paulo,pct_respondidas,47.3
+avaliacoes,cidade,São Paulo,pct_perfis_sem_nenhuma_resposta,36.7
+avaliacoes,cidade,São Paulo,pct_perfis_que_respondem_todas,30.0
+avaliacoes,cidade,São Paulo,mediana_dias_desde_a_mais_recente,11.0
+avaliacoes,cidade,São Paulo,pct_perfis_com_avaliacao_ultimos_30_dias,66.7
+avaliacoes,cidade,São Paulo,pct_perfis_sem_avaliacao_ultimos_90_dias,26.7
+avaliacoes,cidade,São Paulo,mediana_dias_ate_resposta,15.4
+avaliacoes,cidade,São Paulo,perfis_com_atraso_medido,19
+avaliacoes,cidade,São Paulo,avaliacoes_nota_ate_3,21
+avaliacoes,cidade,São Paulo,pct_nota_ate_3_respondidas,52.4
+avaliacoes,cidade,Curitiba,perfis,30
+avaliacoes,cidade,Curitiba,avaliacoes_lidas,300
+avaliacoes,cidade,Curitiba,pct_respondidas,38.0
+avaliacoes,cidade,Curitiba,pct_perfis_sem_nenhuma_resposta,36.7
+avaliacoes,cidade,Curitiba,pct_perfis_que_respondem_todas,20.0
+avaliacoes,cidade,Curitiba,mediana_dias_desde_a_mais_recente,15.0
+avaliacoes,cidade,Curitiba,pct_perfis_com_avaliacao_ultimos_30_dias,66.7
+avaliacoes,cidade,Curitiba,pct_perfis_sem_avaliacao_ultimos_90_dias,16.7
+avaliacoes,cidade,Curitiba,mediana_dias_ate_resposta,14.7
+avaliacoes,cidade,Curitiba,perfis_com_atraso_medido,19
+avaliacoes,cidade,Curitiba,avaliacoes_nota_ate_3,12
+avaliacoes,cidade,Curitiba,pct_nota_ate_3_respondidas,50.0
+avaliacoes,cidade,Recife,perfis,30
+avaliacoes,cidade,Recife,avaliacoes_lidas,295
+avaliacoes,cidade,Recife,pct_respondidas,28.5
+avaliacoes,cidade,Recife,pct_perfis_sem_nenhuma_resposta,53.3
+avaliacoes,cidade,Recife,pct_perfis_que_respondem_todas,13.3
+avaliacoes,cidade,Recife,mediana_dias_desde_a_mais_recente,49.0
+avaliacoes,cidade,Recife,pct_perfis_com_avaliacao_ultimos_30_dias,40.0
+avaliacoes,cidade,Recife,pct_perfis_sem_avaliacao_ultimos_90_dias,36.7
+avaliacoes,cidade,Recife,mediana_dias_ate_resposta,40.0
+avaliacoes,cidade,Recife,perfis_com_atraso_medido,14
+avaliacoes,cidade,Recife,avaliacoes_nota_ate_3,10
+avaliacoes,cidade,Recife,pct_nota_ate_3_respondidas,20.0
+avaliacoes,faixa,posicao_1_a_5,perfis,48
+avaliacoes,faixa,posicao_1_a_5,avaliacoes_lidas,467
+avaliacoes,faixa,posicao_1_a_5,pct_respondidas,45.0
+avaliacoes,faixa,posicao_1_a_5,pct_perfis_sem_nenhuma_resposta,29.2
+avaliacoes,faixa,posicao_1_a_5,pct_perfis_que_respondem_todas,22.9
+avaliacoes,faixa,posicao_1_a_5,mediana_dias_desde_a_mais_recente,16.0
+avaliacoes,faixa,posicao_1_a_5,pct_perfis_com_avaliacao_ultimos_30_dias,60.4
+avaliacoes,faixa,posicao_1_a_5,pct_perfis_sem_avaliacao_ultimos_90_dias,14.6
+avaliacoes,faixa,posicao_1_a_5,mediana_dias_ate_resposta,14.8
+avaliacoes,faixa,posicao_1_a_5,perfis_com_atraso_medido,34
+avaliacoes,faixa,posicao_1_a_5,avaliacoes_nota_ate_3,28
+avaliacoes,faixa,posicao_1_a_5,pct_nota_ate_3_respondidas,53.6
+avaliacoes,faixa,posicao_6_a_20,perfis,72
+avaliacoes,faixa,posicao_6_a_20,avaliacoes_lidas,716
+avaliacoes,faixa,posicao_6_a_20,pct_respondidas,35.3
+avaliacoes,faixa,posicao_6_a_20,pct_perfis_sem_nenhuma_resposta,50.0
+avaliacoes,faixa,posicao_6_a_20,pct_perfis_que_respondem_todas,19.4
+avaliacoes,faixa,posicao_6_a_20,mediana_dias_desde_a_mais_recente,18.0
+avaliacoes,faixa,posicao_6_a_20,pct_perfis_com_avaliacao_ultimos_30_dias,61.1
+avaliacoes,faixa,posicao_6_a_20,pct_perfis_sem_avaliacao_ultimos_90_dias,33.3
+avaliacoes,faixa,posicao_6_a_20,mediana_dias_ate_resposta,22.4
+avaliacoes,faixa,posicao_6_a_20,perfis_com_atraso_medido,36
+avaliacoes,faixa,posicao_6_a_20,avaliacoes_nota_ate_3,27
+avaliacoes,faixa,posicao_6_a_20,pct_nota_ate_3_respondidas,33.3

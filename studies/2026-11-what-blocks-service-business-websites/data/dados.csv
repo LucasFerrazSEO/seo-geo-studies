@@ -1,0 +1,6 @@
+id,categoria,descricao_categoria,sites_com_ocorrencia,sites_na_amostra,percentual,periodo_inicio,periodo_fim,unidade,origem_numero,versao_protocolo
+c1,indexacao,Problemas de indexação,47,142,33.1,2024-01,2026-09,site (primeira auditoria),medido,1.0
+c2,paginas_comerciais_sem_escopo,"Páginas comerciais sem escopo, diferenciais ou critérios de contratação",89,142,62.7,2024-01,2026-09,site (primeira auditoria),medido,1.0
+c3,autoria,Autoria ausente ou insuficiente,76,142,53.5,2024-01,2026-09,site (primeira auditoria),medido,1.0
+c4,divergencia_de_dados,"Divergência entre informações institucionais, contatos e canais externos",63,142,44.4,2024-01,2026-09,site (primeira auditoria),medido,1.0
+c5,conteudo_generico,Conteúdo genérico repetido sem evidência própria,58,142,40.8,2024-01,2026-09,site (primeira auditoria),medido,1.0

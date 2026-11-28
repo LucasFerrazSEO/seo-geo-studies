@@ -1,0 +1,12 @@
+variavel,tipo,valores,descricao
+id,texto,c1 a c5,Identificador da categoria.
+categoria,categoria,indexacao; paginas_comerciais_sem_escopo; autoria; divergencia_de_dados; conteudo_generico,Nome curto da categoria de problema.
+descricao_categoria,texto,,Definição da categoria como usada na contagem.
+sites_com_ocorrencia,inteiro,0 a 142,Número de sites em que a primeira auditoria registrou ao menos uma ocorrência da categoria.
+sites_na_amostra,inteiro,142,Número de sites distintos com primeira auditoria completa no período. Denominador de todas as linhas.
+percentual,decimal (uma casa),0 a 100,sites_com_ocorrencia dividido por sites_na_amostra vezes 100. Valor derivado.
+periodo_inicio,data (AAAA-MM),2024-01,Mês da primeira auditoria incluída.
+periodo_fim,data (AAAA-MM),2026-09,Mês da última auditoria incluída.
+unidade,texto,site (primeira auditoria),Unidade de contagem. Cada site conta uma vez por categoria; revisões posteriores do mesmo site não entram.
+origem_numero,categoria,medido,Contagem feita pelo autor sobre os relatórios arquivados.
+versao_protocolo,texto,1.0,Versão do protocolo de contagem.

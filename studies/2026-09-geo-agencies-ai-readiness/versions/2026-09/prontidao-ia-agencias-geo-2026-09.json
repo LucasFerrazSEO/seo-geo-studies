@@ -1,0 +1,86 @@
+{
+  "dataset": "Prontidão para IA das agências de GEO no Brasil",
+  "versao": "2026-09",
+  "publicado_em": "2026-09-13",
+  "publicado_por": "Lucas Ferraz SEO",
+  "url_estudo": "https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/",
+  "licenca": "https://creativecommons.org/licenses/by/4.0/",
+  "cobertura_temporal": "2026-09",
+  "populacao": {
+    "descricao": "Agências brasileiras que vendem GEO (Generative Engine Optimization) como serviço",
+    "n": 19,
+    "anonimizada": true,
+    "nota": "Nenhuma agência é nomeada. A única entidade identificada é o próprio site que assina o levantamento, Lucas Ferraz SEO, para conferência pública dos dados."
+  },
+  "metodo": "Auditoria pública do site de cada agência, verificando sinais técnicos objetivos de prontidão para IA sem acesso interno. Sinais com leitura parcial ficaram fora do percentual para não inflar o retrato.",
+  "medidas": [
+    {
+      "sinal": "Arquivo llms.txt de orientação para IA (qualquer versão)",
+      "agencias_que_passam": 11,
+      "total": 19,
+      "percentual": 57.9,
+      "lucas_ferraz_seo": "Sim, com ficha de fatos curada"
+    },
+    {
+      "sinal": "Arquivo llms.txt curado (fatos reais, não template automático da plataforma)",
+      "agencias_que_passam": 8,
+      "total": 19,
+      "percentual": 42.1,
+      "observacao": "Dos 11 que têm llms.txt, pelo menos 3 usam o modelo automático da hospedagem ou plugin, sem curadoria.",
+      "lucas_ferraz_seo": "Sim, com ficha de fatos curada"
+    },
+    {
+      "sinal": "Liberação explícita dos robôs de IA no robots.txt (por nome, ex. GPTBot, ClaudeBot, PerplexityBot)",
+      "agencias_que_passam": 9,
+      "total": 19,
+      "percentual": 47.4,
+      "lucas_ferraz_seo": "Sim, com sinal de conteúdo declarado"
+    },
+    {
+      "sinal": "Canal próprio para agentes de IA consultarem o site de forma estruturada",
+      "agencias_que_passam": 1,
+      "total": 19,
+      "percentual": 5.3,
+      "lucas_ferraz_seo": "Sim"
+    },
+    {
+      "sinal": "Versão em texto de cada página para leitura direta por IA",
+      "agencias_que_passam": 1,
+      "total": 19,
+      "percentual": 5.3,
+      "lucas_ferraz_seo": "Sim"
+    },
+    {
+      "sinal": "Ferramenta gratuita de diagnóstico de visibilidade em IA",
+      "agencias_que_passam": 6,
+      "total": 19,
+      "percentual": 31.6,
+      "lucas_ferraz_seo": "Em desenvolvimento"
+    },
+    {
+      "sinal": "Promessa por escrito de citação garantida pela IA",
+      "agencias_que_passam": 2,
+      "total": 19,
+      "percentual": 10.5,
+      "observacao": "Sinal de alerta, não de qualidade. Uma delas com prazo fixo em contrato.",
+      "lucas_ferraz_seo": "Não, por princípio"
+    }
+  ],
+  "referencias_externas_de_contexto": [
+    {
+      "fonte": "Similarweb",
+      "data": "2026-01",
+      "achado": "35% dos consumidores (painel EUA) usam ferramentas de IA na fase de descoberta, ante 13,6% que começam pela busca tradicional."
+    },
+    {
+      "fonte": "Ahrefs",
+      "data": "2026-06",
+      "achado": "Em 137 mil domínios, 97% dos arquivos llms.txt existentes não receberam nenhuma requisição no mês medido."
+    },
+    {
+      "fonte": "Semrush",
+      "data": "2025-07",
+      "achado": "Em mais de 500 tópicos de busca, o visitante vindo de buscas com IA converte 4,4 vezes mais que o da busca orgânica tradicional."
+    }
+  ]
+}

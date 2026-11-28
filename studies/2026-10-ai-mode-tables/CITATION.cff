@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the individual study. If it has a DOI, use the DOI."
+title: "Quando o AI Mode monta tabela na resposta"
+type: dataset
+abstract: "Google AI Mode built at least one table for 56 of 106 measured pages (52.8%), all from one agency website."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+version: "1.0"
+doi: 10.5281/zenodo.23130680
+license: CC-BY-4.0
+url: "https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/"
+repository-code: "https://github.com/LucasFerrazSEO/seo-geo-studies"

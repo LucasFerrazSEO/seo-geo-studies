@@ -1,0 +1,14 @@
+variavel,tipo,valores,descricao
+id,texto,p001 a p108,Identificador anônimo da página. Não corresponde a URL nem a palavra-chave.
+tipo_pagina,categoria,servico_por_nicho; servico_por_cidade; servico_geral; hub_de_segmento; artigo; glossario; ferramenta; institucional,Tipo da página medida. servico_por_nicho reúne páginas de um serviço voltado a uma profissão ou setor; servico_por_cidade reúne páginas de um serviço em uma cidade; hub_de_segmento reúne páginas que agregam vários serviços para um mesmo setor; institucional inclui a página inicial.
+intencao,categoria,comercial; informacional; transacional; mista,Intenção da busca principal da página.
+fonte_intencao,categoria,base_keywords; tipo_de_pagina,De onde veio a intenção. base_keywords é o rótulo registrado para a palavra-chave principal na base do autor. tipo_de_pagina é a regra de reserva usada quando a palavra-chave não tinha rótulo (serviço e hub = comercial; artigo e glossário = informacional; ferramenta = transacional).
+data_medicao,data (AAAA-MM-DD),2026-09-02 a 2026-10-03,Data da última medição registrada para a página.
+tabela_ai_mode,categoria,sim; nao; nd,Se a resposta do Google AI Mode para a busca da página trouxe ao menos uma tabela. sim quando ao menos uma das consultas medidas para a página teve tabela. nd quando a descrição do formato não permitiu codificar.
+tabela_aio,categoria,sim; nao; nd; sem_aio,Se o AI Overview da mesma busca trouxe tabela. sem_aio quando o AI Overview foi registrado como ausente na SERP. nd quando o formato do AI Overview não foi descrito.
+tema_tabela_ai_mode,categoria,comparativo; preco; canais; empresas; escopo_pilares; regras; beneficios; requisitos; vazio,Assunto da primeira tabela do AI Mode. comparativo = opções lado a lado (A x B); preco = faixas de valor por tipo ou porte; canais = canal x objetivo; empresas = fornecedores listados em tabela; escopo_pilares = etapa ou pilar x o que se faz; regras = permitido x proibido; beneficios = benefício x impacto; requisitos = o que o projeto precisa ter. Vazio quando tabela_ai_mode não é sim.
+valor_em_reais,categoria,sim; nao,Se a resposta do AI Mode trouxe algum valor em reais (faixa de preço ou custo). nao inclui o caso em que a descrição não menciona valor.
+empresas_nomeadas,categoria,sim; nao,Se a resposta do AI Mode nomeou empresas ou profissionais fornecedores (em lista; tabela ou card). nao inclui o caso em que a descrição não menciona empresas.
+pergunta_de_volta,categoria,sim; nao,Se a resposta do AI Mode terminou com pergunta ao usuário (cidade; orçamento; ramo; objetivo).
+norma_de_conselho,categoria,sim; nao,Se a resposta do AI Mode trouxe bloco sobre norma de conselho profissional ou de ética do setor (OAB; CFM; CFO; CFN e afins).
+versao_protocolo,texto,1.0,Versão do protocolo de codificação usado na linha.

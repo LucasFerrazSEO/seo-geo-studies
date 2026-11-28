@@ -1,0 +1,26 @@
+escritorio,n_superficies,superficies,areas,perfil,n_citacoes_total,citado_perplexity,citado_gemini,citado_chatgpt,citado_ai_mode,citado_claude
+Kupper Advocacia Trabalhista,2,Perplexity|Gemini,trabalhista,boutique-digital,2,sim,sim,nao,nao,nao
+Machado Meyer,2,Gemini|Claude,trabalhista,corporativo-grande,2,nao,sim,nao,nao,sim
+Daniel Frederighi Advogados,2,Gemini|ChatGPT,familia,boutique-familia,2,nao,sim,sim,nao,nao
+Demarest,2,Google AI Mode|Claude,trabalhista,corporativo-grande,2,nao,nao,nao,sim,sim
+Thais Inácia Sociedade de Advogados,1,Perplexity,trabalhista,boutique-digital,1,sim,nao,nao,nao,nao
+Gueiros Advogados,1,Perplexity,trabalhista,boutique-digital,1,sim,nao,nao,nao,nao
+FBO Advocacia,1,Perplexity,trabalhista,boutique-digital,1,sim,nao,nao,nao,nao
+Advogado Germano,1,Perplexity,trabalhista,profissional-individual,1,sim,nao,nao,nao,nao
+Advocacia Borges,1,Gemini,trabalhista,boutique-trabalhista,1,nao,sim,nao,nao,nao
+Toron Advogados,1,Gemini,criminal,boutique-penal,1,nao,sim,nao,nao,nao
+Bottini & Tamasauskas,1,Gemini,criminal,boutique-penal,1,nao,sim,nao,nao,nao
+D'Urso e Borges,1,Gemini,criminal,boutique-penal,1,nao,sim,nao,nao,nao
+Câmara & Valadares,1,Gemini,familia,boutique-familia,1,nao,sim,nao,nao,nao
+Prado & Silva,1,Gemini,familia,boutique-familia,1,nao,sim,nao,nao,nao
+Advocacia Fuchs Andrade,1,ChatGPT,multi,escritorio-local-bh,1,nao,nao,sim,nao,nao
+Gilberto Vilaça,1,ChatGPT,trabalhista,profissional-individual,1,nao,nao,sim,nao,nao
+Mattos Filho,1,Google AI Mode,trabalhista,corporativo-grande,1,nao,nao,nao,sim,nao
+Pinheiro Neto,1,Google AI Mode,trabalhista,corporativo-grande,1,nao,nao,nao,sim,nao
+TozziniFreire,1,Google AI Mode,trabalhista,corporativo-grande,1,nao,nao,nao,sim,nao
+SiqueiraCastro,1,Google AI Mode,trabalhista,corporativo-grande,1,nao,nao,nao,sim,nao
+BMA Advogados,1,Claude,trabalhista,corporativo-grande,1,nao,nao,nao,nao,sim
+Carlos Eduardo Machado Advogados,1,Claude,criminal,boutique-penal,1,nao,nao,nao,nao,sim
+Crissiuma Advogados,1,Claude,criminal,boutique-penal,1,nao,nao,nao,nao,sim
+Toron Torihara e Szafir,1,Claude,criminal,boutique-penal,1,nao,nao,nao,nao,sim
+Diogo Pimenta Advocacia,1,Claude,criminal,boutique-penal,1,nao,nao,nao,nao,sim

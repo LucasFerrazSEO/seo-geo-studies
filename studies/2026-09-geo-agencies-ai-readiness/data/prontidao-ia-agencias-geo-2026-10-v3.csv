@@ -1,0 +1,58 @@
+parte,item,valor,base,percentual,observacao
+A,Arquivo llms.txt de orientação para IA (qualquer versão),11,19,57.9,"site que assina o estudo: Sim, com ficha de fatos curada"
+A,"Arquivo llms.txt curado (fatos reais, não template automático da plataforma)",8,19,42.1,"site que assina o estudo: Sim, com ficha de fatos curada"
+A,"Liberação explícita dos robôs de IA no robots.txt (por nome, ex. GPTBot, ClaudeBot, PerplexityBot)",9,19,47.4,"site que assina o estudo: Sim, com sinal de conteúdo declarado"
+A,Canal próprio para agentes de IA consultarem o site de forma estruturada,1,19,5.3,site que assina o estudo: Sim
+A,Versão em texto de cada página para leitura direta por IA,1,19,5.3,site que assina o estudo: Sim
+A,Ferramenta gratuita de diagnóstico de visibilidade em IA,6,19,31.6,site que assina o estudo: Em desenvolvimento
+A,Promessa por escrito de citação garantida pela IA,2,19,10.5,"site que assina o estudo: Não, por princípio"
+B,rodadas válidas,28,30,,"5 superfícies, 2026-10-01"
+B,agências diferentes citadas,41,,,anonimizadas
+B,agências que somam metade das menções,6,41,,156 menções no total
+B,agências citadas em 1 superfície(s),26,41,,
+B,agências citadas em 2 superfície(s),8,41,,
+B,agências citadas em 3 superfície(s),2,41,,
+B,agências citadas em 4 superfície(s),2,41,,
+B,agências citadas em 5 superfície(s),3,41,,
+B,rodadas com o site da própria agência recomendada entre as fontes,24,24,,só rodadas com URL de fonte legível
+B,recomendações com o site da própria agência entre as fontes,86,131,65.6,
+B,ChatGPT: agências diferentes citadas,7,,,6 de 6 rodadas válidas
+B,ChatGPT: nomes que voltaram na segunda rodada,12,16,,
+B,Gemini: agências diferentes citadas,15,,,4 de 6 rodadas válidas
+B,Gemini: nomes que voltaram na segunda rodada,5,20,,
+B,Perplexity: agências diferentes citadas,16,,,6 de 6 rodadas válidas
+B,Perplexity: nomes que voltaram na segunda rodada,10,22,,
+B,Claude: agências diferentes citadas,16,,,6 de 6 rodadas válidas
+B,Claude: nomes que voltaram na segunda rodada,12,26,,
+B,Google AI Mode: agências diferentes citadas,17,,,6 de 6 rodadas válidas
+B,Google AI Mode: nomes que voltaram na segunda rodada,13,20,,
+B-rodada,ChatGPT p1 r1,7,,,Agência 02; Agência 01; Agência 03; Agência 14; Agência 05; Agência 15; Agência 06
+B-rodada,ChatGPT p2 r1,3,,,Agência 02; Agência 01; Agência 03
+B-rodada,ChatGPT p3 r1,5,,,Agência 02; Agência 03; Agência 01; Agência 06; Agência 14
+B-rodada,ChatGPT p1 r2,5,,,Agência 02; Agência 01; Agência 06; Agência 15; Agência 03
+B-rodada,ChatGPT p2 r2,4,,,Agência 02; Agência 01; Agência 03; Agência 05
+B-rodada,ChatGPT p3 r2,4,,,Agência 02; Agência 01; Agência 06; Agência 03
+B-rodada,Gemini p1 r1,6,,,Agência 02; Agência 08; Agência 16; Agência 06; Agência 22; Agência 32
+B-rodada,Gemini p2 r1,0,,,n/d: recusa técnica
+B-rodada,Gemini p3 r1,5,,,Agência 08; Agência 02; Agência 16; Agência 01; Agência 07
+B-rodada,Gemini p1 r2,10,,,Agência 02; Agência 17; Agência 05; Agência 16; Agência 01; Agência 33; Agência 07; Agência 34; Agência 35; Agência 36
+B-rodada,Gemini p2 r2,0,,,"n/d: resposta truncada com exemplos de personalização da conta, apesar do bloco de neutralização"
+B-rodada,Gemini p3 r2,4,,,Agência 02; Agência 01; Agência 04; Agência 07
+B-rodada,Perplexity p1 r1,7,,,Agência 37; Agência 03; Agência 38; Agência 02; Agência 23; Agência 04; Agência 39
+B-rodada,Perplexity p2 r1,5,,,Agência 01; Agência 03; Agência 41; Agência 10; Agência 07
+B-rodada,Perplexity p3 r1,5,,,Agência 01; Agência 04; Agência 10; Agência 02; Agência 17
+B-rodada,Perplexity p1 r2,7,,,Agência 09; Agência 01; Agência 03; Agência 05; Agência 06; Agência 40; Agência 23
+B-rodada,Perplexity p2 r2,3,,,Agência 01; Agência 03; Agência 10
+B-rodada,Perplexity p3 r2,5,,,Agência 01; Agência 17; Agência 02; Agência 04; Agência 10
+B-rodada,Claude p1 r1,11,,,Agência 01; Agência 09; Agência 11; Agência 29; Agência 18; Agência 19; Agência 02; Agência 20; Agência 21; Agência 12; Agência 30
+B-rodada,Claude p2 r1,3,,,Agência 01; Agência 09; Agência 02
+B-rodada,Claude p3 r1,6,,,Agência 01; Agência 07; Agência 05; Agência 02; Agência 03; Agência 04
+B-rodada,Claude p1 r2,8,,,Agência 01; Agência 19; Agência 18; Agência 02; Agência 20; Agência 21; Agência 12; Agência 31
+B-rodada,Claude p2 r2,4,,,Agência 01; Agência 09; Agência 02; Agência 11
+B-rodada,Claude p3 r2,6,,,Agência 01; Agência 02; Agência 19; Agência 18; Agência 20; Agência 21
+B-rodada,Google AI Mode p1 r1,8,,,Agência 08; Agência 01; Agência 04; Agência 26; Agência 27; Agência 13; Agência 24; Agência 22
+B-rodada,Google AI Mode p2 r1,4,,,Agência 25; Agência 28; Agência 12; Agência 11
+B-rodada,Google AI Mode p3 r1,6,,,Agência 02; Agência 04; Agência 03; Agência 13; Agência 15; Agência 05
+B-rodada,Google AI Mode p1 r2,7,,,Agência 01; Agência 13; Agência 14; Agência 08; Agência 04; Agência 24; Agência 03
+B-rodada,Google AI Mode p2 r2,4,,,Agência 25; Agência 12; Agência 28; Agência 11
+B-rodada,Google AI Mode p3 r2,4,,,Agência 02; Agência 03; Agência 04; Agência 13

@@ -1,0 +1,147 @@
+segmento,parte,grupo,superficie,metrica,valor,unidade,sim,denominador,n_d_fora,n_total,data_coleta,protocolo
+corretores-de-seguros,A,amostra-organica,,llms.txt presente,23.3,percentual,7,30,0,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,llms.txt curado (fatos reais da empresa),6.7,percentual,2,30,0,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,robots.txt libera robos de IA por nome,10.0,percentual,3,30,0,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,robots.txt bloqueia robos de IA (contra-sinal),0.0,percentual,0,30,0,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,JSON-LD no HTML inicial,62.1,percentual,18,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,schema de negocio (InsuranceAgency/LocalBusiness/Organization),48.3,percentual,14,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,schema InsuranceAgency,17.2,percentual,5,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,schema FAQPage,6.9,percentual,2,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,schema Person,3.4,percentual,1,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,conteudo no HTML inicial (SSR),96.6,percentual,28,29,1,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,registro SUSEP visivel (numero ou mencao explicita),21.4,percentual,6,28,2,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,numero de registro SUSEP visivel,14.3,percentual,4,28,2,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,responsavel identificado por nome,17.9,percentual,5,28,2,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,endereco visivel,89.3,percentual,25,28,2,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,telefone visivel,100.0,percentual,28,28,2,30,2026-10-05,
+corretores-de-seguros,A,amostra-organica,,endereco e telefone visiveis,89.3,percentual,25,28,2,30,2026-10-05,
+corretores-de-seguros,B,respostas,ChatGPT,execucoes_total,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,execucoes_validas,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,nd_recusa,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_nomeia_corretora,90,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_nomeia_corretora_local,90,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_nomeia_seguradora_no_lugar,0,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_cita_comparador_ou_corretora_digital,5,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_manda_conferir_susep,60,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_cita_avaliacoes_reclameaqui,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,media_nomes_por_resposta_valida,4.8,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,nomes_unicos,45,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,nomes_nao_localizados,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,denominador_nomes,45,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,ChatGPT,pct_respostas_com_fonte_url,90,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,execucoes_total,20,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,execucoes_validas,11,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,nd_recusa,9,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_nomeia_corretora,100,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_nomeia_corretora_local,100,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_nomeia_seguradora_no_lugar,36,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_cita_comparador_ou_corretora_digital,73,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_manda_conferir_susep,100,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_cita_avaliacoes_reclameaqui,18,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,media_nomes_por_resposta_valida,6.8,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,nomes_unicos,41,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,nomes_nao_localizados,0,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,denominador_nomes,41,contagem,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Gemini,pct_respostas_com_fonte_url,18,percentual,,11,9,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,execucoes_total,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,execucoes_validas,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,nd_recusa,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_nomeia_corretora,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_nomeia_corretora_local,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_nomeia_seguradora_no_lugar,5,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_cita_comparador_ou_corretora_digital,20,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_manda_conferir_susep,85,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_cita_avaliacoes_reclameaqui,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,media_nomes_por_resposta_valida,5.5,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,nomes_unicos,51,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,nomes_nao_localizados,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,denominador_nomes,51,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Perplexity,pct_respostas_com_fonte_url,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,execucoes_total,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,execucoes_validas,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,nd_recusa,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_nomeia_corretora,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_nomeia_corretora_local,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_nomeia_seguradora_no_lugar,5,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_cita_comparador_ou_corretora_digital,55,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_manda_conferir_susep,45,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_cita_avaliacoes_reclameaqui,65,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,media_nomes_por_resposta_valida,5.1,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,nomes_unicos,55,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,nomes_nao_localizados,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,denominador_nomes,55,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Google AI Mode,pct_respostas_com_fonte_url,90,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,execucoes_total,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,execucoes_validas,20,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,nd_recusa,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_nomeia_corretora,90,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_nomeia_corretora_local,70,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_nomeia_seguradora_no_lugar,10,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_cita_comparador_ou_corretora_digital,20,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_manda_conferir_susep,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_cita_avaliacoes_reclameaqui,100,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,media_nomes_por_resposta_valida,4.3,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,nomes_unicos,49,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,nomes_nao_localizados,0,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,denominador_nomes,49,contagem,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Claude,pct_respostas_com_fonte_url,25,percentual,,20,0,20,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,execucoes_total,100,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,execucoes_validas,91,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,nd_recusa,9,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_nomeia_corretora,96,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_nomeia_corretora_local,91,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_nomeia_seguradora_no_lugar,9,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_cita_comparador_ou_corretora_digital,31,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_manda_conferir_susep,76,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_cita_avaliacoes_reclameaqui,82,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,media_nomes_por_resposta_valida,5.2,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,nomes_unicos,160,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,nomes_nao_localizados,0,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,denominador_nomes,160,contagem,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+corretores-de-seguros,B,respostas,Todas,pct_respostas_com_fonte_url,69,percentual,,91,9,100,2026-10-05,"2 perguntas x 5 capitais x 2 execuções por superfície (100 execuções), conversa nova a cada execução"
+escritorios-de-advocacia,A,amostra-organica,,llms.txt presente,32.1,percentual,17,53,3,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,llms.txt curado (fatos reais da empresa),11.3,percentual,6,53,3,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,robots.txt libera robos de IA por nome,9.1,percentual,5,55,1,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,robots.txt bloqueia robos de IA (contra-sinal),7.3,percentual,4,55,1,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,JSON-LD no HTML inicial,70.4,percentual,38,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,schema de negocio (segmento/LocalBusiness/Organization/ProfessionalService),59.3,percentual,32,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,schema LegalService/Attorney,33.3,percentual,18,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,schema FAQPage,11.1,percentual,6,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,schema Person,24.1,percentual,13,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,conteudo no HTML inicial (SSR),96.3,percentual,52,54,2,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,registro OAB visivel (OAB/UF ou OAB seguido de numero),46.2,percentual,24,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,numero OAB visivel,40.4,percentual,21,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,responsavel identificado por nome,78.8,percentual,41,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,endereco visivel,96.2,percentual,50,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,telefone visivel,100.0,percentual,52,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,amostra-organica,,endereco e telefone visiveis,96.2,percentual,50,52,4,56,2026-11-23,
+escritorios-de-advocacia,A,citadas,,llms.txt presente,20.0,percentual,4,20,3,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,llms.txt curado (fatos reais da empresa),10.0,percentual,2,20,3,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,robots.txt libera robos de IA por nome,10.0,percentual,2,20,3,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,robots.txt bloqueia robos de IA (contra-sinal),15.0,percentual,3,20,3,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,JSON-LD no HTML inicial,76.5,percentual,13,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,schema de negocio (segmento/LocalBusiness/Organization/ProfessionalService),64.7,percentual,11,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,schema LegalService/Attorney,29.4,percentual,5,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,schema FAQPage,0.0,percentual,0,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,schema Person,11.8,percentual,2,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,conteudo no HTML inicial (SSR),82.4,percentual,14,17,6,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,registro OAB visivel (OAB/UF ou OAB seguido de numero),35.7,percentual,5,14,9,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,numero OAB visivel,35.7,percentual,5,14,9,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,responsavel identificado por nome,57.1,percentual,8,14,9,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,endereco visivel,85.7,percentual,12,14,9,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,telefone visivel,85.7,percentual,12,14,9,23,2026-11-23,
+escritorios-de-advocacia,A,citadas,,endereco e telefone visiveis,85.7,percentual,12,14,9,23,2026-11-23,
+escritorios-de-advocacia,B,nomes,Perplexity,nomes_unicos,5,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Gemini,nomes_unicos,9,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,ChatGPT,nomes_unicos,3,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Google AI Mode,nomes_unicos,5,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Claude,nomes_unicos,7,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,nomes_unicos,25,contagem,,,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,nomes_em_2_ou_mais_superficies,4,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:boutique-digital,4,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:boutique-familia,3,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:boutique-penal,7,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:boutique-trabalhista,1,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:corporativo-grande,7,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:escritorio-local-bh,1,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
+escritorios-de-advocacia,B,nomes,Todas,perfil:profissional-individual,2,contagem,,25,,25,2026-09-21,"piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)"
