@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4 (2026-11-29)
+
+Law firms study: the author quote in the Portuguese text now says client questions, in the plural, as in the method (two question types). No figure, data file or record changed.
+
 ## 1.2.3 (2026-11-28)
 
 Count correction in the law firms study: two cited names are the same firm. Firms went from 25 to 24, firms in two surfaces from 4 to 5; the 29 citations did not change. The AI visibility panel was regenerated; only the law firm rows of part B changed. The two individual professionals are coded in the law firms data. The method text now states the logged-in surfaces and the two question types, and the panel text states what is outside the open files. The files of the first editions were replaced.
