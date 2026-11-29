@@ -2,7 +2,7 @@
 
 # AI visibility benchmark for local services
 
-**DOI:** Pending: no Zenodo record yet
+**DOI:** [10.5281/zenodo.24641101](https://zenodo.org/records/24641102)
 
 Technical readiness and AI recommendations for insurance brokers and law firms in Brazil. No business is named; the two parts are compared descriptively, never as cause.
 
@@ -21,6 +21,7 @@ Technical readiness and AI recommendations for insurance brokers and law firms i
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.csv](data/benchmark-de-visibilidade-em-ia-2026-11-28.csv)
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.json](data/benchmark-de-visibilidade-em-ia-2026-11-28.json)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
+- [data/README.md](data/README.md): deposited README, in Brazilian Portuguese
 
 ## How to cite
 

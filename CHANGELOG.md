@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5 (2026-11-29)
+
+Zenodo DOIs for two studies: law firms recommended by AI (10.5281/zenodo.24641011) and AI visibility benchmark for local services (10.5281/zenodo.24641101), with the deposited READMEs and dictionaries. The FAQ entry about studies without a DOI was replaced, since every study now has one. No figure or CSV data file changed.
+
 ## 1.2.4 (2026-11-29)
 
 Law firms study: the author quote in the Portuguese text now says client questions, in the plural, as in the method (two question types). No figure, data file or record changed.

@@ -1,19 +1,27 @@
-variavel,descricao
-"escritorio / escritorio_citado","escritório citado pela IA; profissional individual aparece por código"
-"nome_original / nomes_originais","nome como a IA citou, antes da correção de 2026-11-28; profissional individual aparece por código"
-"n_superficies","número de superfícies de IA que citaram o escritório"
-"superficies","superfícies, separadas por |"
-"areas / area","área do direito"
-"perfil","perfil do escritório atribuído na codificação"
-"n_citacoes_total","total de citações"
-"citado_*","se a superfície citou o escritório (sim ou nao)"
-"data","data da rodada"
-"plataforma","superfície de IA"
-"logado","se a conta estava logada"
-"isolamento","forma de isolar a conversa"
-"variante","variante da pergunta"
-"prompt_tipo","tipo da pergunta"
-"presenca_url","se a resposta trouxe URL"
-"posicao_na_resposta","ordem de aparição na resposta"
-"como_descrito","descrição dada pela IA"
-"observacao","nota da codificação"
+arquivo,variavel,tipo,valores,descricao
+rodadas,data,data (AAAA-MM-DD),2026-09-21,Data da execução
+rodadas,plataforma,categoria,Perplexity; Gemini; ChatGPT; Google AI Mode; Claude,Superfície de IA
+rodadas,logado,categoria,sim; nao,Se a conta estava logada na superfície
+rodadas,isolamento,categoria,nova_conversa; conversa_nova; udm=50,"Forma de isolar a execução. nova_conversa e conversa_nova são grafias da mesma condição; udm=50 é o parâmetro de endereço do Google AI Mode"
+rodadas,variante,inteiro,1,Número da variante da pergunta. Só houve uma
+rodadas,prompt_tipo,categoria,cliente_trabalhista_br; cliente_multiarea_br,"Pergunta de cliente sobre advogado trabalhista no Brasil, ou sobre trabalhista, criminal e família no Brasil"
+rodadas,area,categoria,trabalhista; criminal; familia; multi,Área do direito em que o escritório foi citado. multi = escritório descrito como multidisciplinar
+rodadas,escritorio_citado,texto,vazio em uma linha,"Nome normalizado do escritório. Profissional individual aparece por código (Profissional individual 1 e 2). Vazio quando a IA não indicou ninguém na área"
+rodadas,nome_original,texto,vazio em uma linha,"Nome do escritório como a IA o citou. Difere de escritorio_citado em uma linha (correção de 2026-11-28). Profissional individual aparece por código"
+rodadas,perfil,categoria,corporativo-grande; boutique-penal; boutique-digital; boutique-familia; boutique-trabalhista; profissional-individual; escritorio-local-bh; vazio,"Perfil atribuído na codificação. NÃO CONFIRMADO: critério de cada valor, sem livro de códigos publicado"
+rodadas,presenca_url,categoria,sim; nao_verificado; vazio,"NÃO CONFIRMADO: o registro original não define se sim quer dizer URL exibida na resposta ou site encontrado para o escritório. nao_verificado = não conferido"
+rodadas,posicao_na_resposta,inteiro,1 a 5; vazio,"Ordem do escritório dentro da área na resposta da superfície. Recomeça em 1 a cada área; não é posição na resposta inteira"
+rodadas,como_descrito,texto,,Resumo do autor para a descrição dada pela IA. Afirmação da IA não conferida pelo autor
+rodadas,observacao,texto,,"Nota da codificação. Quando informa número de superfícies, é leitura do autor e pode divergir do agregado"
+agregado,escritorio,texto,24 escritórios,"Nome normalizado; profissional individual aparece por código. Na correção de 2026-11-28, dois nomes da área criminal, que são o mesmo escritório, passaram a uma linha"
+agregado,n_superficies,inteiro,1 a 2,Número de superfícies que citaram o nome
+agregado,superficies,texto,,"Superfícies que citaram o nome, separadas por barra vertical"
+agregado,areas,categoria,trabalhista; criminal; familia; multi,Área em que o nome foi citado
+agregado,perfil,categoria,igual a rodadas,Igual a rodadas
+agregado,n_citacoes_total,inteiro,1 a 2,Número de linhas com o nome no arquivo de rodadas
+agregado,citado_perplexity,categoria,sim; nao,Se a Perplexity citou o nome
+agregado,citado_gemini,categoria,sim; nao,Se o Gemini citou o nome
+agregado,citado_chatgpt,categoria,sim; nao,Se o ChatGPT citou o nome
+agregado,citado_ai_mode,categoria,sim; nao,Se o Google AI Mode citou o nome
+agregado,citado_claude,categoria,sim; nao,Se o Claude citou o nome
+agregado,nomes_originais,texto,,"Nomes como as IAs citaram, separados por barra vertical; profissional individual aparece por código"

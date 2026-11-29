@@ -25,10 +25,10 @@ SEO and GEO studies published by Lucas Ferraz: full text, CSV data, variable dic
 |---|---|---|---|---|
 | [How AI systems cite small business websites in Brazil: a four-case study](studies/2026-08-ai-citation-four-sme-cases/README.md) | 2026-08 | [10.5281/zenodo.22004745](https://zenodo.org/records/24636977) | [page](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) | [data](studies/2026-08-ai-citation-four-sme-cases/data) |
 | [AI readiness of GEO agencies in Brazil](studies/2026-09-geo-agencies-ai-readiness/README.md) | 2026-09 | [10.5281/zenodo.24639675](https://zenodo.org/records/24639676) | [page](https://lucasferrazseo.com/blog/benchmark/prontidao-ia-agencias-geo/) | [data](studies/2026-09-geo-agencies-ai-readiness/data) |
-| [Law firms recommended by AI in Brazil](studies/2026-09-law-firms-recommended-by-ai/README.md) | 2026-09 | pending | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [data](studies/2026-09-law-firms-recommended-by-ai/data) |
+| [Law firms recommended by AI in Brazil](studies/2026-09-law-firms-recommended-by-ai/README.md) | 2026-09 | [10.5281/zenodo.24641011](https://zenodo.org/records/24641012) | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/) | [data](studies/2026-09-law-firms-recommended-by-ai/data) |
 | [When Google AI Mode builds a table in the answer](studies/2026-10-ai-mode-tables/README.md) | 2026-10 | [10.5281/zenodo.23130680](https://zenodo.org/records/23130681) | [page](https://lucasferraz.com/estudos/quando-o-ai-mode-monta-tabela/) | [data](studies/2026-10-ai-mode-tables/data) |
 | [What blocks service business websites](studies/2026-11-what-blocks-service-business-websites/README.md) | 2026-11 | [10.5281/zenodo.24638358](https://zenodo.org/records/24638359) | [page](https://lucasferrazseo.com/blog/benchmark/erros-em-sites-de-empresas/) | [data](studies/2026-11-what-blocks-service-business-websites/data) |
-| [AI visibility benchmark for local services](studies/2026-11-ai-visibility-local-services/README.md) | 2026-11 | pending | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/) | [data](studies/2026-11-ai-visibility-local-services/data) |
+| [AI visibility benchmark for local services](studies/2026-11-ai-visibility-local-services/README.md) | 2026-11 | [10.5281/zenodo.24641101](https://zenodo.org/records/24641102) | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/) | [data](studies/2026-11-ai-visibility-local-services/data) |
 | [Sources AI assistants cite](studies/2026-11-sources-ai-cites/README.md) | 2026-11 | [10.5281/zenodo.24620181](https://zenodo.org/records/24620182) | [page](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/) | [data](studies/2026-11-sources-ai-cites/data) |
 | [Google reputation of local businesses](studies/2026-11-local-business-google-reputation/README.md) | 2026-11 | [10.5281/zenodo.24638360](https://zenodo.org/records/24638361) | [page](https://lucasferrazseo.com/blog/benchmark/reputacao-no-google-de-negocios-locais/) | [data](studies/2026-11-local-business-google-reputation/data) |
 
@@ -42,7 +42,7 @@ CSV files are UTF-8. Each folder with data has a variable dictionary and `checks
 
 ## FAQ
 
-**Why do some studies have no DOI?** They have no Zenodo record yet. The table shows it as pending.
+**Does every study have a DOI?** Yes. Every study in the table has a Zenodo record.
 
 ## Limitations
 
