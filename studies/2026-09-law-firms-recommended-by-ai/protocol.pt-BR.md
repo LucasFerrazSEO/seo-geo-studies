@@ -25,7 +25,7 @@ Os dados completos estão disponíveis para download:
 
 **Correção de 28 de novembro de 2026:** dois nomes da área criminal, um citado pelo Gemini e outro pelo Claude, são o mesmo escritório e passaram a contar como um. O total foi de 25 para 24 escritórios, e os presentes em duas superfícies, de quatro para cinco. As 29 citações e a contagem por superfície não mudaram. Os arquivos trazem por código os dois profissionais individuais citados, e o método passou a informar as três superfícies em conta logada e os dois tipos de pergunta.
 
-> Rodei a mesma pergunta de cliente nas cinco superfícies de IA em 21 de setembro de 2026 e nenhum escritório do país apareceu em mais de duas delas: a recomendação jurídica por IA ainda não tem dono, e esse espaço será de quem publicar primeiro no formato que a máquina lê.
+> Rodei perguntas de cliente nas cinco superfícies de IA em 21 de setembro de 2026 e nenhum escritório do país apareceu em mais de duas delas: a recomendação jurídica por IA ainda não tem dono, e esse espaço será de quem publicar primeiro no formato que a máquina lê.
 >
 >
 > [Lucas Ferraz](https://lucasferrazseo.com/autor-lucas-ferraz/), especialista em SEO
