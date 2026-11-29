@@ -49,19 +49,19 @@ Nenhuma agência aparece nomeada aqui. O interesse está em mostrar o retrato do
 
 ### Baixar os dados abertos do estudo
 
-Os dados das duas partes estão abertos sob a licença Creative Commons CC BY 4.0, com as agências anonimizadas. A planilha resumida está em [arquivo CSV dos dados do estudo](https://lucasferrazseo.com/wp-content/uploads/2026/10/prontidao-ia-agencias-geo-2026-10-v3.csv) e o conjunto completo, com as trinta rodadas de recomendação uma a uma, em [arquivo JSON com todas as rodadas](https://lucasferrazseo.com/wp-content/uploads/2026/10/prontidao-ia-agencias-geo-2026-10-v3.json).
+Os dados das duas partes estão abertos sob a licença Creative Commons CC BY 4.0, com as agências anonimizadas. A planilha resumida está em [arquivo CSV dos dados do estudo](https://lucasferrazseo.com/wp-content/uploads/2026/10/prontidao-ia-agencias-geo-2026-10-v3.csv) e o conjunto completo, com as trinta rodadas de recomendação uma a uma, em [arquivo JSON com todas as rodadas](https://lucasferrazseo.com/wp-content/uploads/2026/10/prontidao-ia-agencias-geo-2026-10-v3.json). A planilha tem [registro próprio no Zenodo](https://zenodo.org/records/24639676), com o Digital Object Identifier (DOI) 10.5281/zenodo.24639676, o identificador estável para citá-la.
 
 ### Como o estudo foi feito e quais são os limites?
 
 O estudo foi feito pela leitura pública do site de cada uma das dezenove agências brasileiras que anunciam GEO como serviço, em 13 de setembro de 2026, sem acesso interno a nenhuma delas. A segunda parte repetiu três perguntas de compra em cinco ferramentas de IA, em 1º de outubro de 2026. Os limites estão na amostra, na data e em quem assina.
 
-Em cada domínio foram abertos a página inicial, o robots.txt, o llms.txt, o sitemap, o blog, os [dados estruturados](https://lucasferrazseo.com/glossario/schema-markup/) e o endereço reservado a agentes de IA, e o sinal com leitura parcial ficou fora do percentual.
+Em cada domínio foram abertos a página inicial, o robots.txt, o llms.txt, o sitemap, o blog, os [dados estruturados](https://lucasferrazseo.com/glossario/schema-markup/) e o endereço reservado a agentes de IA. No llms.txt, um dos sites não pôde ser conferido, e o percentual mantém as dezenove agências como base.
 
 As dezenove agências não formam uma amostra aleatória e não representam, em termos estatísticos, todo o mercado brasileiro de GEO. A medição vale para a data da coleta, e um arquivo criado depois dela não aparece aqui. O levantamento é assinado por uma agência que também vende GEO, por isso a linha própria fica separada na tabela, os dados ficam abertos e cada conferência pode ser refeita por qualquer pessoa com os quatro passos mais abaixo.
 
 ## O retrato técnico do mercado de GEO em uma tabela
 
-Onze das dezenove agências têm llms.txt, nove liberam os robôs de IA por nome e apenas uma tem canal próprio para agentes, e o quadro reúne cada sinal técnico de prontidão para IA. A contagem só entra quando o dado foi conferido no site, e os sinais em que a leitura foi parcial ficaram de fora do percentual, para não inflar o retrato.
+Onze das dezenove agências têm llms.txt, nove liberam os robôs de IA por nome e apenas uma tem canal próprio para agentes, e o quadro reúne cada sinal técnico de prontidão para IA. A contagem só entra quando o dado foi conferido no site, e o percentual usa as dezenove agências como base em todos os sinais, inclusive no llms.txt, em que um dos sites não pôde ser conferido.
 
 Quantas das dezenove agências de GEO passam em cada sinal técnico de prontidão para IA, medido no próprio site de cada uma. Fonte: Lucas Ferraz SEO, set/2026, dados abertos sob licença Creative Commons CC BY 4.0.
 | Sinal técnico verificado | Agências que passam | O site que assina o estudo |
@@ -246,7 +246,7 @@ Sim, quem fez o estudo também vende GEO: a agência que assina o levantamento p
 
 ### Posso usar os dados do estudo em pesquisa ou trabalho acadêmico?
 
-Os dados do estudo de prontidão para IA das agências de GEO podem ser usados em pesquisa, aula, reportagem ou trabalho acadêmico, porque estão sob a licença Creative Commons CC BY 4.0. A única condição é dar o crédito à agência que assina o levantamento, com o endereço da página e a data da medição usada.
+Os dados do estudo de prontidão para IA das agências de GEO podem ser usados em pesquisa, aula, reportagem ou trabalho acadêmico, porque estão sob a licença Creative Commons CC BY 4.0. A única condição é dar o crédito à agência que assina o levantamento, com o endereço da página e a data da medição usada. A forma sugerida é Ferraz, L. (2026), Prontidão para IA das agências de GEO no Brasil, versão 2026-10-v3, DOI 10.5281/zenodo.24639676.
 
 ## O que decide se uma agência de GEO entrega o que promete
 

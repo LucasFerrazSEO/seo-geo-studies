@@ -1,7 +1,12 @@
-variavel,descricao
-"parte","A = sinal técnico no site; B = resumo das rodadas; B-rodada = uma rodada"
-"item","sinal, métrica ou rodada (superfície, pergunta e execução)"
-"valor","contagem observada"
-"base","total usado como denominador; vazio quando não se aplica"
-"percentual","valor dividido pela base, em %"
-"observacao","detalhe da linha; em B-rodada, as agências citadas, por código"
+variavel,tipo,valores,descricao
+parte,categoria,A; B; B-rodada,"A = sinal técnico no site das 19 agências (2026-09-13); B = resumo das rodadas de 2026-10-01; B-rodada = uma rodada"
+item,texto,,"Nome do sinal (A), da métrica (B) ou da rodada (B-rodada), esta no formato {superfície} {pergunta} {rodada}: p1, p2 e p3 são as perguntas transcritas no README; r1 e r2 são a primeira e a segunda rodada"
+item = nomes que voltaram na segunda rodada,métrica de B,,"Pares agência e pergunta presentes nas duas rodadas (valor) sobre os pares presentes em ao menos uma delas (base), só nas perguntas com duas rodadas válidas"
+item = agências citadas em N superfície(s),métrica de B,,Agências que apareceram em exatamente N das cinco superfícies
+item = recomendações com o site da própria agência entre as fontes,métrica de B,,"Conferência pelo nome da agência no domínio da fonte, nas rodadas com URL de fonte legível; o Gemini ficou fora"
+valor,inteiro,,"Contagem observada. Em A, agências que passam no sinal; em B-rodada, agências citadas na rodada (0 quando a rodada é n/d)"
+base,inteiro,vazio quando não se aplica,"Total usado como denominador. Na linha das agências que somam metade das menções, é o total de agências diferentes (41). Nas linhas de llms.txt é 19, embora o texto do estudo informe 18 conferidas"
+percentual,decimal (uma casa),vazio quando não se aplica,valor dividido por base vezes 100
+observacao,texto,,"Em A, o estado do site que assina o estudo na coleta, fora das 19; em B, detalhe da métrica; em B-rodada, as agências citadas por código na ordem registrada, separadas por ponto e vírgula, ou n/d com o motivo"
+observacao (ordem dos códigos em B-rodada),a confirmar,,NÃO CONFIRMADO: o protocolo publicado não declara se a ordem dos códigos na linha é a ordem de aparição na resposta da IA. Não usar como posição
+Agência NN,código em observacao,Agência 01 a Agência 41,"Identificador fixo em todas as rodadas. As primeiras posições da numeração seguem o total de menções; a chave dos códigos não é publicada"

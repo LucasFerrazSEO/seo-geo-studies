@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2 (2026-11-28)
+
+Zenodo DOI for the AI readiness of GEO agencies study (10.5281/zenodo.24639675), with the deposited README and the full variable dictionary. The study text now states that the llms.txt percentages use all 19 agencies as the base, with one site not checked; no figure changed. `verify_zenodo.py` lists local files that are not part of a Zenodo record.
+
 ## 1.2.1 (2026-11-28)
 
 Zenodo DOIs for two studies: what blocks service business websites (10.5281/zenodo.24638358) and Google reputation of local businesses (10.5281/zenodo.24638360). The data files match the Zenodo records.
