@@ -2,7 +2,7 @@
 
 # AI readiness of GEO agencies in Brazil
 
-**DOI:** Pending: no Zenodo record yet
+**DOI:** [10.5281/zenodo.24639675](https://zenodo.org/records/24639676)
 
 8 of 19 Brazilian GEO agencies kept a curated llms.txt with real company facts (September 2026). Agencies are coded, not named.
 
@@ -21,6 +21,7 @@
 - [versions/2026-09/prontidao-ia-agencias-geo-2026-09.csv](versions/2026-09/prontidao-ia-agencias-geo-2026-09.csv)
 - [versions/2026-09/prontidao-ia-agencias-geo-2026-09.json](versions/2026-09/prontidao-ia-agencias-geo-2026-09.json)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
+- [data/README.md](data/README.md): deposited README, in Brazilian Portuguese
 
 ## How to cite
 

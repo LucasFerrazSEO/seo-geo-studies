@@ -2,7 +2,7 @@
 
 # Preparación para IA de las agencias de GEO en Brasil
 
-**DOI:** Pendiente: todavía sin registro en Zenodo
+**DOI:** [10.5281/zenodo.24639675](https://zenodo.org/records/24639676)
 
 8 de 19 agencias brasileñas de GEO mantenían un llms.txt curado, con datos reales de la empresa (septiembre de 2026). Las agencias aparecen con código, sin nombre.
 
@@ -21,6 +21,7 @@
 - [versions/2026-09/prontidao-ia-agencias-geo-2026-09.csv](versions/2026-09/prontidao-ia-agencias-geo-2026-09.csv)
 - [versions/2026-09/prontidao-ia-agencias-geo-2026-09.json](versions/2026-09/prontidao-ia-agencias-geo-2026-09.json)
 - [data/dicionario.csv](data/dicionario.csv): diccionario de variables
+- [data/README.md](data/README.md): README depositado, en portugués de Brasil
 
 ## Cómo citar
 
