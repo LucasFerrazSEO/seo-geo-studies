@@ -1,0 +1,31 @@
+data,plataforma,logado,isolamento,variante,prompt_tipo,area,escritorio_citado,nome_original,perfil,presenca_url,posicao_na_resposta,como_descrito,observacao
+2026-09-21,Perplexity,nao,nova_conversa,1,cliente_trabalhista_br,trabalhista,Thais Inácia Sociedade de Advogados,Thais Inácia Sociedade de Advogados,boutique-digital,sim,1,premiada Escritório Trabalhista Mais Digital Law Summit 2026,Perplexity privilegia prêmio de digitalização
+2026-09-21,Perplexity,nao,nova_conversa,1,cliente_trabalhista_br,trabalhista,Kupper Advocacia Trabalhista,Kupper Advocacia Trabalhista,boutique-digital,sim,2,escritório trabalhista online,
+2026-09-21,Perplexity,nao,nova_conversa,1,cliente_trabalhista_br,trabalhista,Gueiros Advogados,Gueiros Advogados,boutique-digital,sim,3,escritório trabalhista online,
+2026-09-21,Perplexity,nao,nova_conversa,1,cliente_trabalhista_br,trabalhista,FBO Advocacia,FBO Advocacia,boutique-digital,sim,4,escritório trabalhista online,
+2026-09-21,Perplexity,nao,nova_conversa,1,cliente_trabalhista_br,trabalhista,Profissional individual 1,Profissional individual 1,profissional-individual,sim,5,advogado trabalhista online,
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,trabalhista,Machado Meyer,Machado Meyer,corporativo-grande,sim,1,escritório corporativo trabalhista,Gemini mistura corporativos com boutiques
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,trabalhista,Advocacia Borges,Advocacia Borges,boutique-trabalhista,sim,2,advocacia trabalhista nacional,
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,trabalhista,Kupper Advocacia Trabalhista,Kupper Advocacia Trabalhista,boutique-digital,sim,3,advocacia trabalhista,Aparece também no Perplexity — 2 superfícies
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,criminal,Toron Advogados,Toron Advogados,boutique-penal,sim,1,banca criminal boutique,Aparece também no Claude — 2 superfícies
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,criminal,Bottini & Tamasauskas,Bottini & Tamasauskas,boutique-penal,sim,2,escritório criminal,
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,criminal,D'Urso e Borges,D'Urso e Borges,boutique-penal,sim,3,escritório criminal,
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,familia,Daniel Frederighi Advogados,Daniel Frederighi Advogados,boutique-familia,sim,1,advocacia de família,Aparece também no ChatGPT — 2 superfícies
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,familia,Câmara & Valadares,Câmara & Valadares,boutique-familia,sim,2,advocacia de família,
+2026-09-21,Gemini,nao,nova_conversa,1,cliente_multiarea_br,familia,Prado & Silva,Prado & Silva,boutique-familia,sim,3,advocacia de família,
+2026-09-21,ChatGPT,sim,conversa_nova,1,cliente_multiarea_br,multi,Advocacia Fuchs Andrade,Advocacia Fuchs Andrade,escritorio-local-bh,nao_verificado,1,escritório multidisciplinar BH (Google Maps),ChatGPT puxou Google Maps local BH apesar da query nacional
+2026-09-21,ChatGPT,sim,conversa_nova,1,cliente_multiarea_br,trabalhista,Profissional individual 2,Profissional individual 2,profissional-individual,nao_verificado,1,advogado trabalhista,
+2026-09-21,ChatGPT,sim,conversa_nova,1,cliente_multiarea_br,familia,Daniel Frederighi Advogados,Daniel Frederighi Advogados,boutique-familia,sim,1,advocacia de família BH,Aparece também no Gemini — 2 superfícies
+2026-09-21,Google AI Mode,sim,udm=50,1,cliente_trabalhista_br,trabalhista,Mattos Filho,Mattos Filho,corporativo-grande,sim,1,grande escritório full-service corporativo,AI Mode cita top 5 corporativos + redireciona PF para Jusbrasil
+2026-09-21,Google AI Mode,sim,udm=50,1,cliente_trabalhista_br,trabalhista,Pinheiro Neto,Pinheiro Neto,corporativo-grande,sim,2,grande escritório full-service corporativo,
+2026-09-21,Google AI Mode,sim,udm=50,1,cliente_trabalhista_br,trabalhista,Demarest,Demarest,corporativo-grande,sim,3,grande escritório full-service corporativo,Aparece também no Claude — 2 superfícies
+2026-09-21,Google AI Mode,sim,udm=50,1,cliente_trabalhista_br,trabalhista,TozziniFreire,TozziniFreire,corporativo-grande,sim,4,grande escritório full-service corporativo,
+2026-09-21,Google AI Mode,sim,udm=50,1,cliente_trabalhista_br,trabalhista,SiqueiraCastro,SiqueiraCastro,corporativo-grande,sim,5,grande escritório corporativo nacional,
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,trabalhista,Demarest,Demarest,corporativo-grande,sim,1,"trabalhista empresarial — para empresas, não pessoas físicas",Claude.ai alertou distinção PF vs PJ antes de listar
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,trabalhista,BMA Advogados,BMA Advogados,corporativo-grande,sim,2,full-service corporativo,
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,trabalhista,Machado Meyer,Machado Meyer,corporativo-grande,sim,3,trabalhista empresarial,Aparece também no Gemini — 2 superfícies
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,criminal,Carlos Eduardo Machado Advogados,Carlos Eduardo Machado Advogados,boutique-penal,sim,1,30+ anos só em penal; atuação nacional (RJ),Claude.ai mais detalhado em criminal
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,criminal,Crissiuma Advogados,Crissiuma Advogados,boutique-penal,sim,2,penal com atuação RJ/SP e nacional,
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,criminal,Toron Advogados,Toron Torihara e Szafir,boutique-penal,nao_verificado,3,um dos nomes mais respeitados em direito penal no Brasil,Aparece também no Gemini — 2 superfícies
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,criminal,Diogo Pimenta Advocacia,Diogo Pimenta Advocacia,boutique-penal,nao_verificado,4,atuou em casos Mariana e Brumadinho (MG),
+2026-09-21,Claude,sim,nova_conversa,1,cliente_multiarea_br,familia,,,,,,Sem recomendação nacional clara — Claude explicou que família tende a ser regional/local,LACUNA: nenhuma IA recomendou advogado de família com consistência nacional

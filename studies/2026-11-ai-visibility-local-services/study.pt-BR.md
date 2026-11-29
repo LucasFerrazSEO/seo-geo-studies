@@ -6,20 +6,20 @@ Benchmark de visibilidade em IA para corretores de seguros e advocacia mostra qu
 
 ## Resumo
 
-O benchmark de visibilidade em IA da Lucas Ferraz SEO mostra quem ChatGPT, Gemini, Perplexity, Google AI Mode e Claude indicam a quem procura corretor de seguros ou escritório de advocacia no Brasil, e como estão os sites desses setores. Em corretores, 96% das 91 respostas válidas de 5 de outubro de 2026 nomearam uma corretora, mas só 21,4% dos sites mostram o registro SUSEP. Os dados são abertos, sem nomes, sob CC BY 4.0.
+O benchmark de visibilidade em IA da Lucas Ferraz SEO mostra quem ChatGPT, Gemini, Perplexity, Google AI Mode e Claude indicam a quem procura corretor de seguros ou escritório de advocacia no Brasil, e como estão os sites desses setores. Em corretores, 96% das 91 respostas válidas de 5 de outubro de 2026 nomearam uma corretora, mas só 21,4% dos sites mostram o registro SUSEP. Os dados agregados são abertos, sem nomes, sob CC BY 4.0.
 
 ## Principais pontos
 
 - No benchmark de visibilidade em IA de 5 de outubro de 2026, 96% das 91 respostas válidas das cinco IAs nomearam uma corretora de seguros, com média de 5,2 nomes por resposta;
 - Em 76% das respostas sobre corretoras, a IA mandou o cliente conferir o registro na SUSEP, mas só 21,4% dos sites de corretoras bem posicionados no Google mostram esse registro;
 - Entre corretoras da mesma busca, o registro SUSEP visível apareceu em 27% das citadas por duas ou mais IAs e em 11% das não citadas, um padrão descritivo sem força estatística;
-- No piloto de advocacia de 21 de setembro de 2026, as cinco IAs indicaram 25 escritórios diferentes em 29 indicações, e só 4 nomes apareceram em mais de uma IA;
+- No piloto de advocacia de 21 de setembro de 2026, as cinco IAs indicaram 24 escritórios diferentes em 29 indicações, e só 5 nomes apareceram em mais de uma IA;
 - Para corretora e escritório de advocacia, o registro profissional visível e o nome do responsável no site vêm antes de qualquer arquivo para robôs de IA, porque é esse dado que as próprias IAs mandam o cliente conferir;
 - O llms.txt e os dados estruturados são sinais de prontidão sem efeito comprovado em citação: 97% dos cerca de 38 mil llms.txt válidos não receberam nenhuma requisição em maio de 2026, segundo a Ahrefs.
 
 O benchmark de visibilidade em IA da Lucas Ferraz SEO mostra, por segmento, quem ChatGPT, Gemini, Perplexity, Google AI Mode (modo com IA da busca) e Claude indicam a quem pede um profissional, e como estão os sites do setor. Em corretores de seguros, **96% das 91 respostas válidas de 5 de outubro de 2026 nomearam uma corretora**.
 
-Painel **atualizado em 23 de novembro de 2026**, com a próxima atualização prevista para dezembro de 2026. Cada número é um retrato datado: a resposta de IA muda com o tempo e depende da pergunta, e o painel não garante que um negócio será indicado.
+Painel **atualizado em 23 de novembro de 2026** e corrigido em 28 de novembro, com a próxima atualização prevista para dezembro de 2026. Cada número é um retrato datado: a resposta de IA muda com o tempo e depende da pergunta, e o painel não garante que um negócio será indicado.
 
 ## Quem as IAs recomendam por segmento no Brasil?
 
@@ -93,11 +93,11 @@ No recorte mais limpo, o das corretoras que vieram da mesma busca no Google, **1
 - Arquivo llms.txt, em 31% contra 10%;
 - Responsável identificado por nome, no sentido contrário, em 7% das citadas contra 33% das não citadas.
 
-Com 10 corretoras no grupo não citado, uma a mais ou a menos muda o percentual em 10 pontos, e nenhuma diferença tem força estatística; uma corretora com todos esses sinais não apareceu em nenhuma IA. A leitura é descritiva, de outubro de 2026, e não isola avaliações no Google nem menções em outros sites, que entram nos critérios de [como a IA escolhe empresas para recomendar](https://lucasferrazseo.com/blog/presenca-digital/como-a-ia-escolhe-qual-empresa-recomendar/).
+O recorte de corretoras saiu da base de trabalho, que identifica cada corretora, e não está nos arquivos abertos. Com 10 corretoras no grupo não citado, uma a mais ou a menos muda o percentual em 10 pontos, e nenhuma diferença tem força estatística; uma corretora com todos esses sinais não apareceu em nenhuma IA. A leitura é descritiva, de outubro de 2026, e não isola avaliações no Google nem menções em outros sites, que entram nos critérios de [como a IA escolhe empresas para recomendar](https://lucasferrazseo.com/blog/presenca-digital/como-a-ia-escolhe-qual-empresa-recomendar/).
 
 ## O que as IAs respondem a quem procura escritório de advocacia?
 
-No piloto de 21 de setembro de 2026, as cinco IAs indicaram **25 escritórios diferentes em 29 indicações**, para perguntas nacionais sobre advogado trabalhista, criminal e de família, e só 4 nomes apareceram em mais de uma IA.
+No piloto de 21 de setembro de 2026, as cinco IAs indicaram **24 escritórios diferentes em 29 indicações**, para perguntas nacionais sobre advogado trabalhista, criminal e de família, e só 5 nomes apareceram em mais de uma IA.
 
 | Superfície | Escritórios indicados | Perfil que predominou |
 | --- | --- | --- |
@@ -124,7 +124,9 @@ Fazemos cada pergunta em conversa nova e sem o nome de nenhuma empresa, porque a
 
 ### Baixar os dados abertos do painel
 
-Os dados agregados estão na [planilha CSV do painel de 23 de novembro de 2026](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-23.csv) e no [arquivo JSON com as mesmas linhas](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-23.json), com denominador e data de coleta em cada linha, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0).
+Os dados agregados estão na [planilha CSV do painel de 28 de novembro de 2026](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.csv) e no [arquivo JSON com as mesmas linhas](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.json), com denominador e data de coleta em cada linha, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0). O recorte entre corretoras citadas e não citadas e o teste com nomes inventados não estão nesses arquivos.
+
+**Correção de 28 de novembro de 2026:** no piloto de advocacia, dois nomes eram o mesmo escritório. O total foi de 25 para 24 escritórios, e os presentes em mais de uma IA, de 4 para 5. As 29 indicações, a contagem por superfície e os dados de corretores não mudaram.
 
 ### Limites da medição
 
@@ -156,7 +158,7 @@ Para colocar a empresa no ChatGPT, não existe cadastro que garanta a indicaçã
 
 ### A IA pode inventar o nome de uma empresa?
 
-Sim, a IA pode inventar o nome de uma empresa. No teste de controle de outubro de 2026, com cinco nomes reais e cinco inventados de corretoras, o Gemini descreveu um nome inventado em 2 de 8 execuções válidas. ChatGPT, Claude, Google AI Mode e Perplexity responderam que não conheciam os nomes inventados nas 10 execuções de cada um.
+Sim, a IA pode inventar o nome de uma empresa. No teste de controle de outubro de 2026, que não está nos arquivos abertos, com cinco nomes reais e cinco inventados de corretoras, o Gemini descreveu um nome inventado em 2 de 8 execuções válidas. ChatGPT, Claude, Google AI Mode e Perplexity responderam que não conheciam os nomes inventados nas 10 execuções de cada um.
 
 ### O arquivo llms.txt faz a IA recomendar o negócio?
 

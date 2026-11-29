@@ -9,19 +9,21 @@ Prontidão técnica e recomendações das IAs para corretores de seguros e escri
 | | |
 |---|---|
 | Página do estudo | https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/ |
-| Versão do dataset | 2026-11-23 |
+| Versão do dataset | 2026-11-28 |
 | Licença | CC BY 4.0 |
+
+**Correção (2026-11-28):** no piloto de advocacia, dois nomes são o mesmo escritório. Os nomes passaram de 25 para 24, e os presentes em duas ou mais superfícies, de 4 para 5. As demais linhas mantêm os valores. O recorte entre corretoras citadas e não citadas e o teste com nomes inventados não estão nos arquivos abertos.
 
 ## Arquivos
 
 - [study.pt-BR.md](study.pt-BR.md): texto completo
 - [protocol.pt-BR.md](protocol.pt-BR.md): método e protocolo
-- [data/benchmark-de-visibilidade-em-ia-2026-11-23.csv](data/benchmark-de-visibilidade-em-ia-2026-11-23.csv)
-- [data/benchmark-de-visibilidade-em-ia-2026-11-23.json](data/benchmark-de-visibilidade-em-ia-2026-11-23.json)
+- [data/benchmark-de-visibilidade-em-ia-2026-11-28.csv](data/benchmark-de-visibilidade-em-ia-2026-11-28.csv)
+- [data/benchmark-de-visibilidade-em-ia-2026-11-28.json](data/benchmark-de-visibilidade-em-ia-2026-11-28.json)
 - [data/dicionario.csv](data/dicionario.csv): dicionário de variáveis
 
 ## Como citar
 
-Ferraz, L. (2026). *Benchmark de visibilidade em IA para serviços locais* (v2026-11-23). Lucas Ferraz SEO. https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/
+Ferraz, L. (2026). *Benchmark de visibilidade em IA para serviços locais* (v2026-11-28). Lucas Ferraz SEO. https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/
 
 [Todos os estudos](../../README.pt-BR.md)

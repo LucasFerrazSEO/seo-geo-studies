@@ -4,24 +4,26 @@
 
 **DOI:** Pending: no Zenodo record yet
 
-Five AI surfaces cited 25 law firms on September 21, 2026; 4 appeared in more than one surface and none in three. A citation is not an endorsement by the author.
+Five AI surfaces cited 24 law firms on September 21, 2026; 5 appeared in more than one surface and none in three. A citation is not an endorsement by the author.
 
 | | |
 |---|---|
 | Study page | https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/ |
-| Dataset version | 2026-09-21 |
+| Dataset version | 2026-11-28 |
 | License | CC BY 4.0 |
+
+**Correction (2026-11-28):** two names in the first edition, one cited by Gemini and one by Claude, are the same firm. The total went from 25 to 24 firms, and those in two surfaces from 4 to 5. The 29 citations did not change; the firm name as cited is kept in `nome_original` and `nomes_originais`. The two individual professionals appear as codes. Three surfaces ran on logged-in accounts, and Perplexity and Google AI Mode got a labor-only question.
 
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)
 - [protocol.pt-BR.md](protocol.pt-BR.md): method and protocol
-- [data/benchmark-advogados-parte-b-agregado-2026-09-21.csv](data/benchmark-advogados-parte-b-agregado-2026-09-21.csv)
-- [data/benchmark-advogados-parte-b-rodadas-2026-09-21.csv](data/benchmark-advogados-parte-b-rodadas-2026-09-21.csv)
+- [data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv)
+- [data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
 
 ## How to cite
 
-Ferraz, L. (2026). *Escritórios de advocacia recomendados pela IA no Brasil* (v2026-09-21). Lucas Ferraz SEO. https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/
+Ferraz, L. (2026). *Escritórios de advocacia recomendados pela IA no Brasil* (v2026-11-28). Lucas Ferraz SEO. https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/
 
 [All studies](../../README.md)

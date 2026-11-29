@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3 (2026-11-28)
+
+Count correction in the law firms study: two cited names are the same firm. Firms went from 25 to 24, firms in two surfaces from 4 to 5; the 29 citations did not change. The AI visibility panel was regenerated; only the law firm rows of part B changed. The two individual professionals are coded in the law firms data. The method text now states the logged-in surfaces and the two question types, and the panel text states what is outside the open files. The files of the first editions were replaced.
+
 ## 1.2.2 (2026-11-28)
 
 Zenodo DOI for the AI readiness of GEO agencies study (10.5281/zenodo.24639675), with the deposited README and the full variable dictionary. The study text now states that the llms.txt percentages use all 19 agencies as the base, with one site not checked; no figure changed. `verify_zenodo.py` lists local files that are not part of a Zenodo record.

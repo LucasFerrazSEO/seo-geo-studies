@@ -1,6 +1,6 @@
 {
  "titulo": "Empresas recomendadas pela IA por segmento no Brasil (painel, dados abertos)",
- "versao": "2026-11-23",
+ "versao": "2026-11-28",
  "licenca": "CC BY 4.0",
  "atribuicao": "Lucas Ferraz SEO (lucasferrazseo.com)",
  "metodo": "Parte A: prontidão técnica dos sites do segmento (amostra orgânica, sinais públicos, leitura sem JavaScript, n/d fora do denominador). Parte B: quem a IA nomeia quando um cliente pede indicação (rodadas datadas em ChatGPT, Gemini, Perplexity, Google AI Mode e Claude). Cruzamento A x B só descritivo, nunca causa. Nenhum negócio é nomeado.",
@@ -19,6 +19,9 @@
   }
  ],
  "guard_rail": "Retrato datado; a resposta de IA muda no tempo; não é promessa de recomendação.",
+ "correcoes": [
+  "2026-11-28: na Parte B de advocacia, dois nomes eram o mesmo escritório e passaram a contar como um. Nomes: de 25 para 24. Nomes em duas ou mais superfícies: de 4 para 5. perfil:boutique-penal: de 7 para 6. A contagem por superfície e as demais linhas não mudam, salvo n_total e denominador (de 25 para 24)."
+ ],
  "linhas": [
   {
    "segmento": "corretores-de-seguros",
@@ -2013,7 +2016,7 @@
    "valor": "5",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2028,7 +2031,7 @@
    "valor": "9",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2043,7 +2046,7 @@
    "valor": "3",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2058,7 +2061,7 @@
    "valor": "5",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2073,7 +2076,7 @@
    "valor": "7",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2085,10 +2088,10 @@
    "protocolo": "piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)",
    "superficie": "Todas",
    "metrica": "nomes_unicos",
-   "valor": "25",
+   "valor": "24",
    "unidade": "contagem",
    "denominador": "",
-   "n_total": "25"
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2100,10 +2103,10 @@
    "protocolo": "piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)",
    "superficie": "Todas",
    "metrica": "nomes_em_2_ou_mais_superficies",
-   "valor": "4",
+   "valor": "5",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2117,8 +2120,8 @@
    "metrica": "perfil:boutique-digital",
    "valor": "4",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2132,8 +2135,8 @@
    "metrica": "perfil:boutique-familia",
    "valor": "3",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2145,10 +2148,10 @@
    "protocolo": "piloto: 1 execução por superfície, pergunta nacional (trabalhista, criminal e família)",
    "superficie": "Todas",
    "metrica": "perfil:boutique-penal",
-   "valor": "7",
+   "valor": "6",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2162,8 +2165,8 @@
    "metrica": "perfil:boutique-trabalhista",
    "valor": "1",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2177,8 +2180,8 @@
    "metrica": "perfil:corporativo-grande",
    "valor": "7",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2192,8 +2195,8 @@
    "metrica": "perfil:escritorio-local-bh",
    "valor": "1",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   },
   {
    "segmento": "escritorios-de-advocacia",
@@ -2207,8 +2210,8 @@
    "metrica": "perfil:profissional-individual",
    "valor": "2",
    "unidade": "contagem",
-   "denominador": "25",
-   "n_total": "25"
+   "denominador": "24",
+   "n_total": "24"
   }
  ]
 }
