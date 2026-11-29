@@ -124,7 +124,7 @@ Fazemos cada pergunta em conversa nova e sem o nome de nenhuma empresa, porque a
 
 ### Baixar os dados abertos do painel
 
-Os dados agregados estão na [planilha CSV do painel de 28 de novembro de 2026](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.csv) e no [arquivo JSON com as mesmas linhas](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.json), com denominador e data de coleta em cada linha, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0). O recorte entre corretoras citadas e não citadas e o teste com nomes inventados não estão nesses arquivos.
+Os dados agregados estão na [planilha CSV do painel de 28 de novembro de 2026](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.csv) e no [arquivo JSON com as mesmas linhas](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-de-visibilidade-em-ia-2026-11-28.json), com denominador e data de coleta em cada linha, sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0). A planilha tem [registro próprio no Zenodo](https://zenodo.org/records/24641102), com o Digital Object Identifier (DOI) 10.5281/zenodo.24641102, o identificador estável para citá-la. O recorte entre corretoras citadas e não citadas e o teste com nomes inventados não estão nesses arquivos.
 
 **Correção de 28 de novembro de 2026:** no piloto de advocacia, dois nomes eram o mesmo escritório. O total foi de 25 para 24 escritórios, e os presentes em mais de uma IA, de 4 para 5. As 29 indicações, a contagem por superfície e os dados de corretores não mudaram.
 
@@ -166,7 +166,7 @@ Não há evidência de que o llms.txt faça a IA recomendar um negócio. Entre a
 
 ### Posso usar esses dados para fins acadêmicos ou de pesquisa?
 
-Sim, os dados podem ser usados em pesquisa, aula, reportagem ou relatório, inclusive com fins comerciais, pela licença CC BY 4.0. A condição é citar a agência como autora, com a data da coleta de cada segmento e o link para o painel.
+Sim, os dados podem ser usados em pesquisa, aula, reportagem ou relatório, inclusive com fins comerciais, pela licença CC BY 4.0. A condição é citar a agência como autora, com a data da coleta de cada segmento e o link para o painel. A forma sugerida é Ferraz, L. (2026), Benchmark de visibilidade em IA por segmento no Brasil, versão 2026-11-28, DOI 10.5281/zenodo.24641102.
 
 ## Registro e reputação decidem a indicação pela IA
 

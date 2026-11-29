@@ -2,7 +2,7 @@
 
 # Benchmark de visibilidad en IA para servicios locales
 
-**DOI:** Pendiente: todavía sin registro en Zenodo
+**DOI:** [10.5281/zenodo.24641101](https://zenodo.org/records/24641102)
 
 Preparación técnica y recomendaciones de las IA para corredores de seguros y despachos de abogados en Brasil. Ningún negocio es nombrado; el cruce de las partes es descriptivo, nunca causal.
 
@@ -21,6 +21,7 @@ Preparación técnica y recomendaciones de las IA para corredores de seguros y d
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.csv](data/benchmark-de-visibilidade-em-ia-2026-11-28.csv)
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.json](data/benchmark-de-visibilidade-em-ia-2026-11-28.json)
 - [data/dicionario.csv](data/dicionario.csv): diccionario de variables
+- [data/README.md](data/README.md): README depositado, en portugués de Brasil
 
 ## Cómo citar
 

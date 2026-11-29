@@ -2,7 +2,7 @@
 
 # Law firms recommended by AI in Brazil
 
-**DOI:** Pending: no Zenodo record yet
+**DOI:** [10.5281/zenodo.24641011](https://zenodo.org/records/24641012)
 
 Five AI surfaces cited 24 law firms on September 21, 2026; 5 appeared in more than one surface and none in three. A citation is not an endorsement by the author.
 
@@ -21,6 +21,7 @@ Five AI surfaces cited 24 law firms on September 21, 2026; 5 appeared in more th
 - [data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv)
 - [data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv)
 - [data/dicionario.csv](data/dicionario.csv): variable dictionary
+- [data/README.md](data/README.md): deposited README, in Brazilian Portuguese
 
 ## How to cite
 

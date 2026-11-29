@@ -2,7 +2,7 @@
 
 # Benchmark de visibilidade em IA para serviços locais
 
-**DOI:** Pendente: ainda sem registro no Zenodo
+**DOI:** [10.5281/zenodo.24641101](https://zenodo.org/records/24641102)
 
 Prontidão técnica e recomendações das IAs para corretores de seguros e escritórios de advocacia no Brasil. Nenhum negócio é nomeado; o cruzamento das partes é descritivo, nunca causa.
 
@@ -21,6 +21,7 @@ Prontidão técnica e recomendações das IAs para corretores de seguros e escri
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.csv](data/benchmark-de-visibilidade-em-ia-2026-11-28.csv)
 - [data/benchmark-de-visibilidade-em-ia-2026-11-28.json](data/benchmark-de-visibilidade-em-ia-2026-11-28.json)
 - [data/dicionario.csv](data/dicionario.csv): dicionário de variáveis
+- [data/README.md](data/README.md): README depositado
 
 ## Como citar
 

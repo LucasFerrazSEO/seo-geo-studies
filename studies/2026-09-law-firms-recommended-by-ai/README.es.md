@@ -2,7 +2,7 @@
 
 # Despachos de abogados recomendados por la IA en Brasil
 
-**DOI:** Pendiente: todavía sin registro en Zenodo
+**DOI:** [10.5281/zenodo.24641011](https://zenodo.org/records/24641012)
 
 Cinco superficies de IA citaron 24 despachos el 21 de septiembre de 2026; 5 aparecieron en más de una y ninguno llegó a tres. Una cita no es una recomendación del autor.
 
@@ -21,6 +21,7 @@ Cinco superficies de IA citaron 24 despachos el 21 de septiembre de 2026; 5 apar
 - [data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv)
 - [data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv](data/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv)
 - [data/dicionario.csv](data/dicionario.csv): diccionario de variables
+- [data/README.md](data/README.md): README depositado, en portugués de Brasil
 
 ## Cómo citar
 

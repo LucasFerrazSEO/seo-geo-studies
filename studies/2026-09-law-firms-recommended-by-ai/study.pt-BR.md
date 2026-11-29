@@ -50,6 +50,8 @@ Os dados completos estão disponíveis para download:
 - [Rodadas brutas em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv): 30 registros com o que cada plataforma respondeu
 - [Agregado por escritório em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv): 24 escritórios com presença por superfície
 
+Os dois arquivos em CSV têm [registro próprio no Zenodo](https://zenodo.org/records/24641012), com o Digital Object Identifier (DOI) 10.5281/zenodo.24641012, o identificador estável para citá-los.
+
 **Correção de 28 de novembro de 2026:** dois nomes da área criminal, um citado pelo Gemini e outro pelo Claude, são o mesmo escritório e passaram a contar como um. O total foi de 25 para 24 escritórios, e os presentes em duas superfícies, de quatro para cinco. As 29 citações e a contagem por superfície não mudaram. Os arquivos trazem por código os dois profissionais individuais citados, e o método passou a informar as três superfícies em conta logada e os dois tipos de pergunta.
 
 > Rodei perguntas de cliente nas cinco superfícies de IA em 21 de setembro de 2026 e nenhum escritório do país apareceu em mais de duas delas: a recomendação jurídica por IA ainda não tem dono, e esse espaço será de quem publicar primeiro no formato que a máquina lê.
@@ -182,7 +184,7 @@ Sim. Nesta medição, o ChatGPT retornou resultados do Google Maps de Belo Horiz
 
 ### Posso usar esses dados para fins acadêmicos ou de pesquisa?
 
-Sim. O dataset em JSON e os dois arquivos em CSV estão disponíveis publicamente com licença [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Ao usar, cite a fonte: “Lucas Ferraz SEO, Benchmark de Citação em IA, Setor Jurídico, setembro de 2026”. Os dados descrevem uma medição pontual e não representam ranking permanente dos escritórios.
+Sim. O dataset em JSON e os dois arquivos em CSV estão disponíveis publicamente com licença [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Ao usar, cite a fonte: “Lucas Ferraz SEO, Benchmark de Citação em IA, Setor Jurídico, setembro de 2026, DOI 10.5281/zenodo.24641012”. Os dados descrevem uma medição pontual e não representam ranking permanente dos escritórios.
 
 ## O espaço de visibilidade jurídica nas IAs ainda está se formando
 

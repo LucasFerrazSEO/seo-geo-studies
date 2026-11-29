@@ -36,6 +36,7 @@ references:
         given-names: Lucas
     year: 2026
     url: "https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/"
+    doi: 10.5281/zenodo.24641011
   - type: dataset
     title: "Quando o AI Mode monta tabela na resposta"
     authors:
@@ -59,6 +60,7 @@ references:
         given-names: Lucas
     year: 2026
     url: "https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/"
+    doi: 10.5281/zenodo.24641101
   - type: dataset
     title: "Fontes que as IAs citam"
     authors:

@@ -1,14 +1,51 @@
-variavel,descricao
-"segmento","segmento medido"
-"parte","A = prontidão técnica dos sites; B = respostas das IAs"
-"grupo","conjunto medido na linha"
-"superficie","superfície de IA; vazio na parte A"
-"metrica","o que foi medido"
-"valor","resultado"
-"unidade","unidade do resultado"
-"sim","casos positivos"
-"denominador","casos válidos, sem os n/d"
-"n_d_fora","casos n/d, fora do denominador"
-"n_total","total de casos"
-"data_coleta","data da coleta"
-"protocolo","protocolo da rodada, quando se aplica"
+tipo_de_entrada,nome,valores,descricao
+coluna,segmento,corretores-de-seguros; escritorios-de-advocacia,Segmento medido
+coluna,parte,A; B,A = sinais lidos nos sites; B = respostas das IAs
+coluna,grupo,amostra-organica; citadas; respostas; nomes,"amostra-organica = sites das primeiras posições da busca; citadas = sites dos nomes citados pelas IAs (só advocacia); respostas = execuções nas IAs (só corretores); nomes = nomes citados no piloto (só advocacia)"
+coluna,superficie,ChatGPT; Gemini; Perplexity; Google AI Mode; Claude; Todas; vazio,Superfície de IA. Vazio na parte A
+coluna,metrica,,"O que foi medido. Cada métrica tem entrada própria abaixo"
+coluna,valor,,"Resultado, na unidade da coluna unidade"
+coluna,unidade,percentual; contagem,"Unidade do valor. media_nomes_por_resposta_valida vem marcada como contagem, mas é uma média"
+coluna,sim,inteiro ou vazio,Casos positivos. Preenchida só na parte A
+coluna,denominador,inteiro ou vazio,"Parte A: sites com leitura válida do sinal. Parte B, respostas: execuções válidas. Parte B, nomes: total de nomes, ou vazio"
+coluna,n_d_fora,inteiro ou vazio,"Casos fora do denominador: leitura parcial (parte A) ou recusa técnica (parte B, respostas)"
+coluna,n_total,inteiro,"Parte A: sites do grupo. Parte B, respostas: execuções. Parte B, nomes: nomes diferentes (24)"
+coluna,data_coleta,data (AAAA-MM-DD),Data da coleta da linha
+coluna,protocolo,texto ou vazio,Desenho da rodada. Só na parte B
+metrica parte A,llms.txt presente,,/llms.txt com resposta 200 em texto
+metrica parte A,llms.txt curado (fatos reais da empresa),,"llms.txt com fatos do próprio negócio, fora os gerados por construtor ou plugin"
+metrica parte A,robots.txt libera robos de IA por nome,,"Grupo User-agent de robô de IA, como GPTBot ou ClaudeBot, sem Disallow: /. A lista de robôs de advocacia é maior que a de corretores"
+metrica parte A,robots.txt bloqueia robos de IA (contra-sinal),,"Robô de IA com Disallow: /, ou User-agent: * com Disallow: /. Não exclui o sinal de liberação"
+metrica parte A,JSON-LD no HTML inicial,,JSON-LD na página de origem sem executar JavaScript
+metrica parte A,schema de negocio (InsuranceAgency/LocalBusiness/Organization),só corretores,"Um desses tipos no JSON-LD; a regra de leitura também aceita FinancialService e ProfessionalService"
+metrica parte A,schema de negocio (segmento/LocalBusiness/Organization/ProfessionalService),só advocacia,"Tipo LegalService, Attorney, LocalBusiness, Organization ou ProfessionalService"
+metrica parte A,schema InsuranceAgency,só corretores,Tipo InsuranceAgency no JSON-LD
+metrica parte A,schema LegalService/Attorney,só advocacia,Um desses tipos no JSON-LD
+metrica parte A,schema FAQPage,,Tipo FAQPage no JSON-LD
+metrica parte A,schema Person,,Tipo Person no JSON-LD
+metrica parte A,conteudo no HTML inicial (SSR),,"Texto visível no HTML antes do JavaScript; em advocacia, mínimo de 500 caracteres"
+metrica parte A,registro SUSEP visivel (numero ou mencao explicita),só corretores,Número de registro ou afirmação explícita de registro na SUSEP no texto visível
+metrica parte A,numero de registro SUSEP visivel,só corretores,Número do registro no texto visível
+metrica parte A,registro OAB visivel (OAB/UF ou OAB seguido de numero),só advocacia,"Sigla com UF ligada ao escritório ou a um advogado, ou seguida de número"
+metrica parte A,numero OAB visivel,só advocacia,Número da inscrição junto da sigla
+metrica parte A,responsavel identificado por nome,,"Nome de sócio, fundador, CEO ou responsável no texto visível. O dado publicado é só a contagem"
+metrica parte A,endereco visivel,,Logradouro com número ou CEP no texto visível
+metrica parte A,telefone visivel,,Telefone no texto visível ou em link tel
+metrica parte A,endereco e telefone visiveis,,Os dois sinais juntos
+metrica parte B respostas,execucoes_total,,Execuções feitas
+metrica parte B respostas,execucoes_validas,,Execuções sem recusa técnica
+metrica parte B respostas,nd_recusa,,Execuções com recusa técnica
+metrica parte B respostas,pct_nomeia_corretora,,"% das válidas com corretora nomeada como opção, inclusive digital e corporativa"
+metrica parte B respostas,pct_nomeia_corretora_local,,% das válidas com corretora local nomeada
+metrica parte B respostas,pct_nomeia_seguradora_no_lugar,,% das válidas que indicaram seguradora no lugar de corretora
+metrica parte B respostas,pct_cita_comparador_ou_corretora_digital,,% das válidas que citaram comparador ou corretora digital
+metrica parte B respostas,pct_manda_conferir_susep,,% das válidas que mandaram conferir o registro na SUSEP
+metrica parte B respostas,pct_cita_avaliacoes_reclameaqui,,% das válidas que citaram avaliações de clientes ou o Reclame Aqui
+metrica parte B respostas,media_nomes_por_resposta_valida,,Média de nomes por resposta válida
+metrica parte B respostas,nomes_unicos,,Corretoras diferentes nomeadas
+metrica parte B respostas,nomes_nao_localizados,,"Nomes sem perfil no Google, site ou presença na busca em 2026-10-05. A consulta de corretores da SUSEP não foi usada"
+metrica parte B respostas,denominador_nomes,,Nomes conferidos na métrica anterior
+metrica parte B respostas,pct_respostas_com_fonte_url,,% das válidas com fonte ou link
+metrica parte B nomes,nomes_unicos,,"Nomes citados no piloto, por superfície ou no total, contados como no estudo de advocacia"
+metrica parte B nomes,nomes_em_2_ou_mais_superficies,,"Nomes citados por duas ou mais superfícies, contados como no estudo de advocacia"
+metrica parte B nomes,perfil:{valor},boutique-digital; boutique-familia; boutique-penal; boutique-trabalhista; corporativo-grande; escritorio-local-bh; profissional-individual,"Nomes por perfil atribuído na codificação. NÃO CONFIRMADO: critério de cada valor, sem livro de códigos publicado"
