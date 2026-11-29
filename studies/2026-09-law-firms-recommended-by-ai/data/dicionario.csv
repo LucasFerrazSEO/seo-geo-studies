@@ -1,5 +1,6 @@
 variavel,descricao
-"escritorio / escritorio_citado","escritório citado pela IA"
+"escritorio / escritorio_citado","escritório citado pela IA; profissional individual aparece por código"
+"nome_original / nomes_originais","nome como a IA citou, antes da correção de 2026-11-28; profissional individual aparece por código"
 "n_superficies","número de superfícies de IA que citaram o escritório"
 "superficies","superfícies, separadas por |"
 "areas / area","área do direito"

@@ -2,13 +2,13 @@ cff-version: 1.2.0
 message: "Cite the individual study. If it has a DOI, use the DOI."
 title: "Escritórios de advocacia recomendados pela IA no Brasil"
 type: dataset
-abstract: "Five AI surfaces cited 25 law firms on September 21, 2026; 4 appeared in more than one surface and none in three. A citation is not an endorsement by the author."
+abstract: "Five AI surfaces cited 24 law firms on September 21, 2026; 5 appeared in more than one surface and none in three. A citation is not an endorsement by the author."
 authors:
   - family-names: Ferraz
     given-names: Lucas
     orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
-version: "2026-09-21"
+version: "2026-11-28"
 license: CC-BY-4.0
 url: "https://lucasferrazseo.com/blog/benchmark/benchmark-de-escritorios-de-advocacia-recomendados-pela-ia/"
 repository-code: "https://github.com/LucasFerrazSEO/seo-geo-studies"

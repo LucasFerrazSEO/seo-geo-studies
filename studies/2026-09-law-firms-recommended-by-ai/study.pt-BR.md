@@ -6,18 +6,18 @@ Escritórios de advocacia recomendados pela IA no Brasil: quem ChatGPT, Gemini, 
 
 ## Resumo
 
-Em 21 de setembro de 2026, cinco IAs foram consultadas com a mesma pergunta que um cliente faria ao buscar advogado no Brasil. O benchmark registra quais escritórios o ChatGPT, Gemini, Perplexity, Google AI Mode e Claude.ai recomendaram para trabalhista, criminal e família, com datasets em formato aberto para download.
+Em 21 de setembro de 2026, cinco IAs foram consultadas com perguntas que um cliente faria ao buscar advogado no Brasil. O benchmark registra quais escritórios o ChatGPT, Gemini, Perplexity, Google AI Mode e Claude.ai recomendaram para trabalhista, criminal e família, com datasets em formato aberto para download.
 
 ## Principais pontos
 
-- Dos 25 escritórios identificados nas cinco superfícies, apenas quatro apareceram em duas ou mais plataformas de forma consistente;
+- Dos 24 escritórios identificados nas cinco superfícies, apenas cinco apareceram em duas ou mais plataformas de forma consistente;
 - Nenhuma IA recomendou escritório específico para o trabalhador pessoa física que quer entrar com ação trabalhista; o espaço foi preenchido por plataformas como Jusbrasil;
-- Direito de família foi a única área em que nenhuma plataforma conseguiu recomendar escritórios com presença nacional consolidada;
+- Direito de família foi a única área em que nenhuma das três plataformas perguntadas sobre ela (Gemini, ChatGPT e Claude.ai) conseguiu recomendar escritórios com presença nacional consolidada;
 - O ChatGPT retornou resultados do Google Maps de Belo Horizonte para uma query explicitamente nacional, confirmando que a localização do dispositivo influencia as recomendações;
 - O Google AI Mode privilegiou os cinco maiores escritórios full service do Brasil, todos presentes em rankings Chambers e Análise Advocacia;
 - Escritório sem sinal externo verificável (prêmio, imprensa, diretório estruturado), sem conteúdo por área de atuação e sem Google Perfil da Empresa atualizado simplesmente não existe na resposta das IAs.
 
-Os escritórios de advocacia recomendados pela IA no Brasil mudam conforme a plataforma: em 21 de setembro de 2026, ChatGPT, Gemini, Perplexity, Google AI Mode (a resposta por IA da busca do Google) e Claude.ai receberam a mesma pergunta de um cliente sobre quais escritórios indicam para trabalhista, criminal e família. **Este benchmark registra quem apareceu, em quantas superfícies e os três padrões que separam os citados dos ausentes.**
+Os escritórios de advocacia recomendados pela IA no Brasil mudam conforme a plataforma: em 21 de setembro de 2026, ChatGPT, Gemini, Perplexity, Google AI Mode (a resposta por IA da busca do Google) e Claude.ai receberam a pergunta de um cliente sobre quais escritórios indicam para trabalhista, criminal e família, restrita à área trabalhista no Perplexity e no AI Mode. **Este benchmark registra quem apareceu, em quantas superfícies e os três padrões que separam os citados dos ausentes.**
 
 A pesquisa nasceu de uma pergunta direta: antes de contratar um advogado, o cliente pesquisa no Google, mas cada vez mais também pergunta a uma IA. O que o ChatGPT responde quando um cliente digita “preciso de um advogado trabalhista no Brasil”? E o Gemini? E o Google AI Mode? Os resultados revelam padrões, lacunas e o que separa quem é citado de quem não aparece.
 
@@ -29,7 +29,7 @@ Os dados estão disponíveis em formato aberto para outros pesquisadores. O mét
 
 ## Como o benchmark foi feito?
 
-A medição foi realizada em uma única sessão, em 21 de setembro de 2026, sem histórico de conversa, sem conta jurídica e sem sinais de personalização. Cada plataforma recebeu a mesma pergunta central sobre escritórios recomendados para trabalhista, criminal ou de família no Brasil, com variações de query para capturar também resultados da busca orgânica no Google e no Perplexity.
+A medição foi realizada em uma única sessão, em 21 de setembro de 2026, sem histórico de conversa e sem conta jurídica. Perplexity e Gemini rodaram sem login; ChatGPT, Google AI Mode e Claude.ai, em conta logada, o que pode personalizar a resposta. Gemini, ChatGPT e Claude.ai receberam a pergunta sobre escritórios recomendados para trabalhista, criminal ou de família no Brasil, e Perplexity e Google AI Mode, uma pergunta só trabalhista, com variações de query para capturar também resultados da busca orgânica no Google e no Perplexity.
 
 O escopo foi nacional. A única exceção foi o Google SERP, onde cinco variações de busca serviram de controle para comparar o que o algoritmo orgânico e a IA retornam para a mesma intenção. Entre elas havia queries locais de BH e queries amplas de Brasil.
 
@@ -46,9 +46,11 @@ O escopo foi nacional. A única exceção foi o Google SERP, onde cinco variaç�
 
 Os dados completos estão disponíveis para download:
 
-- [Dataset completo em JSON](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-citacoes-2026-09-21.json): todas as citações por superfície, área e perfil de escritório
-- [Rodadas brutas em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-rodadas-2026-09-21.csv): 30 registros com o que cada plataforma respondeu
-- [Agregado por escritório em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-agregado-2026-09-21.csv): 25 escritórios com presença por superfície
+- [Dataset completo em JSON](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-citacoes-2026-09-21-ed2026-11-28.json): todas as citações por superfície, área e perfil de escritório
+- [Rodadas brutas em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv): 30 registros com o que cada plataforma respondeu
+- [Agregado por escritório em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv): 24 escritórios com presença por superfície
+
+**Correção de 28 de novembro de 2026:** dois nomes da área criminal, um citado pelo Gemini e outro pelo Claude, são o mesmo escritório e passaram a contar como um. O total foi de 25 para 24 escritórios, e os presentes em duas superfícies, de quatro para cinco. As 29 citações e a contagem por superfície não mudaram. Os arquivos trazem por código os dois profissionais individuais citados, e o método passou a informar as três superfícies em conta logada e os dois tipos de pergunta.
 
 > Rodei a mesma pergunta de cliente nas cinco superfícies de IA em 21 de setembro de 2026 e nenhum escritório do país apareceu em mais de duas delas: a recomendação jurídica por IA ainda não tem dono, e esse espaço será de quem publicar primeiro no formato que a máquina lê.
 >
@@ -81,7 +83,7 @@ O Claude.ai foi o mais cuidadoso conceitualmente: **alertou antes dos nomes que 
 
 ## A tabela de presença cruzada
 
-Dos 25 escritórios identificados nas cinco superfícies, apenas quatro apareceram em duas ou mais plataformas de forma consistente. **A sobreposição baixa entre as IAs revela que a paisagem de visibilidade jurídica ainda está fragmentada**: nenhum escritório domina o espaço de citação nas IAs da forma que uma plataforma como o Jusbrasil domina o espaço orgânico.
+Dos 24 escritórios identificados nas cinco superfícies, apenas cinco apareceram em duas ou mais plataformas de forma consistente. **A sobreposição baixa entre as IAs revela que a paisagem de visibilidade jurídica ainda está fragmentada**: nenhum escritório domina o espaço de citação nas IAs da forma que uma plataforma como o Jusbrasil domina o espaço orgânico.
 
 | Escritório | Área | Perplexity | Gemini | ChatGPT | AI Mode | Claude | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +92,7 @@ Dos 25 escritórios identificados nas cinco superfícies, apenas quatro aparecer
 | Demarest | Trabalhista (PJ) | · | · | · | ✓ | ✓ | **2** |
 | Toron Advogados | Criminal | · | ✓ | · | · | ✓ | **2** |
 | Daniel Frederighi Advogados | Família | · | ✓ | ✓ | · | · | **2** |
-| Demais escritórios (20) | Várias | 1 superfície cada | **1** |  |  |  |  |
+| Demais escritórios (19) | Várias | 1 superfície cada | **1** |  |  |  |  |
 
 *Nota de interpretação: presença em mais superfícies não significa que o escritório é “melhor”, significa que ele tem mais sinais legíveis para os modelos (site otimizado, imprensa, prêmios, perfil verificável). O dado descreve visibilidade, não qualidade jurídica. Correlação e causa são tratadas na seção seguinte.*
 
@@ -104,11 +106,11 @@ Nenhuma das cinco IAs recomendou um escritório específico para o trabalhador p
 
 ### Família sem recomendação em nenhuma superfície
 
-Direito de família foi a única área em que nenhuma plataforma conseguiu recomendar escritórios com presença nacional consolidada. O Claude.ai explicitou o motivo: direito de família tem natureza regional, as regras variam por estado e a prática é essencialmente presencial. **A causa da lacuna está na estrutura da própria área**. O escritório de família que primeiro construir presença digital legível por IA (site otimizado, conteúdo answer-first, schema correto) não terá concorrente nesse espaço.
+Direito de família foi a única área em que nenhuma das três plataformas perguntadas sobre ela (Gemini, ChatGPT e Claude.ai) conseguiu recomendar escritórios com presença nacional consolidada. O Claude.ai explicitou o motivo: direito de família tem natureza regional, as regras variam por estado e a prática é essencialmente presencial. **A causa da lacuna está na estrutura da própria área**. O escritório de família que primeiro construir presença digital legível por IA (site otimizado, conteúdo answer-first, schema correto) não terá concorrente nesse espaço.
 
 ### Criminal tem presença consolidada ainda que concentrada
 
-Direito criminal foi a área mais madura em termos de citação por IA: dois escritórios apareceram em mais de uma superfície, com URLs verificáveis. O perfil dos citados é consistente: boutiques criminais com nome de sócio fundador visível, site otimizado, presença em imprensa jurídica especializada. **A concentração nesse grupo pequeno mostra que o espaço foi “preenchido” por poucos escritórios com estratégia digital definida**, mas há espaço para outros que construírem o mesmo nível de sinal.
+Direito criminal teve seis escritórios citados por IA, e um deles apareceu em duas superfícies, Gemini e Claude. O perfil dos citados é consistente: boutiques criminais com nome de sócio fundador visível, site otimizado, presença em imprensa jurídica especializada. **A concentração nesse grupo pequeno mostra que o espaço foi “preenchido” por poucos escritórios com estratégia digital definida**, mas há espaço para outros que construírem o mesmo nível de sinal.
 
 ## O que diferencia quem é citado de quem não aparece?
 
@@ -172,7 +174,7 @@ Não, e a diferença é expressiva. No Google orgânico (busca tradicional), o J
 
 ### Direito de família não aparece nas IAs?
 
-Nenhuma das cinco plataformas recomendou escritórios de família com presença nacional consolidada. O Claude.ai explicou o motivo: o direito de família é regional por natureza, com variação por estado e prática presencial. **O quadro é o retrato de 2026** e pode mudar. O primeiro escritório de família que construir presença digital legível para IA não terá concorrente nesse espaço por ora.
+Nenhuma das três plataformas perguntadas sobre família (Gemini, ChatGPT e Claude.ai) recomendou escritórios de família com presença nacional consolidada. O Claude.ai explicou o motivo: o direito de família é regional por natureza, com variação por estado e prática presencial. **O quadro é o retrato de 2026** e pode mudar. O primeiro escritório de família que construir presença digital legível para IA não terá concorrente nesse espaço por ora.
 
 ### O ChatGPT usa minha localização mesmo quando pergunto sobre advogado em todo o Brasil?
 
@@ -184,7 +186,7 @@ Sim. O dataset em JSON e os dois arquivos em CSV estão disponíveis publicament
 
 ## O espaço de visibilidade jurídica nas IAs ainda está se formando
 
-Em setembro de 2026, dos 25 escritórios identificados nas cinco superfícies, apenas quatro apareceram em mais de uma. **A concentração ainda é baixa e o padrão ainda está se formando**, o que representa uma janela de entrada para o escritório que agir agora.
+Em setembro de 2026, dos 24 escritórios identificados nas cinco superfícies, apenas cinco apareceram em mais de uma. **A concentração ainda é baixa e o padrão ainda está se formando**, o que representa uma janela de entrada para o escritório que agir agora.
 
 Um escritório de advocacia trabalhista de médio porte, em São Paulo, que publica conteúdo específico para trabalhador pessoa física, com linguagem answer-first, schema de serviço correto, Google Perfil da Empresa atualizado e menção em pelo menos um diretório jurídico estruturado, hoje não tem concorrente nesse espaço de citação por IA. O AI Mode manda o cliente para o Jusbrasil porque não encontrou esse escritório. O Perplexity recomenda o que tem prêmio de digitalização porque não encontrou outra referência verificável. Isso muda quando o escritório constrói os sinais que as IAs leem.
 

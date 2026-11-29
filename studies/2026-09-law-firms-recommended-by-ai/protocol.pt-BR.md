@@ -2,7 +2,7 @@
 
 ## Como o benchmark foi feito?
 
-A medição foi realizada em uma única sessão, em 21 de setembro de 2026, sem histórico de conversa, sem conta jurídica e sem sinais de personalização. Cada plataforma recebeu a mesma pergunta central sobre escritórios recomendados para trabalhista, criminal ou de família no Brasil, com variações de query para capturar também resultados da busca orgânica no Google e no Perplexity.
+A medição foi realizada em uma única sessão, em 21 de setembro de 2026, sem histórico de conversa e sem conta jurídica. Perplexity e Gemini rodaram sem login; ChatGPT, Google AI Mode e Claude.ai, em conta logada, o que pode personalizar a resposta. Gemini, ChatGPT e Claude.ai receberam a pergunta sobre escritórios recomendados para trabalhista, criminal ou de família no Brasil, e Perplexity e Google AI Mode, uma pergunta só trabalhista, com variações de query para capturar também resultados da busca orgânica no Google e no Perplexity.
 
 O escopo foi nacional. A única exceção foi o Google SERP, onde cinco variações de busca serviram de controle para comparar o que o algoritmo orgânico e a IA retornam para a mesma intenção. Entre elas havia queries locais de BH e queries amplas de Brasil.
 
@@ -19,9 +19,11 @@ O escopo foi nacional. A única exceção foi o Google SERP, onde cinco variaç�
 
 Os dados completos estão disponíveis para download:
 
-- [Dataset completo em JSON](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-citacoes-2026-09-21.json): todas as citações por superfície, área e perfil de escritório
-- [Rodadas brutas em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-rodadas-2026-09-21.csv): 30 registros com o que cada plataforma respondeu
-- [Agregado por escritório em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/09/benchmark-advogados-parte-b-agregado-2026-09-21.csv): 25 escritórios com presença por superfície
+- [Dataset completo em JSON](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-citacoes-2026-09-21-ed2026-11-28.json): todas as citações por superfície, área e perfil de escritório
+- [Rodadas brutas em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-rodadas-2026-09-21-ed2026-11-28.csv): 30 registros com o que cada plataforma respondeu
+- [Agregado por escritório em CSV](https://lucasferrazseo.com/wp-content/uploads/2026/11/benchmark-advogados-parte-b-agregado-2026-09-21-ed2026-11-28.csv): 24 escritórios com presença por superfície
+
+**Correção de 28 de novembro de 2026:** dois nomes da área criminal, um citado pelo Gemini e outro pelo Claude, são o mesmo escritório e passaram a contar como um. O total foi de 25 para 24 escritórios, e os presentes em duas superfícies, de quatro para cinco. As 29 citações e a contagem por superfície não mudaram. Os arquivos trazem por código os dois profissionais individuais citados, e o método passou a informar as três superfícies em conta logada e os dois tipos de pergunta.
 
 > Rodei a mesma pergunta de cliente nas cinco superfícies de IA em 21 de setembro de 2026 e nenhum escritório do país apareceu em mais de duas delas: a recomendação jurídica por IA ainda não tem dono, e esse espaço será de quem publicar primeiro no formato que a máquina lê.
 >
