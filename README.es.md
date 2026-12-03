@@ -21,7 +21,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Limitaciones | Las muestras no son un censo, las respuestas de IA cambian con el tiempo y ningún estudio afirma causalidad |
 | Licencia | Texto y datos CC BY 4.0, scripts MIT |
 | Versión | v1.2.5 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | El DOI de cada estudio (Zenodo), o `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido

@@ -21,7 +21,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Limitations | Samples are not a census, AI answers change over time and no study claims cause |
 | License | Text and data CC BY 4.0, scripts MIT |
 | Version | v1.2.5 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | How to cite | The DOI of each individual study (Zenodo), or `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
