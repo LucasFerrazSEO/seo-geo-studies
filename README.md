@@ -8,8 +8,25 @@ SEO and GEO studies published by Lucas Ferraz: full text, CSV data, variable dic
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Open collection of SEO and GEO studies with data |
+| Who it is for | SEO and GEO professionals, researchers, journalists and data analysts studying AI search in Brazil |
+| Problem it solves | Open, citable data with protocols and DOIs on how search and AI systems cite and recommend businesses in Brazil |
+| What it includes | 8 studies, full text, UTF-8 CSV data, variable dictionaries, protocols, Zenodo DOIs, checksums and a verification script |
+| Content language | Brazilian Portuguese (full texts), study READMEs in English, Portuguese and Spanish |
+| Related surfaces | Google AI Mode, Google Search, AI assistants |
+| Limitations | Samples are not a census, AI answers change over time and no study claims cause |
+| License | Text and data CC BY 4.0, scripts MIT |
+| Version | v1.2.5 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | The DOI of each individual study (Zenodo), or `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Studies](#studies)
 - [How to cite](#how-to-cite)
 - [Data format](#data-format)

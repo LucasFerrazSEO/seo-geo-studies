@@ -8,8 +8,25 @@ Estudos de SEO e GEO publicados por Lucas Ferraz: texto completo, dados em CSV, 
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Coleção aberta de estudos de SEO e GEO com dados |
+| Para quem é | Profissionais de SEO e GEO, pesquisadores, jornalistas e analistas de dados que estudam a busca com IA no Brasil |
+| Problema que resolve | Dados abertos e citáveis, com protocolo e DOI, sobre como a busca e os sistemas de IA citam e recomendam empresas no Brasil |
+| O que inclui | 8 estudos, texto completo, dados em CSV UTF-8, dicionários de variáveis, protocolos, DOIs no Zenodo, checksums e um script de verificação |
+| Idioma do conteúdo | Português do Brasil (textos completos), READMEs dos estudos em inglês, português e espanhol |
+| Superfícies relacionadas | Google AI Mode, Busca do Google, assistentes de IA |
+| Limitações | As amostras não são censo, as respostas de IA mudam com o tempo e nenhum estudo afirma causa |
+| Licença | Texto e dados CC BY 4.0, scripts MIT |
+| Versão | v1.2.5 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | O DOI de cada estudo (Zenodo), ou `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Estudos](#estudos)
 - [Como citar](#como-citar)
 - [Formato dos dados](#formato-dos-dados)
