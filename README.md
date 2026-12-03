@@ -6,6 +6,8 @@
 
 SEO and GEO studies published by Lucas Ferraz: full text, CSV data, variable dictionaries, protocols and a link to the Zenodo DOI when there is one.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Studies](#studies)
