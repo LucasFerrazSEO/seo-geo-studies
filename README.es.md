@@ -6,6 +6,8 @@
 
 Estudios de SEO y GEO publicados por Lucas Ferraz: texto completo, datos en CSV, diccionarios de variables, protocolos y enlace al DOI en Zenodo cuando existe.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Estudios](#estudios)
