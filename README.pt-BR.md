@@ -6,7 +6,7 @@
 
 Estudos de SEO e GEO publicados por Lucas Ferraz: texto completo, dados em CSV, dicionários de variáveis, protocolos e link para o DOI no Zenodo quando existe.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -21,7 +21,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Limitações | As amostras não são censo, as respostas de IA mudam com o tempo e nenhum estudo afirma causa |
 | Licença | Texto e dados CC BY 4.0, scripts MIT |
 | Versão | v1.2.5 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | O DOI de cada estudo (Zenodo), ou `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -69,11 +69,7 @@ Cada estudo declara os próprios limites. As amostras não são censo, as respos
 
 ## Saiba mais
 
-- [Estudos](https://lucasferraz.com/estudos/)
-- [Benchmarks](https://lucasferrazseo.com/blog/benchmark/)
-- [Método Rodada de Citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/)
 - [Protocolo de medição com versão](https://lucasferraz.com/blog/protocolo-de-medicao-com-versao/)
-- [Schema Dataset e dados abertos](https://lucasferraz.com/blog/schema-dataset-e-dados-abertos/)
 
 ## Repositórios relacionados
 
