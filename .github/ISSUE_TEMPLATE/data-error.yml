@@ -1,0 +1,22 @@
+name: Error in a study
+description: A number, a file or a sentence that looks wrong / Um erro em um estudo
+labels: [bug]
+body:
+  - type: input
+    id: study
+    attributes:
+      label: Study and file
+      placeholder: studies/2026-12-sources-same-question/data/grupos.csv
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+      description: Include the row or the sentence. English, Portuguese and Spanish are fine.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source or calculation that shows the correct value

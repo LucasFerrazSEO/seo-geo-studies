@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-label="Mesma pergunta, fontes diferentes. Respostas que citam cada tipo de fonte. Mesmas 426 perguntas, API, Brasil, out. a dez. de 2026" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#191919">Mesma pergunta, fontes diferentes</text>
+<text x="24" y="56" font-size="13" fill="#666666">Respostas que citam cada tipo de fonte. Mesmas 426 perguntas, API, Brasil, out. a dez. de 2026</text>
+<rect x="24" y="74" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="42" y="85" font-size="13" fill="#191919">ChatGPT</text>
+<rect x="124" y="74" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="142" y="85" font-size="13" fill="#191919">Gemini</text>
+<rect x="224" y="74" width="12" height="12" rx="2" fill="#00b894"/>
+<text x="242" y="85" font-size="13" fill="#191919">Perplexity</text>
+<text x="208" y="143" font-size="14" text-anchor="end" fill="#191919">Governo</text>
+<path d="M220 112h450.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-450.5z" fill="#257de0"/>
+<text x="681.5" y="124" font-size="12" fill="#191919">43,7%</text>
+<path d="M220 130h112.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-112.5z" fill="#f47230"/>
+<text x="343.5" y="142" font-size="12" fill="#191919">11,2%</text>
+<path d="M220 148h316.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-316.3z" fill="#00b894"/>
+<text x="547.3" y="160" font-size="12" fill="#191919">30,8%</text>
+<text x="208" y="219" font-size="14" text-anchor="end" fill="#191919">Diretório e marketplace</text>
+<path d="M220 188h317.4a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-317.4z" fill="#257de0"/>
+<text x="548.4" y="200" font-size="12" fill="#191919">30,9%</text>
+<path d="M220 206h407.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-407.8z" fill="#f47230"/>
+<text x="638.8" y="218" font-size="12" fill="#191919">39,6%</text>
+<path d="M220 224h249.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-249.8z" fill="#00b894"/>
+<text x="480.8" y="236" font-size="12" fill="#191919">24,4%</text>
+<text x="208" y="295" font-size="14" text-anchor="end" fill="#191919">Imprensa</text>
+<path d="M220 264h44.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-44.9z" fill="#257de0"/>
+<text x="275.9" y="276" font-size="12" fill="#191919">4,7%</text>
+<path d="M220 282h257.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-257.0z" fill="#f47230"/>
+<text x="488.0" y="294" font-size="12" fill="#191919">25,1%</text>
+<path d="M220 300h79.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-79.2z" fill="#00b894"/>
+<text x="310.2" y="312" font-size="12" fill="#191919">8,0%</text>
+<text x="208" y="371" font-size="14" text-anchor="end" fill="#191919">Vídeo</text>
+<path d="M220 340h1.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-1.2z" fill="#257de0"/>
+<text x="232.2" y="352" font-size="12" fill="#191919">0,5%</text>
+<path d="M220 358h117.7a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-117.7z" fill="#f47230"/>
+<text x="348.7" y="370" font-size="12" fill="#191919">11,7%</text>
+<rect x="220" y="376" width="1.0" height="16" fill="#00b894"/>
+<text x="227.0" y="388" font-size="12" fill="#191919">0,0%</text>
+<path d="M220 106V404" stroke="#c2c2c2"/>
+<text x="24" y="432" font-size="11" fill="#666666">Quatro de 11 tipos de fonte. Uma resposta pode citar vários. Lucas Ferraz, doi.org/10.5281/zenodo.25692629</text>
+</svg>

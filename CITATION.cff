@@ -8,11 +8,19 @@ authors:
     given-names: Lucas
     orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
-version: "1.0.0"
+version: "1.3.0"
 license: CC-BY-4.0
 url: "https://lucasferraz.com/estudos/"
 repository-code: "https://github.com/LucasFerrazSEO/seo-geo-studies"
 references:
+  - type: dataset
+    title: "Fontes citadas por ChatGPT, Gemini e Perplexity na mesma pergunta"
+    authors:
+      - family-names: Ferraz
+        given-names: Lucas
+    year: 2026
+    url: "https://zenodo.org/records/25692630"
+    doi: 10.5281/zenodo.25692629
   - type: dataset
     title: "Como sistemas de IA citam sites de pequenas empresas brasileiras: um estudo de quatro casos"
     authors:

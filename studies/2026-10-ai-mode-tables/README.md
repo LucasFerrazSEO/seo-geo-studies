@@ -12,6 +12,12 @@ Google AI Mode built at least one table for 56 of 106 measured pages (52.8%), al
 | Dataset version | 1.0 |
 | License | CC BY 4.0 |
 
+## Key findings
+
+- Service and segment pages had a table in 45 of 75 cases (60.0%). Articles, glossary and tools had one in 10 of 29 (34.5%);
+- when the answer carried a price in Brazilian reais, the table appeared in 19 of 24 cases (79.2%). Without a price, in 37 of 82 (45.1%);
+- AI Overviews for the same searches had a table in 2 of the 30 cases with a recorded format.
+
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)

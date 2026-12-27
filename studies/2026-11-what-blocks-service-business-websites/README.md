@@ -12,6 +12,13 @@
 | Dataset version | 1.0 |
 | License | CC BY 4.0 |
 
+## Key findings
+
+- Missing or weak authorship appeared in 76 of 142 websites (53.5%);
+- company details, contacts and external channels that did not match appeared in 63 (44.4%), and generic content with no evidence of its own in 58 (40.8%);
+- indexing problems were the least frequent category, with 47 websites (33.1%);
+- the sample comes from one agency's clients and does not measure the effect of each problem on rankings or leads.
+
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)

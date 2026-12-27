@@ -1,0 +1,7 @@
+ia,tipo_pergunta,projetos,site_de_empresa,governo,entidade_conselho,diretorio_marketplace,imprensa,video,rede_social_forum,academia_pesquisa,lista_ranking_terceiro,documentacao_oficial,wikipedia
+chatgpt,pede_nome,4,72.2,27.8,18.1,42.0,9.9,1.3,4.9,0.1,0.5,6.8,0.0
+chatgpt,informacional,4,42.0,57.8,9.1,25.7,8.1,1.3,1.2,1.1,0.2,3.0,0.0
+gemini,pede_nome,3,81.5,14.3,6.1,59.6,38.8,11.8,19.7,1.3,12.7,0.2,1.0
+gemini,informacional,3,93.5,40.7,13.5,48.8,46.0,37.0,15.9,4.4,1.6,4.1,0.8
+perplexity,pede_nome,4,62.1,26.8,29.8,45.9,13.1,0.0,17.0,0.0,5.5,0.4,0.0
+perplexity,informacional,4,29.1,67.0,6.6,28.2,11.8,0.0,2.7,0.8,1.6,0.9,0.1

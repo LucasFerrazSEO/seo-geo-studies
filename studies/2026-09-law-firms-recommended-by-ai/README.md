@@ -14,6 +14,13 @@ Five AI surfaces cited 24 law firms on September 21, 2026; 5 appeared in more th
 
 **Correction (2026-11-28):** two names in the first edition, one cited by Gemini and one by Claude, are the same firm. The total went from 25 to 24 firms, and those in two surfaces from 4 to 5. The 29 citations did not change; the firm name as cited is kept in `nome_original` and `nomes_originais`. The two individual professionals appear as codes. Three surfaces ran on logged-in accounts, and Perplexity and Google AI Mode got a labor-only question.
 
+## Key findings
+
+- Of the 24 firms identified, 5 appeared in two or more surfaces;
+- no AI recommended a specific firm to an individual worker who wants to file a labor claim;
+- for a national question, ChatGPT returned Google Maps results from Belo Horizonte, where the device was;
+- this was a single round on one day, so it is a snapshot and not a ranking.
+
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)

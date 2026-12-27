@@ -12,6 +12,12 @@
 | Dataset version | 2026-10-v3 |
 | License | CC BY 4.0 |
 
+## Key findings
+
+- 11 of the 19 agencies had an llms.txt file, 7 did not and one could not be checked;
+- 9 allowed the ChatGPT and Perplexity bots by name in robots.txt, and one agency that sells GEO blocked AI bots on its own site;
+- 28 answers from five AI tools, on October 1, 2026, named 41 agencies, and only three appeared in all five tools.
+
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)

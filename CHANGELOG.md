@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 (2026-12-27)
+
+New study: sources cited by ChatGPT, Gemini and Perplexity for the same question (10.5281/zenodo.25692629), with aggregated data and method. The full text is not in this repository yet.
+
+The study table now shows the main finding of each study, with the most recent first, and the README opens with a chart drawn from the data by `scripts/build_charts.py`. Each study README in English has a key findings section. `scripts/check_repo.py` and a GitHub Actions workflow check checksums, links and charts on every push, and the Zenodo comparison runs once a month. `verify_zenodo.py` retries when Zenodo is slow. The version in `CITATION.cff`, which had stayed at 1.0.0, now follows this changelog. No data file of an earlier study changed.
+
 ## 1.2.5 (2026-11-29)
 
 Zenodo DOIs for two studies: law firms recommended by AI (10.5281/zenodo.24641011) and AI visibility benchmark for local services (10.5281/zenodo.24641101), with the deposited READMEs and dictionaries. The FAQ entry about studies without a DOI was replaced, since every study now has one. No figure or CSV data file changed.

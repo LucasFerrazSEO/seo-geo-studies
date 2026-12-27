@@ -12,6 +12,14 @@ Median of 125 reviews across 480 Google Business Profiles of services in four Br
 | Dataset version | 1.0 |
 | License | CC BY 4.0 |
 
+## Key findings
+
+- Owners replied to 39.1% of the 1,183 most recent reviews of 120 profiles. 41.7% of the profiles replied to none;
+- the median time to reply was 17.1 days per profile;
+- 25.8% of the profiles had gone more than 90 days without a review;
+- the median rating was 4.9, and 93.3% of the 480 profiles had 4.5 or more;
+- the sample is the first screen of Google Maps in four state capitals, on one day.
+
 ## Files
 
 - [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)

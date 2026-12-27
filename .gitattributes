@@ -1,2 +1,3 @@
 studies/*/data/* -text
+assets/*.svg text eol=lf
 studies/*/versions/** -text

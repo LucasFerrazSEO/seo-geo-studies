@@ -12,6 +12,13 @@ In the four sites, informational pages took 74% to 94% of Google AI impressions,
 | Dataset version | 3.1 |
 | License | CC BY 4.0 |
 
+## Key findings
+
+- Google AI features mostly surfaced informational pages: 74% to 94% of AI impressions, depending on the site;
+- in the sampled citations from Copilot and Bing partners, commercial and comparison intent added up to 69% in two of the four cases and 48% in a third. The fourth had too small a sample;
+- AI exposure rose from August 10 to 13, 2026, on Bing for the four sites and on Google for three of them;
+- there is no control group, and the author optimized the four sites, so the study describes and does not prove cause.
+
 ## Files
 
 Companies are described only by segment, ICP, services or products and region served. Names, domains, URLs and query texts are not published. The collection tables are coded A to D.

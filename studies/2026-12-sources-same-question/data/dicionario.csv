@@ -1,0 +1,19 @@
+arquivo,coluna,descricao
+mesmas-perguntas.csv,tipo_fonte,tipo da fonte citada (lista de tipos no README)
+mesmas-perguntas.csv,"chatgpt, gemini, perplexity","presença média do tipo, em %, nas 426 perguntas que as três IAs responderam com fonte; seis conjuntos com o mesmo peso"
+grupos.csv,grupo,"grupo amplo de mercado; cada linha junta dois projetos ou mais"
+grupos.csv,ia,"IA medida pela API: chatgpt, gemini ou perplexity"
+grupos.csv,projetos,quantos conjuntos de perguntas entram na linha (mínimo 2)
+grupos.csv,perguntas,quantas perguntas respondidas com fonte entram na linha
+grupos.csv,{tipo_fonte},"presença média do tipo, em %; cada conjunto com o mesmo peso dentro do grupo"
+sobreposicao.csv,comparacao,"par de IAs, as três juntas, ou a mesma IA em outra rodada"
+sobreposicao.csv,perguntas,perguntas que entram na comparação
+sobreposicao.csv,conjuntos,"conjuntos de perguntas, com o mesmo peso"
+sobreposicao.csv,dominios_em_comum,"domínios repetidos divididos pelos domínios distintos das listas, em %"
+sobreposicao.csv,"ic95_inferior, ic95_superior","limites do intervalo de 95% de dominios_em_comum, 1.000 reamostragens das perguntas"
+sobreposicao.csv,lista_menor,"domínios repetidos divididos pelo tamanho da lista mais curta, em %"
+sobreposicao.csv,ao_menos_um,"comparações com ao menos um domínio em comum, em %"
+tipo-de-pergunta.csv,ia,IA medida pela API
+tipo-de-pergunta.csv,tipo_pergunta,"pede_nome (a pergunta pede empresa, profissional, loja ou lugar) ou informacional"
+tipo-de-pergunta.csv,projetos,"conjuntos com 10 perguntas ou mais de cada tipo; variam entre as IAs"
+tipo-de-pergunta.csv,{tipo_fonte},"presença média do tipo, em %; cada conjunto com o mesmo peso"

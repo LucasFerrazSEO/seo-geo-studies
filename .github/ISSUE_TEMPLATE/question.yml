@@ -1,0 +1,11 @@
+name: Question or reuse
+description: A question about method or data, or a work that uses a study / Dúvida ou uso dos dados
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question, or a link to the work that uses the data
+      description: English, Portuguese and Spanish are fine. Do not include personal data.
+    validations:
+      required: true
