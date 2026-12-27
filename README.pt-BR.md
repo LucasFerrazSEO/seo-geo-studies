@@ -73,6 +73,7 @@ Cada estudo declara os próprios limites. As amostras não são censo, as respos
 
 ## Repositórios relacionados
 
+- [ai-recommendation-benchmark-brazil](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil): a mesma medição em um formato único, por segmento e data, sem nomes de empresas
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol)
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger)
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report)

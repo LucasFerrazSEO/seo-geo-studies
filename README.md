@@ -75,6 +75,7 @@ This page is written in Brazilian Portuguese.
 
 ## Related repositories
 
+- [ai-recommendation-benchmark-brazil](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil): the same measurement in one format, by market and date, without company names
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol)
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger)
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report)

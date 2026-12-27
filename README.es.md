@@ -75,6 +75,7 @@ Esta página está en portugués de Brasil.
 
 ## Repositorios relacionados
 
+- [ai-recommendation-benchmark-brazil](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil): la misma medición en un formato único, por segmento y fecha, sin nombres de empresas
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol)
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger)
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report)
