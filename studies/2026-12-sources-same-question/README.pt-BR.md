@@ -2,7 +2,7 @@
 
 # Fontes citadas por ChatGPT, Gemini e Perplexity na mesma pergunta
 
-**DOI:** [10.5281/zenodo.25692629](https://zenodo.org/records/25692630)
+**DOI:** [10.5281/zenodo.25692629](https://zenodo.org/records/25693725)
 
 Nas mesmas 426 perguntas de mercado no Brasil, sites de governo apareceram em 43,7% das respostas do ChatGPT, 30,8% das do Perplexity e 11,2% das do Gemini (outubro a dezembro de 2026, API).
 
@@ -10,7 +10,8 @@ Nas mesmas 426 perguntas de mercado no Brasil, sites de governo apareceram em 43
 
 | | |
 |---|---|
-| Registro no Zenodo | https://zenodo.org/records/25692630 |
+| Página do estudo | https://lucasferraz.com/estudos/fontes-citadas-por-chatgpt-gemini-e-perplexity/ |
+| Registro no Zenodo | https://zenodo.org/records/25693725 |
 | Versão do dataset | 1.0 |
 | Licença | CC BY 4.0 |
 
@@ -24,6 +25,8 @@ Nas mesmas 426 perguntas de mercado no Brasil, sites de governo apareceram em 43
 
 ## Arquivos
 
+- [study.pt-BR.md](study.pt-BR.md): texto completo
+- [PDF](https://zenodo.org/records/25693725/files/fontes-citadas-por-chatgpt-gemini-e-perplexity.pdf?download=1): o mesmo artigo, no Zenodo
 - [data/README.md](data/README.md): método, tipos de fonte e limitações
 - [data/mesmas-perguntas.csv](data/mesmas-perguntas.csv): tipos de fonte nas mesmas perguntas, por IA
 - [data/grupos.csv](data/grupos.csv): tipos de fonte por grupo amplo de mercado e IA

@@ -19,7 +19,7 @@ Del estudio más reciente: [Fuentes citadas por ChatGPT, Gemini y Perplexity ant
 | Qué es | Colección abierta de estudios de SEO y GEO con datos |
 | Para quién es | Profesionales de SEO y GEO, investigadores, periodistas y analistas de datos que estudian la búsqueda con IA en Brasil |
 | Problema que resuelve | Datos abiertos y citables, con protocolo y DOI, sobre cómo la búsqueda y los sistemas de IA citan y recomiendan empresas en Brasil |
-| Qué incluye | 9 estudios, texto completo de 8 de ellos, datos en CSV UTF-8, diccionarios de variables, protocolos, DOI en Zenodo, checksums y scripts de verificación |
+| Qué incluye | 9 estudios, texto completo de cada uno, datos en CSV UTF-8, diccionarios de variables, protocolos, DOI en Zenodo, checksums y scripts de verificación |
 | Idioma del contenido | Portugués de Brasil (textos completos), README de los estudios en inglés, portugués y español |
 | Superficies relacionadas | Google AI Mode, Búsqueda de Google, asistentes de IA |
 | Limitaciones | Las muestras no son un censo, las respuestas de IA cambian con el tiempo y ningún estudio afirma causalidad |
@@ -46,7 +46,7 @@ Del estudio más reciente: [Fuentes citadas por ChatGPT, Gemini y Perplexity ant
 
 | Estudio | Hallazgo principal | Fecha | DOI | Enlaces |
 |---|---|---|---|---|
-| [Fuentes citadas por ChatGPT, Gemini y Perplexity ante la misma pregunta](studies/2026-12-sources-same-question/README.es.md) | Los sitios de gobierno aparecieron en el 43,7% de las respuestas de ChatGPT y el 11,2% de las de Gemini a las mismas preguntas | 2026-12 | [10.5281/zenodo.25692629](https://zenodo.org/records/25692630) | [datos](studies/2026-12-sources-same-question/data) |
+| [Fuentes citadas por ChatGPT, Gemini y Perplexity ante la misma pregunta](studies/2026-12-sources-same-question/README.es.md) | Los sitios de gobierno aparecieron en el 43,7% de las respuestas de ChatGPT y el 11,2% de las de Gemini a las mismas preguntas | 2026-12 | [10.5281/zenodo.25692629](https://zenodo.org/records/25693725) | [página](https://lucasferraz.com/estudos/fontes-citadas-por-chatgpt-gemini-e-perplexity/), [datos](studies/2026-12-sources-same-question/data) |
 | [Reputación en Google de negocios locales](studies/2026-11-local-business-google-reputation/README.es.md) | Los dueños respondieron al 39,1% de 1.183 reseñas recientes | 2026-11 | [10.5281/zenodo.24638360](https://zenodo.org/records/24638361) | [página](https://lucasferrazseo.com/blog/benchmark/reputacao-no-google-de-negocios-locais/), [datos](studies/2026-11-local-business-google-reputation/data) |
 | [Fuentes que citan las IA](studies/2026-11-sources-ai-cites/README.es.md) | El sitio de empresa apareció en el 87,7% de 8.261 respuestas con fuente | 2026-11 | [10.5281/zenodo.24620181](https://zenodo.org/records/24620182) | [página](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/), [datos](studies/2026-11-sources-ai-cites/data) |
 | [Benchmark de visibilidad en IA para servicios locales](studies/2026-11-ai-visibility-local-services/README.es.md) | El 96% de 91 respuestas válidas nombró una correduría de seguros, con 5,2 nombres por respuesta | 2026-11 | [10.5281/zenodo.24641101](https://zenodo.org/records/24641102) | [página](https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/), [datos](studies/2026-11-ai-visibility-local-services/data) |

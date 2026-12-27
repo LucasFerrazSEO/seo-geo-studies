@@ -2,7 +2,7 @@
 
 # Sources cited by ChatGPT, Gemini and Perplexity for the same question
 
-**DOI:** [10.5281/zenodo.25692629](https://zenodo.org/records/25692630)
+**DOI:** [10.5281/zenodo.25692629](https://zenodo.org/records/25693725)
 
 For the same 426 market questions in Brazil, government sites appeared in 43.7% of ChatGPT answers, 30.8% of Perplexity answers and 11.2% of Gemini answers (October to December 2026, API).
 
@@ -10,7 +10,8 @@ For the same 426 market questions in Brazil, government sites appeared in 43.7% 
 
 | | |
 |---|---|
-| Zenodo record | https://zenodo.org/records/25692630 |
+| Study page | https://lucasferraz.com/estudos/fontes-citadas-por-chatgpt-gemini-e-perplexity/ |
+| Zenodo record | https://zenodo.org/records/25693725 |
 | Dataset version | 1.0 |
 | License | CC BY 4.0 |
 
@@ -24,6 +25,8 @@ For the same 426 market questions in Brazil, government sites appeared in 43.7% 
 
 ## Files
 
+- [study.pt-BR.md](study.pt-BR.md): full text, in Brazilian Portuguese (original language)
+- [PDF](https://zenodo.org/records/25693725/files/fontes-citadas-por-chatgpt-gemini-e-perplexity.pdf?download=1): the same article, on Zenodo
 - [data/README.md](data/README.md): method, source types and limitations, in Brazilian Portuguese
 - [data/mesmas-perguntas.csv](data/mesmas-perguntas.csv): source types for the same questions, by assistant
 - [data/grupos.csv](data/grupos.csv): source types by broad market group and assistant

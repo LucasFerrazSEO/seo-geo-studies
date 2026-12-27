@@ -19,7 +19,7 @@ From the most recent study: [Sources cited by ChatGPT, Gemini and Perplexity for
 | What it is | Open collection of SEO and GEO studies with data |
 | Who it is for | SEO and GEO professionals, researchers, journalists and data analysts studying AI search in Brazil |
 | Problem it solves | Open, citable data with protocols and DOIs on how search and AI systems cite and recommend businesses in Brazil |
-| What it includes | 9 studies, full text of 8 of them, UTF-8 CSV data, variable dictionaries, protocols, Zenodo DOIs, checksums and verification scripts |
+| What it includes | 9 studies, full text of each, UTF-8 CSV data, variable dictionaries, protocols, Zenodo DOIs, checksums and verification scripts |
 | Content language | Brazilian Portuguese (full texts), study READMEs in English, Portuguese and Spanish |
 | Related surfaces | Google AI Mode, Google Search, AI assistants |
 | Limitations | Samples are not a census, AI answers change over time and no study claims cause |
@@ -46,7 +46,7 @@ From the most recent study: [Sources cited by ChatGPT, Gemini and Perplexity for
 
 | Study | Main finding | Date | DOI | Links |
 |---|---|---|---|---|
-| [Sources cited by ChatGPT, Gemini and Perplexity for the same question](studies/2026-12-sources-same-question/README.md) | Government sites appeared in 43.7% of ChatGPT answers and 11.2% of Gemini answers to the same questions | 2026-12 | [10.5281/zenodo.25692629](https://zenodo.org/records/25692630) | [data](studies/2026-12-sources-same-question/data) |
+| [Sources cited by ChatGPT, Gemini and Perplexity for the same question](studies/2026-12-sources-same-question/README.md) | Government sites appeared in 43.7% of ChatGPT answers and 11.2% of Gemini answers to the same questions | 2026-12 | [10.5281/zenodo.25692629](https://zenodo.org/records/25693725) | [page](https://lucasferraz.com/estudos/fontes-citadas-por-chatgpt-gemini-e-perplexity/), [data](studies/2026-12-sources-same-question/data) |
 | [Google reputation of local businesses](studies/2026-11-local-business-google-reputation/README.md) | Owners replied to 39.1% of 1,183 recent reviews | 2026-11 | [10.5281/zenodo.24638360](https://zenodo.org/records/24638361) | [page](https://lucasferrazseo.com/blog/benchmark/reputacao-no-google-de-negocios-locais/), [data](studies/2026-11-local-business-google-reputation/data) |
 | [Sources AI assistants cite](studies/2026-11-sources-ai-cites/README.md) | Company websites appeared in 87.7% of 8,261 answers with sources | 2026-11 | [10.5281/zenodo.24620181](https://zenodo.org/records/24620182) | [page](https://lucasferrazseo.com/blog/benchmark/fontes-que-as-ias-citam/), [data](studies/2026-11-sources-ai-cites/data) |
 | [AI visibility benchmark for local services](studies/2026-11-ai-visibility-local-services/README.md) | 96% of 91 valid answers named an insurance broker, 5.2 names per answer | 2026-11 | [10.5281/zenodo.24641101](https://zenodo.org/records/24641102) | [page](https://lucasferrazseo.com/blog/benchmark/benchmark-de-visibilidade-em-ia/), [data](studies/2026-11-ai-visibility-local-services/data) |

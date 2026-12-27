@@ -6,7 +6,7 @@ import sys
 import time
 import urllib.request
 
-RECORDS = {"2026-10-ai-mode-tables": "23130681", "2026-11-sources-ai-cites": "24620182", "2026-11-what-blocks-service-business-websites": "24638359", "2026-11-local-business-google-reputation": "24638361", "2026-09-geo-agencies-ai-readiness": "24639676", "2026-09-law-firms-recommended-by-ai": "24641012", "2026-11-ai-visibility-local-services": "24641102", "2026-12-sources-same-question": "25692630"}
+RECORDS = {"2026-10-ai-mode-tables": "23130681", "2026-11-sources-ai-cites": "24620182", "2026-11-what-blocks-service-business-websites": "24638359", "2026-11-local-business-google-reputation": "24638361", "2026-09-geo-agencies-ai-readiness": "24639676", "2026-09-law-firms-recommended-by-ai": "24641012", "2026-11-ai-visibility-local-services": "24641102", "2026-12-sources-same-question": "25693725"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "studies"
 
 
